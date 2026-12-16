@@ -7,7 +7,7 @@ from urllib.parse import urljoin
 from playwright.sync_api import sync_playwright
 
 BROKER_URL = 'https://www.energyego.co/br/lubbockpowerbroker'
-ZIP = '79414'
+ZIP = sys.argv[1] if len(sys.argv)>1 else '79414'
 HEADLESS = True
 OUT = Path(__file__).resolve().parent / 'results'
 FIELDS = ['collected_at','zip_code','provider','plan_name','term_months','plan_type','rate_500','rate_1000','rate_2000','efl_english','efl_spanish','source_url','raw_row']
@@ -59,7 +59,7 @@ def main():
     OUT.mkdir(exist_ok=True)
     now=datetime.now().astimezone()
     stamp=now.isoformat(timespec='seconds')
-    prefix=OUT / now.strftime('rates_%Y%m%d_%H%M%S')
+    prefix=OUT / now.strftime('rates_'+ZIP+'_%Y%m%d_%H%M%S')
     with sync_playwright() as p:
         browser=p.chromium.launch(headless=HEADLESS)
         context=browser.new_context()
@@ -68,10 +68,15 @@ def main():
             page.goto(BROKER_URL,wait_until='domcontentloaded',timeout=60000)
             page.get_by_role('textbox',name='zip code').fill(ZIP)
             page.get_by_role('button',name='Check Rates').click()
+            page.wait_for_function(r"() => /Total\s*Plans\s*:\s*0\b/i.test(document.body.innerText) || !!document.querySelector('#sort')", timeout=60000)
+            if re.search(r'Total\s*Plans\s*:\s*0\b',page.locator('body').inner_text(),re.I):
+                print('CONFIRMED_ZERO_PLANS'); return 3
             page.locator('#sort').wait_for(timeout=60000)
             page.locator('#sort').select_option('kwh500')
             page.wait_for_url(re.compile(r'[?&]sort=kwh500(?:&|$)'),timeout=60000)
-            page.get_by_role('link',name='English',exact=True).first.wait_for(timeout=60000)
+            page.wait_for_function(r"() => /Total\s*Plans\s*:\s*0\b/i.test(document.body.innerText) || Array.from(document.querySelectorAll('a')).some(a=>a.innerText.trim()==='English')", timeout=60000)
+            if re.search(r'Total\s*Plans\s*:\s*0\b',page.locator('body').inner_text(),re.I):
+                print('CONFIRMED_ZERO_PLANS'); return 3
             page.screenshot(path=str(prefix)+'.png',full_page=True)
             Path(str(prefix)+'.html').write_text(page.content(),encoding='utf-8')
             rows=page.evaluate(EXTRACT)
@@ -106,4 +111,4 @@ def main():
         finally: browser.close()
 
 if __name__=='__main__':
-    main()
+    sys.exit(main())
