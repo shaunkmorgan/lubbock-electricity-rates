@@ -1,0 +1,44 @@
+name: Facebook Publisher
+
+on:
+  workflow_dispatch:
+    inputs:
+      mode:
+        description: Publishing mode
+        required: true
+        default: dry-run
+        type: choice
+        options:
+          - dry-run
+          - test-post
+
+permissions:
+  contents: read
+
+concurrency:
+  group: facebook-publishing
+  cancel-in-progress: false
+
+jobs:
+  publish:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Run Facebook publisher
+        env:
+          FACEBOOK_PAGE_ID: ${{ secrets.FACEBOOK_PAGE_ID }}
+          FACEBOOK_PAGE_ACCESS_TOKEN: ${{ secrets.FACEBOOK_PAGE_ACCESS_TOKEN }}
+          MODE: ${{ inputs.mode }}
+        run: |
+          if [ "$MODE" = "test-post" ]; then
+            python facebook_publish.py --test --publish
+          else
+            python facebook_publish.py --test
+          fi
