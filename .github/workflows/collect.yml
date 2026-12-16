@@ -25,6 +25,7 @@ jobs:
       - run: pip install -r requirements.txt
       - run: python -m playwright install --with-deps chromium
       - run: python collect_all.py
+      - run: python analytics.py
       - name: Commit validated public quote data
         run: |
           git config user.name 'github-actions[bot]'
