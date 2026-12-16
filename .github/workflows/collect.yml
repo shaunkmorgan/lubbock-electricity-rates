@@ -14,11 +14,7 @@ concurrency:
 jobs:
   collect:
     runs-on: ubuntu-24.04
-<<<<<<< HEAD
-    timeout-minutes: 120
-=======
-    timeout-minutes: 20
->>>>>>> 7617d526eebf42c884a9be8e5b3dc97300acd430
+    timeout-minutes: 30
     env:
       TZ: America/Chicago
     steps:
