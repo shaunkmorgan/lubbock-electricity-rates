@@ -1,5 +1,4 @@
 name: Facebook Publisher
-
 on:
   workflow_dispatch:
     inputs:
@@ -10,35 +9,62 @@ on:
         type: choice
         options:
           - dry-run
-          - test-post
-
+          - publish-text
+          - publish-photo
+  workflow_run:
+    workflows: [Collect EnergyEgo rates]
+    types: [completed]
+    branches: [main]
 permissions:
   contents: read
-
 concurrency:
   group: facebook-publishing
   cancel-in-progress: false
-
 jobs:
   publish:
+    if: >-
+      github.ref == 'refs/heads/main' &&
+      (github.event_name == 'workflow_dispatch' ||
+      (github.event.workflow_run.conclusion == 'success' &&
+      github.event.workflow_run.event == 'schedule' &&
+      github.event.workflow_run.head_repository.full_name == github.repository &&
+      vars.FACEBOOK_AUTO_PUBLISH == 'true'))
     runs-on: ubuntu-24.04
-    timeout-minutes: 5
-
+    timeout-minutes: 8
     steps:
       - uses: actions/checkout@v4
-
+        with:
+          ref: main
+          persist-credentials: false
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
-
-      - name: Run Facebook publisher
+      - run: python -m pip install -r requirements-facebook.txt
+      - name: Prepare or publish market update
         env:
           FACEBOOK_PAGE_ID: ${{ secrets.FACEBOOK_PAGE_ID }}
           FACEBOOK_PAGE_ACCESS_TOKEN: ${{ secrets.FACEBOOK_PAGE_ACCESS_TOKEN }}
+          FACEBOOK_GRAPH_VERSION: ${{ vars.FACEBOOK_GRAPH_VERSION }}
           MODE: ${{ inputs.mode }}
+          TRIGGER_START: ${{ github.event.workflow_run.run_started_at }}
+          AUTO_PHOTO: ${{ vars.FACEBOOK_AUTO_PHOTO }}
         run: |
-          if [ "$MODE" = "test-post" ]; then
-            python facebook_publish.py --test --publish
+          if [ "$GITHUB_EVENT_NAME" = workflow_run ]; then
+            args=(--publish --not-before "$TRIGGER_START")
+            if [ "$AUTO_PHOTO" = true ]; then args+=(--photo); fi
+            python facebook_publish.py "${args[@]}"
+          elif [ "$MODE" = publish-photo ]; then
+            python facebook_publish.py --publish --photo
+          elif [ "$MODE" = publish-text ]; then
+            python facebook_publish.py --publish
           else
-            python facebook_publish.py --test
+            python facebook_publish.py
           fi
+      - name: Save chart preview
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: facebook-preview
+          path: facebook_preview.png
+          if-no-files-found: ignore
+          retention-days: 7
