@@ -9,8 +9,10 @@ on:
         type: choice
         options:
           - dry-run
-          - publish-text
-          - publish-photo
+          - schedule-one-text
+          - schedule-one-photo
+          - schedule-text
+          - schedule-photo
   workflow_run:
     workflows: [Collect EnergyEgo rates]
     types: [completed]
@@ -30,7 +32,7 @@ jobs:
       github.event.workflow_run.head_repository.full_name == github.repository &&
       vars.FACEBOOK_AUTO_PUBLISH == 'true'))
     runs-on: ubuntu-24.04
-    timeout-minutes: 8
+    timeout-minutes: 20
     steps:
       - uses: actions/checkout@v4
         with:
@@ -48,23 +50,30 @@ jobs:
           MODE: ${{ inputs.mode }}
           TRIGGER_START: ${{ github.event.workflow_run.run_started_at }}
           AUTO_PHOTO: ${{ vars.FACEBOOK_AUTO_PHOTO }}
+          FACEBOOK_ZIP_MODE: ${{ vars.FACEBOOK_ZIP_MODE }}
+          FACEBOOK_FIRST_POST_HOUR: ${{ vars.FACEBOOK_FIRST_POST_HOUR }}
+          FACEBOOK_POST_INTERVAL_MINUTES: ${{ vars.FACEBOOK_POST_INTERVAL_MINUTES }}
+          FACEBOOK_MAX_WEEKLY_POSTS: ${{ vars.FACEBOOK_MAX_WEEKLY_POSTS }}
         run: |
           if [ "$GITHUB_EVENT_NAME" = workflow_run ]; then
-            args=(--publish --not-before "$TRIGGER_START")
+            args=(--schedule --not-before "$TRIGGER_START")
             if [ "$AUTO_PHOTO" = true ]; then args+=(--photo); fi
             python facebook_publish.py "${args[@]}"
-          elif [ "$MODE" = publish-photo ]; then
-            python facebook_publish.py --publish --photo
-          elif [ "$MODE" = publish-text ]; then
-            python facebook_publish.py --publish
           else
-            python facebook_publish.py
+            case "$MODE" in
+              schedule-one-text) python facebook_publish.py --schedule --one ;;
+              schedule-one-photo) python facebook_publish.py --schedule --one --photo ;;
+              schedule-text) python facebook_publish.py --schedule ;;
+              schedule-photo) python facebook_publish.py --schedule --photo ;;
+              dry-run) python facebook_publish.py ;;
+              *) echo "Unknown publishing mode"; exit 1 ;;
+            esac
           fi
       - name: Save chart preview
         if: always()
         uses: actions/upload-artifact@v4
         with:
-          name: facebook-preview
-          path: facebook_preview.png
+          name: facebook-previews
+          path: facebook_previews/
           if-no-files-found: ignore
           retention-days: 7

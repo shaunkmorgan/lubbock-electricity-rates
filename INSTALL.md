@@ -1,12 +1,72 @@
-# Facebook production upgrade 2.3
+# Lubbock Power Broker — Facebook publisher v2.4
 
-Pull your main branch. Extract this ZIP into the existing project root, replacing facebook_publish.py and .github/workflows/facebook_publish.yml. Keep all data and the collector workflow intact. Commit the four code/configuration files and this guide. The publisher uses the existing repository secrets FACEBOOK_PAGE_ID and FACEBOOK_PAGE_ACCESS_TOKEN. No secret belongs in a file.
+## Install and test (do this before enabling automatic scheduling)
 
-1. Trigger Collect EnergyEgo rates manually to refresh the data. That manual collection will not auto-post.
-2. Run Facebook Publisher on main with dry-run. Inspect the log and download the facebook-preview artifact. Nothing is posted.
-3. Run publish-photo (or publish-text) to publish the actual current weekly update. Both modes use the same weekly marker; only one can publish that week. Inspect the Page as a visitor. A manual post counts as the week's post, even if Friday's prices change.
-4. In Settings > Secrets and variables > Actions > Variables, create FACEBOOK_AUTO_PUBLISH = true. For chart posts create FACEBOOK_AUTO_PHOTO = true after successful photo test. Without this photo variable, scheduled publishing uses text. Do not use secrets for these non-sensitive flags. To pause, set FACEBOOK_AUTO_PUBLISH to false. Optional FACEBOOK_GRAPH_VERSION is the exact version used by your Meta app (e.g. v27.0 only if supported); unset uses the same unversioned endpoint as the successful test.
+1. In GitHub Settings → Secrets and variables → Actions → Variables, temporarily set
+   FACEBOOK_AUTO_PUBLISH=false. This blocks automatic new scheduling, but does not
+   cancel posts already scheduled in Meta.
+2. Sync your project using VS Code. Extract the ZIP into the existing project root,
+   replacing facebook_publish.py, facebook_graphics.py and
+   .github/workflows/facebook_publish.yml. Keep the scraper, analytics, dashboard,
+   data, secrets and other workflows unchanged. Sync the new files to main.
+3. Manually run Collect EnergyEgo rates for fresh data. It does not auto-post.
+4. In Actions → Facebook Publisher → Run workflow, choose dry-run. It checks both
+   published and scheduled posts in Meta and produces grouped captions, graphics and
+   a publication_manifest.json in the facebook-previews artifact. Nothing is posted.
+5. Choose schedule-one-photo to schedule just the first eligible group at the next
+   available configured time (at least 20 minutes ahead). It is a real market post.
+   Check Meta Business Suite → Planner / Scheduled content for the correct image,
+   caption and Central time. Check that it publishes publicly at the scheduled time.
+   If needed, cancel it in Meta BEFORE it publishes. Do not assume changing GitHub
+   variables cancels an already scheduled post.
+6. If happy, set FACEBOOK_AUTO_PUBLISH=true. With FACEBOOK_AUTO_PHOTO=true, successful
+   Friday collections will schedule graphic posts automatically.
+   A test market post covers its listed ZIP codes for the week. On Friday they will
+   not get a second post, unless the test was canceled/deleted. If you want to start
+   next week, keep the flag false until then.
 
-The publisher runs after a successful scheduled Collect EnergyEgo rates workflow on main in this repository, including Pages deployment. A failed collection, stale data (24 hours), failed 79414 status, mismatched counts/timestamps/rates, or missing 12/24 month plans blocks posting. Manual runs also require fresh data. The weekly marker is checked against paginated Page posts before publishing. Publishing jobs are serialized. If a publish request is ambiguous, inspect the Page before retrying; Meta may have accepted the request even when GitHub reports failure. Do not delete the marker. No automatic POST retries. Successful publication IDs are recorded in workflow logs. Preview artifacts are retained 7 days. The separate workflow does not modify data or interfere with collection. GitHub schedule may be delayed. Requires a working Page token. Keep your token reminder.
+## Repository variables (no changes to secrets)
+- FACEBOOK_AUTO_PUBLISH: true only after testing; false pauses new automatic schedules
+- FACEBOOK_AUTO_PHOTO: true for images, false for text
+- FACEBOOK_ZIP_MODE: grouped (default) | individual | citywide | single
+- FACEBOOK_POST_INTERVAL_MINUTES: 60 (default; permitted 15–1440)
+- FACEBOOK_FIRST_POST_HOUR: 9 (default; Central time 0–23)
+- FACEBOOK_MAX_WEEKLY_POSTS: 14 (default; permitted 1–14)
+- FACEBOOK_GRAPH_VERSION: optional version supported by your Meta app; otherwise
+  the same unversioned endpoint as v2.3
 
-The chart and caption use 79414, 1,000 kWh, lowest listed fixed rates from raw quotes cross-checked against analytics. No claims about other ZIPs, no forecasts, no ads. Optional 6/36 month terms are omitted when unavailable. No new AI or hosting service. Graph photo publishing requires live testing. Local tests exercised snapshot preparation, chart generation, stale and mismatched data rejection, but not live GitHub or Meta.
+The grouped mode combines ZIPs whose lowest advertised 6/12/24/36-month rates
+at 1,000 kWh exactly match, including which terms are available. Provider names
+may differ; neither the graphic nor text claims the same provider. Citywide mode
+shows the ranges of the lowest advertised rates across eligible ZIPs and only
+terms available in all included ZIPs. With single, only 79414 is covered.
+Unavailable or failed ZIPs are listed in the manifest but never advertised.
+A failed primary ZIP or inconsistent data blocks the batch. Weekly changes are
+included only where all ZIPs in the group share the same comparison and date.
+
+## Scheduling and protection
+The publisher runs only after a successful scheduled collection on main (including
+dashboard deployment); manual collection does not schedule posts.
+Meta's native scheduled photo/feed endpoint handles release; GitHub does not wait
+between posts. Normally 9 AM, 10 AM, ... 10 PM Central for 14 groups. If the
+collection is late, it uses the next available slot with 20 minutes of lead time.
+No scheduling past the collection date or 24 hours after collection; the manifest
+lists groups that could not fit the daily slots or weekly cap. The schedule-one
+modes intentionally limit the batch to one. Schedule-photo and schedule-text
+schedule all remaining eligible groups, respecting the cap.
+Per-ZIP hashtags plus the weekly marker prevent repeat coverage across grouping
+changes or partial runs; do not edit/delete the markers. v2.3 market posts count
+as covering 79414. The script checks both published and scheduled posts and
+refuses to continue if either listing fails. It serializes workflow runs,
+rechecks before every write, and verifies the scheduled caption and time.
+Meta post IDs and status are saved in the workflow artifact and logs. If an API
+write has an ambiguous outcome or verification fails, the batch stops. Inspect
+the Planner before retrying. There is no automatic POST retry. Deleting posts
+or removing their identifiers can defeat duplicate detection. The manifest is
+a record of the run, not a permanent independent deduplication database.
+
+This version does not purchase ads, enroll or access customers. Grouping and
+timing are tested using constructed data fixtures. Native scheduled photo API
+behavior and full workflow still need a live test in your Meta account.
+The preview images are generated by matplotlib in GitHub just as in v2.3;
+the updated renderer was syntax-checked but not rendered in this workspace.
