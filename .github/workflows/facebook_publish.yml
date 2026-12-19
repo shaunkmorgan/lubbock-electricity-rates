@@ -19,6 +19,7 @@ on:
     branches: [main]
 permissions:
   contents: read
+  actions: read
 concurrency:
   group: facebook-publishing
   cancel-in-progress: false
@@ -41,6 +42,19 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
+      - name: Download receipt from successful collection
+        if: github.event_name == 'workflow_run'
+        uses: actions/download-artifact@v4
+        with:
+          name: collection-receipt-${{ github.event.workflow_run.run_attempt }}
+          path: collection_receipt
+          run-id: ${{ github.event.workflow_run.id }}
+          github-token: ${{ github.token }}
+      - name: Protect against retrying an uncertain publication
+        if: github.event_name == 'workflow_run'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: python publisher_retry_guard.py
       - run: python -m pip install -r requirements-facebook.txt
       - name: Prepare or publish market update
         env:
@@ -56,7 +70,7 @@ jobs:
           FACEBOOK_MAX_WEEKLY_POSTS: ${{ vars.FACEBOOK_MAX_WEEKLY_POSTS }}
         run: |
           if [ "$GITHUB_EVENT_NAME" = workflow_run ]; then
-            args=(--schedule --not-before "$TRIGGER_START")
+            args=(--schedule --not-before "$TRIGGER_START" --receipt collection_receipt/collection_receipt.json)
             if [ "$AUTO_PHOTO" = true ]; then args+=(--photo); fi
             python facebook_publish.py "${args[@]}"
           else
@@ -73,7 +87,7 @@ jobs:
         if: always()
         uses: actions/upload-artifact@v4
         with:
-          name: facebook-previews
+          name: facebook-previews-${{ github.run_attempt }}
           path: facebook_previews/
           if-no-files-found: ignore
           retention-days: 7

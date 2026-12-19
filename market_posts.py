@@ -1,6 +1,7 @@
 """Pure validation, grouping and scheduling logic for Lubbock market posts."""
 import csv, json, math, re
 from datetime import datetime, timedelta
+from dataclasses import dataclass
 from decimal import Decimal
 from pathlib import Path
 from zoneinfo import ZoneInfo
@@ -20,8 +21,8 @@ def load(root, now, not_before=None):
             return list(csv.DictReader(f))
     s=json.loads((root/'data/market_summary.json').read_text(encoding='utf-8'))
     stamp=parse(s['collected_at'])
-    if not timedelta(0)<=now-stamp<timedelta(hours=24) or now.isocalendar()[:2]!=stamp.isocalendar()[:2]:
-        raise ValueError('Stale, future, or previous-week data')
+    if not timedelta(0)<=now-stamp<timedelta(hours=24) or now.date()!=stamp.date():
+        raise ValueError('Stale, future, or previous-day data; collect fresh rates first')
     if not_before and stamp<parse(not_before): raise ValueError('Data predates triggering collection')
     statuses=read('zip_status.csv'); quotes=read('all_zips_latest.csv')
     if len({r['zip_code'] for r in statuses})!=len(statuses) or any(parse(r['run_at'])!=stamp for r in statuses):
@@ -33,6 +34,10 @@ def load(root, now, not_before=None):
         if not re.fullmatch(r'\d{5}',z): raise ValueError('Invalid ZIP')
         if status['status']!=entry['status']: raise ValueError(f'{z}: status mismatch')
         if status['status']!='ok':
+            if rows or int(entry['plan_count'])!=0:
+                raise ValueError(f'{z}: quotes present for unsuccessful ZIP')
+            if status['status']=='no_plans_confirmed' and int(status['plan_count'])!=0:
+                raise ValueError(f'{z}: no-plans status count mismatch')
             skipped[z]=status['status']; continue
         if not rows or len(rows)!=int(status['plan_count']) or len(rows)!=int(entry['plan_count']):
             raise ValueError(f'{z}: plan count mismatch')
@@ -84,15 +89,21 @@ def compose(zips, eligible, stamp, marker):
             suffix=f' ({delta:+.1f}¢ vs. {prior:%b %d})' if delta else f' (unchanged vs. {prior:%b %d})'
         lines.append(f'• {t} months: {v}/kWh'+suffix)
     if any(lo!=hi for lo,hi in ranges.values()): lines.append('Ranges show differences in the lowest listed offers across these ZIP codes.')
-    lines+=['','Advertised rates include delivery at this usage. Rates and availability may change; check your address and Electricity Facts Label before enrolling.', 'Compare plans: '+ENROLL, 'See ZIP-by-ZIP rates: '+DASH,'',marker+' '+' '.join('#LPBZ'+z for z in zips)]
+    lines+=['','Advertised rates include delivery at this usage. Rates and availability may change; check your address and Electricity Facts Label before enrolling.', 'Compare plans: '+ENROLL, 'See ZIP-by-ZIP rates: '+DASH,'',marker+' '+collection_marker(stamp)+' '+' '.join('#LPBZ'+z for z in zips)]
     return '\n'.join(lines),ranges
 
 def plan_slots(now,stamp,count,hour,interval,latest=None):
     if not (0<=hour<=23 and 15<=interval<=1440 and 1<=count<=14): raise ValueError('Invalid timing/count settings')
+    if now.date()!=stamp.date(): return []
     start=now.replace(hour=hour,minute=0,second=0,microsecond=0)
     earliest=now+timedelta(minutes=20)
     if latest: earliest=max(earliest,latest+timedelta(minutes=interval))
     while start<earliest: start+=timedelta(minutes=interval)
+    # If the regular grid has passed midnight, allow one final safe same-day
+    # slot rather than dropping all coverage while a future slot still exists.
+    if start.date()!=stamp.date() and earliest.date()==stamp.date():
+        start=earliest.replace(second=0,microsecond=0)
+        if start<earliest: start+=timedelta(minutes=1)
     out=[]
     for i in range(count):
         slot=start+timedelta(minutes=i*interval)
@@ -105,15 +116,72 @@ def scheduled_time(value):
     try: return datetime.fromtimestamp(int(value),TZ)
     except (ValueError,TypeError): return parse(value)
 
-def existing_state(posts,marker):
+def collection_marker(stamp):
+    # One live advertisement per ZIP per collection date, not per execution.
+    # Same-day re-collections and retries must not produce redundant posts.
+    return f'#LPBC{stamp:%Y%m%d}'
+
+
+def post_collection_day(msg):
+    """Read our new marker and legacy dated caption; ambiguous means unknown."""
+    tokens=re.findall(r'(?<!\w)#LPBC(\d{8})(?!\w)',msg)
+    captions=re.findall(r'^Rates collected ([A-Za-z]+ \d{1,2}, \d{4})\s*$',msg,re.M)
+    # Also support the earlier primary-only post format.
+    captions+=re.findall(r'^Lubbock electricity rate update \| ([A-Za-z]+ \d{1,2}, \d{4})\s*$',msg,re.M)
+    try:
+        dates={datetime.strptime(t,'%Y%m%d').date() for t in tokens}
+        dates.update(datetime.strptime(c,'%B %d, %Y').date() for c in captions)
+    except ValueError:
+        return None
+    return next(iter(dates)) if len(dates)==1 else None
+
+
+@dataclass
+class PostState:
+    covered: set
+    count: int
+    latest: datetime | None
+    older_count: int
+    unknown_count: int
+    older_pending: int
+
+
+def existing_state(posts,marker,stamp):
     covered=set(); count=0; latest=None
+    older_count=unknown_count=older_pending=0
     for p in posts:
         msg=p.get('message') or ''
         if marker not in msg.split(): continue
-        zips=re.findall(r'#LPBZ(\d{5})\b',msg)
-        covered.update(zips or ['79414']) # legacy v2.3 marker
-        count+=1
-        if p.get('scheduled_publish_time'):
-            d=scheduled_time(p['scheduled_publish_time'])
+        zips=re.findall(r'#LPBZ(\d{5})\b',msg) or ['79414'] # legacy v2.3 marker
+        count+=1  # Do not relax the weekly cap, even for older/test posts.
+        day=post_collection_day(msg)
+        pending=bool(p.get('scheduled_publish_time'))
+        if day is None or day>stamp.date():
+            # Undated/ambiguous legacy posts still block their ZIPs conservatively.
+            unknown_count+=1
+            covered.update(zips)
+        elif day==stamp.date():
+            covered.update(zips)
+        else:
+            older_count+=1
+            if pending:
+                # Don't silently duplicate or replace a pending older advertisement.
+                older_pending+=1
+                covered.update(zips)
+        time_value=p.get('scheduled_publish_time') or p.get('created_time')
+        if time_value:
+            d=scheduled_time(time_value)
             if latest is None or d>latest: latest=d
-    return covered,count,latest
+    return PostState(covered,count,latest,older_count,unknown_count,older_pending)
+
+
+def verify_collection_receipt(receipt, stamp, trigger_start):
+    if not isinstance(receipt,dict) or not isinstance(receipt.get('reused'),bool):
+        raise ValueError('Invalid collection receipt')
+    if parse(receipt['collected_at'])!=stamp:
+        raise ValueError('Latest data does not match triggering collection receipt; wait for its own publisher')
+    started=parse(trigger_start)
+    if not receipt['reused'] and stamp<started:
+        raise ValueError('Data predates triggering collection')
+    if receipt['reused'] and stamp.date()!=started.date():
+        raise ValueError('Reused collection is not from triggering day')

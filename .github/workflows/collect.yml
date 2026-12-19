@@ -4,6 +4,10 @@ on:
   schedule:
     - cron: '17 6 * * 5'
       timezone: America/Chicago
+    - cron: '37 8 * * 5'
+      timezone: America/Chicago
+    - cron: '23 11 * * 5'
+      timezone: America/Chicago
 permissions:
   contents: write
   pages: write
@@ -13,20 +17,31 @@ concurrency:
   cancel-in-progress: false
 jobs:
   collect:
+    if: github.ref == 'refs/heads/main'
     runs-on: ubuntu-24.04
     timeout-minutes: 30
     env:
       TZ: America/Chicago
     steps:
       - uses: actions/checkout@v4
+        with:
+          ref: main
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
+      - name: Check for complete same-day collection
+        id: guard
+        run: python collection_guard.py check
       - run: pip install -r requirements.txt
+        if: steps.guard.outputs.reuse != 'true'
       - run: python -m playwright install --with-deps chromium
+        if: steps.guard.outputs.reuse != 'true'
       - run: python collect_all.py
+        if: steps.guard.outputs.reuse != 'true'
       - run: python analytics.py
+        if: steps.guard.outputs.reuse != 'true'
       - name: Commit validated public quote data
+        if: steps.guard.outputs.reuse != 'true'
         run: |
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
@@ -35,6 +50,16 @@ jobs:
             git commit -m 'Update electricity rate snapshots'
             git push
           fi
+      - name: Record collection receipt
+        env:
+          REUSED: ${{ steps.guard.outputs.reuse }}
+        run: python collection_guard.py receipt --reused "$REUSED"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: collection-receipt-${{ github.run_attempt }}
+          path: collection_receipt.json
+          if-no-files-found: error
+          retention-days: 7
       - uses: actions/configure-pages@v5
       - name: Prepare Pages site
         run: |
