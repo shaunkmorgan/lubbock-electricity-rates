@@ -8,6 +8,7 @@ Lubbock, a low electricity rate doesn't always mean a low bill! Compare the aver
 
 **Wednesday — Contract check**  
 When does your electricity contract expire? Take a minute to check your latest bill. If you're not ready to switch, request a free renewal reminder: https://shaunkmorgan.github.io/lubbock-electricity-rates/#renewal
+Compare available plans whenever you're ready: https://www.energyego.co/br/lubbockpowerbroker
 
 ## Week 2
 **Monday — Winter drafts**  
@@ -15,6 +16,7 @@ West Texas wind can make a drafty home feel even colder. Check weatherstripping 
 
 **Wednesday — Usage matters**  
 Does your home usually use 500, 1,000 or 2,000 kWh per month? Compare those levels before choosing a plan; the lowest advertised price may not match your usage. See local rates: https://shaunkmorgan.github.io/lubbock-electricity-rates/
+Compare available plans: https://www.energyego.co/br/lubbockpowerbroker
 
 ## Week 3
 **Monday — Fixed doesn't mean unchanged total**  
@@ -29,6 +31,7 @@ Try washing clothes with cold water when the care label allows. It can reduce wa
 
 **Wednesday — No obligation**  
 You don't have to switch today just because you're comparing plans. Check your current end date and early termination fee first. Request a free renewal reminder: https://shaunkmorgan.github.io/lubbock-electricity-rates/#renewal
+Compare available plans whenever you're ready: https://www.energyego.co/br/lubbockpowerbroker
 
 ## Before publishing
 - Keep posts original, locally relevant and free of guaranteed savings or unverified live rates.
