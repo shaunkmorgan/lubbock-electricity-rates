@@ -7,7 +7,7 @@ Drafts only; no scheduling or posting. Keep the existing weekly rate posts. Sugg
 Lubbock, a low electricity rate doesn't always mean a low bill! Compare the average price at your actual monthly usage on the Electricity Facts Label, and check fixed charges and bill credits. Compare plans at https://www.energyego.co/br/lubbockpowerbroker
 
 **Wednesday — Contract check**  
-When does your electricity contract expire? Take a minute to check your latest bill. If you're not ready to switch, request a free renewal reminder: https://shaunkmorgan.github.io/lubbock-electricity-rates/#renewal
+When does your electricity contract expire? Take a minute to check your latest bill. If you're not ready to switch, request a free renewal reminder: https://forms.gle/4vvztUZqpomGMFyh7
 Compare available plans whenever you're ready: https://www.energyego.co/br/lubbockpowerbroker
 
 ## Week 2
@@ -30,7 +30,7 @@ Moving soon? Check available plans for your new service address, your expected u
 Try washing clothes with cold water when the care label allows. It can reduce water-heating energy use. Small habits may help lower usage. For help comparing electricity plans, visit https://www.energyego.co/br/lubbockpowerbroker
 
 **Wednesday — No obligation**  
-You don't have to switch today just because you're comparing plans. Check your current end date and early termination fee first. Request a free renewal reminder: https://shaunkmorgan.github.io/lubbock-electricity-rates/#renewal
+You don't have to switch today just because you're comparing plans. Check your current end date and early termination fee first. Request a free renewal reminder: https://forms.gle/4vvztUZqpomGMFyh7
 Compare available plans whenever you're ready: https://www.energyego.co/br/lubbockpowerbroker
 
 ## Before publishing

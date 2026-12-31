@@ -20,7 +20,7 @@ tbody tr:nth-child(even){{background:#f4f8fa}} .scroll{{overflow:auto;border-rad
 </style></head><body><main>
 <header class="hero"><div class="brand">Lubbock Power Broker</div><h1>Lubbock electricity rates</h1>
 <p>Compare advertised fixed-rate offers by ZIP code and monthly usage. Not ready to switch? Get help planning your next renewal.</p>
-<div class="actions"><a class="btn" href="{escape(ENROLL, quote=True)}">Compare plans for your address</a><a class="btn secondary" href="#renewal">Request a free renewal reminder</a><a class="btn secondary" href="tel:+18063195429">Call Shaun: {PHONE}</a></div>
+<div class="actions"><a class="btn" href="{escape(ENROLL, quote=True)}">Compare plans for your address</a><a class="btn secondary" href="{escape(RENEWAL_FORM or '#renewal', quote=True)}">Request a free renewal reminder</a><a class="btn secondary" href="sms:+18063195429">Text or Call Shaun: {PHONE}</a><a class="btn secondary" href="tel:+18063195429">Call instead</a></div>
 <p>No direct broker fee to you. Shaun Morgan, Texas electricity broker BR250117.</p></header>'''
 
 def footer():
@@ -28,11 +28,11 @@ def footer():
         action = f'<a class="btn" href="{escape(RENEWAL_FORM, quote=True)}">Sign up for a free renewal reminder</a>'
         instruction = 'Enter your email, ZIP code and contract end date if known. Your submission is not an enrollment or authorization to switch.'
     else:
-        action = f'<a class="btn" href="tel:+18063195429">Call Shaun at {PHONE}</a>'
-        instruction = 'Call Shaun to request a reminder for your contract renewal. You do not need to switch today.'
+        action = f'<a class="btn" href="sms:+18063195429">Text or Call Shaun: {PHONE}</a><a class="btn secondary" href="tel:+18063195429">Call instead</a>'
+        instruction = 'Text or call Shaun to request a reminder for your contract renewal. You do not need to switch today.'
     return f'''<section id="renewal" class="card"><h2>Don't miss your next electricity renewal</h2>
 <p>{instruction} Review your current contract and any early termination fee before changing plans.</p>
 <div class="actions">{action}<a class="btn secondary" href="{escape(ENROLL, quote=True)}">Compare available plans</a></div>
 <p class="note">No obligation. Reminder requests are used to follow up about your renewal; you can ask us to stop at any time.</p></section>
-<footer class="note"><p>Shaun Morgan · Lubbock Power Broker · BR250117 · <a href="tel:+18063195429">{PHONE}</a></p>
+<footer class="note"><p>Shaun Morgan · Lubbock Power Broker · BR250117 · Text or Call Shaun: <a href="sms:+18063195429">{PHONE}</a> · <a href="tel:+18063195429">Call instead</a></p>
 <p>Independent broker, not your electric utility. Participating providers fund commissions paid through EnergyEgo; no direct broker fee. Offers may not include every available plan, and rates, eligibility and delivery charges may change. Verify your address, usage, Electricity Facts Label and contract terms before enrolling. Savings are not guaranteed.</p></footer></main></body></html>'''

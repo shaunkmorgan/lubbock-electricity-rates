@@ -42,13 +42,13 @@ Run offline unit/integration tests with `python -m unittest discover -v`. These 
 
 
 ## Customer conversion and renewal reminders
-The dashboard and weekly Facebook caption now point to the personalized broker page and the dashboard's renewal section. The collected rates and publication safeguards are unchanged.
+The dashboard and weekly Facebook caption now point to the personalized broker page and the published renewal reminder form directly. The collected rates and publication safeguards are unchanged.
 
 **One-time private Google Form setup:**
 1. Sign in to the intended Google account at https://script.google.com/home and create a new project.
 2. Copy the contents of `setup/renewal_reminders.gs` into Code.gs; save and run `createRenewalReminderSystem`. Review the Google permission prompt. The script creates an unpublished Form and a private Sheet; it does not send messages or install triggers. If partially initialized, inspect existing files and Script Properties instead of blindly rerunning.
 3. Open the Form edit URL shown in the execution log. Review questions and settings; publish the form with responder access for anyone with the link (not editor access). Ensure response summary and sign-in requirements are off. Keep the Sheet private. Test the responder link signed out and check the response reaches the private sheet; remove your test response from both if desired.
-4. Share the **public responder URL only** with the dashboard maintainer. Set `RENEWAL_FORM` in `public_links.py` and run `python refresh_dashboard.py` to regenerate the current dashboard HTML without fetching rates. Until then the renewal section offers a phone contact, not a broken form link.
+4. Share the **public responder URL only** with the dashboard maintainer. Set `RENEWAL_FORM` in `public_links.py` and run `python refresh_dashboard.py` to regenerate the current dashboard HTML without fetching rates. The current responder URL is configured; the phone/text fallback is used only if the form URL is unset.
 5. Review the private queue regularly, confirm contract details and consent before follow-up, and honor opt-outs. No automated email is enabled. Never commit personal data to this public repo.
 
 `content/evergreen_drafts.md` holds optional educational and renewal-focused drafts for later review and scheduling. No new workflow, schedule, posting limit or paid service has been added.
