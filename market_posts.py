@@ -8,8 +8,7 @@ from zoneinfo import ZoneInfo
 
 TZ=ZoneInfo('America/Chicago')
 TERMS=(6,12,24,36)
-ENROLL='https://www.energyego.co/br/lubbockpowerbroker'
-DASH='https://shaunkmorgan.github.io/lubbock-electricity-rates/'
+from public_links import ENROLL, DASH, RENEWAL
 def parse(s):
     d=datetime.fromisoformat(s)
     if d.tzinfo is None: raise ValueError('Missing timestamp timezone')
@@ -89,7 +88,7 @@ def compose(zips, eligible, stamp, marker):
             suffix=f' ({delta:+.1f}¢ vs. {prior:%b %d})' if delta else f' (unchanged vs. {prior:%b %d})'
         lines.append(f'• {t} months: {v}/kWh'+suffix)
     if any(lo!=hi for lo,hi in ranges.values()): lines.append('Ranges show differences in the lowest listed offers across these ZIP codes.')
-    lines+=['','Advertised rates include delivery at this usage. Rates and availability may change; check your address and Electricity Facts Label before enrolling.', 'Compare plans: '+ENROLL, 'See ZIP-by-ZIP rates: '+DASH,'',marker+' '+collection_marker(stamp)+' '+' '.join('#LPBZ'+z for z in zips)]
+    lines+=['','Advertised rates include delivery at this usage. Rates and availability may change; check your address and Electricity Facts Label before enrolling.', 'Compare plans for your address: '+ENROLL, 'Contract ending later? Request a free renewal reminder: '+RENEWAL, 'See ZIP-by-ZIP rates: '+DASH,'',marker+' '+collection_marker(stamp)+' '+' '.join('#LPBZ'+z for z in zips)]
     return '\n'.join(lines),ranges
 
 def plan_slots(now,stamp,count,hour,interval,latest=None):

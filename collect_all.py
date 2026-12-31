@@ -5,6 +5,7 @@ from datetime import datetime
 from decimal import Decimal
 from zoneinfo import ZoneInfo
 import publish_rates as legacy
+from dashboard_layout import header, footer
 ROOT=Path(__file__).resolve().parent
 DATA=ROOT/'data'
 TERMS=(3,6,9,10,12,15,24,36)
@@ -73,7 +74,7 @@ def main():
     # Static HTML, no JS required. Explicit blanks on failed/no-plan ZIPs.
     esc=lambda x:html.escape(str(x))
     headers=['ZIP','Status','Plans']+[f'{t} mo' for t in TERMS]
-    parts=['<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Lubbock electricity rates</title><style>body{font:16px system-ui;margin:2rem;color:#173047}table{border-collapse:collapse;width:100%}td,th{padding:.6rem;border:1px solid #ccd5dc;text-align:left}th{background:#edf3f8}.scroll{overflow:auto}</style><h1>Lubbock electricity rates</h1>',f'<p>Collection: {esc(stamp)}. Lowest advertised fixed rates in cents/kWh at each usage; EFL terms not independently verified. Blank means no verified quote for that term in this run.</p>']
+    parts=[header(), f'<p class="card">Collection: {esc(stamp)}. Lowest advertised fixed rates in cents/kWh at each usage; EFL terms not independently verified. Blank means no verified quote for that term in this run.</p>']
     for u in USAGES:
         parts += [f'<h2>{u:,} kWh/month</h2><div class="scroll"><table><thead><tr>'+''.join(f'<th>{esc(h)}</th>' for h in headers)+'</tr></thead><tbody>']
         for z in zips:
@@ -81,7 +82,8 @@ def main():
             vals=[z,status[z]['status'],status[z]['plan_count']]+[rs[t].get(f'rate_{u}','—') for t in TERMS]
             parts.append('<tr>'+''.join(f'<td>{esc(v)}</td>' for v in vals)+'</tr>')
         parts.append('</tbody></table></div>')
-    parts.append('<p><a href="data/zip_summary.csv">Summary CSV with winning plans and EFLs</a> · <a href="data/all_zips_latest.csv">All current quotes</a> · <a href="data/zip_status.csv">ZIP status</a> · <a href="data/latest.csv">79414 legacy feed</a> · <a href="data/zip_summary_history.csv">Historical summaries</a></p></html>')
+    parts.append('<p><a href="data/zip_summary.csv">Summary CSV with winning plans and EFLs</a> · <a href="data/all_zips_latest.csv">All current quotes</a> · <a href="data/zip_status.csv">ZIP status</a> · <a href="data/latest.csv">79414 legacy feed</a> · <a href="data/zip_summary_history.csv">Historical summaries</a></p>')
+    parts.append(footer())
     (ROOT/'index.html').write_text('\n'.join(parts),encoding='utf-8')
     print(status)
 if __name__=='__main__': main()

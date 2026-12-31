@@ -4,8 +4,7 @@ from pathlib import Path
 from datetime import datetime, timedelta
 ROOT=Path(__file__).resolve().parent
 DATA=ROOT/'data'
-DASH='https://shaunkmorgan.github.io/lubbock-electricity-rates/'
-ENROLL='https://www.energyego.co/br/lubbockpowerbroker'
+from public_links import ENROLL, DASH, RENEWAL
 TERMS=(3,6,9,10,12,15,24,36)
 
 def read(name):
@@ -35,7 +34,7 @@ def build():
         for term in (6,12,24,36):
             r=primary['terms'].get(str(term),{}).get('500')
             if r: lines.append(f"{term} months: {r['rate']:.1f}¢/kWh" + (f" ({r['change']:+.1f}¢ vs prior weekly snapshot)" if r['change'] is not None else ''))
-        lines+=['','Rates and availability may change; delivery charges may change. Check the plan’s Electricity Facts Label before enrolling.','Compare plans for your ZIP: '+ENROLL,'Lubbock Power Broker']
+        lines+=['','Rates and availability may change; delivery charges may change. Check the plan’s Electricity Facts Label before enrolling.','Compare plans for your ZIP: '+ENROLL,'Contract ending later? Request a free renewal reminder: '+RENEWAL,'Lubbock Power Broker']
     else: lines=['No Facebook draft: primary ZIP collection did not succeed.']
     (DATA/'facebook_draft.txt').write_text('\n'.join(lines)+'\n',encoding='utf-8')
     print('Generated market_summary.json and facebook_draft.txt')

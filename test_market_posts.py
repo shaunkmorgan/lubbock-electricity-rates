@@ -38,6 +38,8 @@ class TestMarketPosts(unittest.TestCase):
         msg,ranges=compose(group_quotes(e,'citywide')[0],e,stamp,'#LPB2026W51')
         self.assertEqual(ranges[24],(Decimal('14.8'),Decimal('15.1')))
         self.assertIn('14.8–15.1¢',msg); self.assertNotIn('79413',msg)
+        self.assertIn(ENROLL,msg); self.assertIn(RENEWAL,msg)
+        self.assertNotIn('/br/energyego',msg)
     def test_schedule(self):
         slots=plan_slots(self.now,self.stamp,14,9,60)
         self.assertEqual(len(slots),14); self.assertEqual(slots[0].hour,9); self.assertEqual(slots[-1].hour,22)
