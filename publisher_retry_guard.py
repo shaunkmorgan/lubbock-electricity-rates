@@ -26,6 +26,24 @@ def manifest_safe(manifest):
                     for p in manifest['posts']))
 
 
+def market_step_skipped(repo, run_id, attempt):
+    """Explicit evidence that the rate-writing step was skipped (e.g. evergreen-only mode)."""
+    try:
+        url=f'https://api.github.com/repos/{repo}/actions/runs/{run_id}/attempts/{attempt}/jobs?per_page=100'
+        request=urllib.request.Request(url,headers={
+            'Authorization':'Bearer '+os.environ['GH_TOKEN'],
+            'Accept':'application/vnd.github+json'})
+        with urllib.request.urlopen(request,timeout=30) as response:
+            payload=json.load(response)
+        jobs=payload['jobs']
+        if len(jobs)!=payload['total_count'] or not jobs: return False
+        steps=[step for job in jobs for step in job.get('steps',[])
+               if step.get('name')=='Prepare or publish market update']
+        return bool(steps) and all(step.get('conclusion')=='skipped' for step in steps)
+    except (OSError,ValueError,KeyError,TypeError):
+        return False
+
+
 def attempt_safe(repo, run_id, attempt):
     # gh handles GitHub's artifact redirect/auth. Use a fresh temp directory;
     # never execute or trust arbitrary artifact code.
@@ -33,7 +51,7 @@ def attempt_safe(repo, run_id, attempt):
         result=subprocess.run(['gh','run','download',str(run_id),'--repo',repo,
                                '--name',f'facebook-previews-{attempt}','--dir',temp],
                               capture_output=True,timeout=60)
-        if result.returncode: return False
+        if result.returncode: return market_step_skipped(repo,run_id,attempt)
         try:
             return manifest_safe(json.loads((Path(temp)/'publication_manifest.json').read_text()))
         except (OSError,ValueError): return False

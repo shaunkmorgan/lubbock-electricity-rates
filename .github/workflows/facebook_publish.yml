@@ -13,6 +13,8 @@ on:
           - schedule-one-photo
           - schedule-text
           - schedule-photo
+          - evergreen-preview
+          - evergreen-schedule
   workflow_run:
     workflows: [Collect EnergyEgo rates]
     types: [completed]
@@ -42,6 +44,14 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
+      - name: Record evergreen-only mode
+        if: github.event_name == 'workflow_dispatch' && startsWith(inputs.mode, 'evergreen-')
+        run: |
+          mkdir -p facebook_previews
+          printf '%s\n' '{"publishing_mode":"dry-run","posts":[],"note":"evergreen-only; no rate writes"}' > facebook_previews/publication_manifest.json
+      - name: Install publisher dependencies
+        id: publisher_deps
+        run: python -m pip install -r requirements-facebook.txt
       - name: Download receipt from successful collection
         if: github.event_name == 'workflow_run'
         uses: actions/download-artifact@v4
@@ -55,8 +65,8 @@ jobs:
         env:
           GH_TOKEN: ${{ github.token }}
         run: python publisher_retry_guard.py
-      - run: python -m pip install -r requirements-facebook.txt
       - name: Prepare or publish market update
+        if: github.event_name == 'workflow_run' || !startsWith(inputs.mode, 'evergreen-')
         env:
           FACEBOOK_PAGE_ID: ${{ secrets.FACEBOOK_PAGE_ID }}
           FACEBOOK_PAGE_ACCESS_TOKEN: ${{ secrets.FACEBOOK_PAGE_ACCESS_TOKEN }}
@@ -83,6 +93,37 @@ jobs:
               *) echo "Unknown publishing mode"; exit 1 ;;
             esac
           fi
+      - name: Check previous evergreen attempts
+        id: evergreen_guard
+        if: >-
+          ${{ !cancelled() && steps.publisher_deps.outcome == 'success' &&
+          (github.event_name == 'workflow_run' || inputs.mode == 'evergreen-schedule') }}
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: python evergreen_retry_guard.py
+      - name: Prepare or schedule evergreen posts
+        if: >-
+          ${{ !cancelled() && steps.publisher_deps.outcome == 'success' &&
+          (inputs.mode == 'evergreen-preview' || steps.evergreen_guard.outcome == 'success') }}
+        env:
+          FACEBOOK_PAGE_ID: ${{ secrets.FACEBOOK_PAGE_ID }}
+          FACEBOOK_PAGE_ACCESS_TOKEN: ${{ secrets.FACEBOOK_PAGE_ACCESS_TOKEN }}
+          FACEBOOK_GRAPH_VERSION: ${{ vars.FACEBOOK_GRAPH_VERSION }}
+          MODE: ${{ inputs.mode }}
+        run: |
+          if [ "$MODE" = evergreen-preview ]; then
+            python evergreen_publish.py
+          else
+            python evergreen_publish.py --schedule
+          fi
+      - name: Save evergreen preview and verification manifest
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: evergreen-previews-${{ github.run_attempt }}
+          path: evergreen_previews/
+          if-no-files-found: ignore
+          retention-days: 60
       - name: Save chart preview
         if: always()
         uses: actions/upload-artifact@v4
@@ -91,3 +132,4 @@ jobs:
           path: facebook_previews/
           if-no-files-found: ignore
           retention-days: 7
+
