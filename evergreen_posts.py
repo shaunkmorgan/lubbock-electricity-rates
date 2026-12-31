@@ -6,7 +6,7 @@ from datetime import date, datetime, time, timedelta
 from pathlib import Path
 from urllib.parse import urlsplit
 from market_posts import TZ, scheduled_time
-from public_links import ENROLL, RENEWAL_FORM
+from public_links import ENROLL, RENEWAL_FORM, with_broker_footer, without_broker_footer
 
 HORIZON = timedelta(days=35)
 LOOKBACK = timedelta(days=45)
@@ -30,7 +30,7 @@ class Draft:
 
     @property
     def message(self):
-        return self.caption + '\n\n' + self.marker
+        return with_broker_footer(self.caption) + '\n\n' + self.marker
 
 
 def load_batches(directory: Path):
@@ -72,7 +72,7 @@ def load_batches(directory: Path):
                 host = (urlsplit(url).hostname or '').lower()
                 if host in ('energyego.co','www.energyego.co','energyego.com','www.energyego.com') and url != ENROLL:
                     raise ValueError('Non-personalized EnergyEgo link')
-            normalized = ' '.join(caption.casefold().split())
+            normalized = ' '.join(without_broker_footer(caption).casefold().split())
             if data['approved'] and normalized in captions:
                 raise ValueError('Duplicate approved evergreen caption')
             if data['approved']:
@@ -111,7 +111,7 @@ def existing(posts):
         message = p.get('message') or ''
         matches = MARKER_RE.findall(message)
         markers.update(matches)
-        stripped = MARKER_RE.sub('', message).strip()
+        stripped = without_broker_footer(MARKER_RE.sub('', message).strip())
         if stripped: captions.add(' '.join(stripped.casefold().split()))
         value = p.get('scheduled_publish_time') or p.get('created_time')
         if value:
@@ -131,7 +131,7 @@ def plan(drafts, posts, now):
     planned, skipped = [], []
     for d in drafts:
         slot, reason = slot_for(d, now)
-        if d.marker[5:] in markers or ' '.join(d.caption.casefold().split()) in captions:
+        if d.marker[5:] in markers or ' '.join(without_broker_footer(d.caption).casefold().split()) in captions:
             reason = 'already_covered'
         elif slot is not None:
             week = slot.isocalendar()[:2]

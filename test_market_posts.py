@@ -39,6 +39,7 @@ class TestMarketPosts(unittest.TestCase):
         self.assertEqual(ranges[24],(Decimal('14.8'),Decimal('15.1')))
         self.assertIn('14.8–15.1¢',msg); self.assertNotIn('79413',msg)
         self.assertIn(ENROLL,msg); self.assertIn(RENEWAL,msg)
+        self.assertEqual(msg.count(BROKER_FOOTER),1)
         self.assertNotIn('/br/energyego',msg)
     def test_schedule(self):
         slots=plan_slots(self.now,self.stamp,14,9,60)

@@ -10,7 +10,7 @@ from evergreen_posts import Draft, TZ, load_batches, plan, slot_for
 from evergreen_publish import run
 from evergreen_retry_guard import previous_attempts, write_possible
 from publisher_retry_guard import manifest_safe, market_step_skipped
-from public_links import ENROLL, RENEWAL_FORM
+from public_links import ENROLL, RENEWAL_FORM, BROKER_FOOTER, with_broker_footer
 from PIL import Image
 from evergreen_graphics import make_evergreen
 
@@ -83,8 +83,21 @@ class TestEvergreen(unittest.TestCase):
         self.assertEqual(len(self.fb.requests),2)
         self.assertTrue(all(p['status']=='scheduled_verified' for p in m['posts']))
         self.assertIn('#LPBE20270104',self.fb.requests[0]['caption'])
+        self.assertTrue(all(p['caption'].count(BROKER_FOOTER)==1 for p in self.fb.requests))
         self.assertEqual(self.publish()['posts'],[])
         self.assertEqual(len(self.fb.requests),2)
+    def test_footer_does_not_duplicate_old_or_new_captions(self):
+        for caption in (MON.caption, with_broker_footer(MON.caption)):
+            draft=Draft(MON.day,MON.category,caption,MON.headline,MON.theme)
+            self.assertEqual(draft.message.count(BROKER_FOOTER),1)
+            for existing_caption in (MON.caption, MON.caption+'\n\n'+MON.marker,
+                                     with_broker_footer(MON.caption), draft.message):
+                existing={'id':'already-scheduled','message':existing_caption,
+                          'scheduled_publish_time':str(int(datetime(2027,1,4,11,tzinfo=TZ).timestamp()))}
+                planned,skipped=plan([draft],[existing],NOW)
+                self.assertEqual(planned,[])
+                self.assertEqual(skipped[0]['reason'],'already_covered')
+
     def test_uncertain_post_is_not_safe(self):
         self.batch(True)
         self.fb.mode='fail'
@@ -133,6 +146,9 @@ class TestEvergreen(unittest.TestCase):
     def test_repo_january_batch(self):
         approved,pending=load_batches(Path(__file__).parent/'content'/'batches')
         self.assertEqual(len([x for x in pending+approved if x.day.month==1 and x.day.year==2027]),8)
+        january=[x for x in approved if x.day.month==1 and x.day.year==2027]
+        self.assertEqual(len(january),8)
+        self.assertTrue(all(d.caption.endswith(BROKER_FOOTER) and d.message.count(BROKER_FOOTER)==1 for d in january))
     def test_market_guard_requires_explicit_skip(self):
         name='Prepare or publish market update'
         for conclusion,expected in [('skipped',True),('failure',False),('success',False)]:
