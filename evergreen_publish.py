@@ -1,4 +1,4 @@
-"""Schedule approved text/link posts through the existing verified Meta client."""
+"""Schedule approved branded photo posts through the existing verified Meta client."""
 import argparse
 import json
 import time
@@ -6,6 +6,8 @@ from datetime import datetime
 from pathlib import Path
 from evergreen_posts import TZ, LOOKBACK, LEAD, HORIZON, load_batches, plan
 from market_posts import scheduled_time
+from evergreen_graphics import make_evergreen
+import hashlib
 
 ROOT = Path(__file__).resolve().parent
 OUT = ROOT/'evergreen_previews'
@@ -37,6 +39,10 @@ def run(fb, schedule, directory, out, clock=lambda:datetime.now(TZ), sleep=time.
     manifest['posts'] = [{'date':d.day.isoformat(),'marker':d.marker,'message':d.message,
                           'scheduled_for':slot.isoformat(),'timing':reason,
                           'approved':d in approved,'status':'preview'} for d,slot,reason in planned]
+    # Render every preview before the first Meta write; an image failure cannot partially publish a batch.
+    for rec,(d,slot,reason) in zip(manifest['posts'],planned):
+        path = make_evergreen(d,out/f'{d.day.isoformat()}.png')
+        rec.update(image=path.name,image_sha256=hashlib.sha256(path.read_bytes()).hexdigest(),headline=d.headline,theme=d.theme)
     save()
     for rec,(d,slot,reason) in zip(manifest['posts'],planned):
         print(f"{slot:%Y-%m-%d %H:%M %Z} | {d.marker} | {'approved' if rec['approved'] else 'draft'}")
@@ -49,8 +55,10 @@ def run(fb, schedule, directory, out, clock=lambda:datetime.now(TZ), sleep=time.
             raise RuntimeError('Evergreen state changed; stop and review before retrying')
         rec['status'] = 'request_pending'
         save()
-        result = fb.call(fb.page+'/feed',data={'published':'false','scheduled_publish_time':str(int(slot.timestamp())),
-                         'unpublished_content_type':'SCHEDULED','message':d.message},post=True)
+        with (out/rec['image']).open('rb') as image:
+            result = fb.call(fb.page+'/photos',data={'published':'false','scheduled_publish_time':str(int(slot.timestamp())),
+                             'unpublished_content_type':'SCHEDULED','caption':d.message},
+                             files={'source':(rec['image'],image,'image/png')},post=True)
         post_id = result.get('post_id') or result.get('id')
         if not post_id: raise RuntimeError('Missing publication ID; review Meta Business Suite')
         rec.update(status='accepted_unverified', response_id=post_id)

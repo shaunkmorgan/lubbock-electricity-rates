@@ -11,10 +11,12 @@ from evergreen_publish import run
 from evergreen_retry_guard import previous_attempts, write_possible
 from publisher_retry_guard import manifest_safe, market_step_skipped
 from public_links import ENROLL, RENEWAL_FORM
+from PIL import Image
+from evergreen_graphics import make_evergreen
 
 NOW = datetime(2027,1,1,12,tzinfo=TZ)
-MON = Draft(date(2027,1,4),'education','Compare your actual usage. '+ENROLL)
-WED = Draft(date(2027,1,6),'renewal','Request a free reminder: '+RENEWAL_FORM+'\n'+ENROLL)
+MON = Draft(date(2027,1,4),'education','Compare your actual usage. '+ENROLL,'Compare your actual usage','education')
+WED = Draft(date(2027,1,6),'renewal','Request a free reminder: '+RENEWAL_FORM+'\n'+ENROLL,'Request a free renewal reminder','renewal')
 
 
 class FakeFacebook:
@@ -29,13 +31,15 @@ class FakeFacebook:
         self.verified=True
     def list_edge(self,edge,params):
         return list(self.published if edge=='posts' else self.scheduled)
-    def call(self,endpoint,data,post):
-        assert self.verified and endpoint=='123/feed' and post
+    def call(self,endpoint,data,post,files):
+        assert self.verified and endpoint=='123/photos' and post
         assert data['published']=='false'
+        assert files['source'][2]=='image/png'
+        assert files['source'][1].read(8)==b'\x89PNG\r\n\x1a\n'
         self.requests.append(data)
         if self.mode=='fail': raise RuntimeError('uncertain mock failure')
         if self.mode=='ok':
-            self.scheduled.append({'id':str(len(self.requests)), 'message':data['message'],
+            self.scheduled.append({'id':str(len(self.requests)), 'message':data['caption'],
                                    'scheduled_publish_time':data['scheduled_publish_time']})
         return {'id':str(len(self.requests))}
 
@@ -51,7 +55,7 @@ class TestEvergreen(unittest.TestCase):
         self.fb=FakeFacebook()
     def batch(self, approved, drafts=(MON,WED)):
         (self.batches/'2027-01.json').write_text(json.dumps({'month':'2027-01','approved':approved,
-          'posts':[{'date':d.day.isoformat(),'category':d.category,'caption':d.caption} for d in drafts]}))
+          'posts':[{'date':d.day.isoformat(),'category':d.category,'caption':d.caption,'headline':d.headline or 'A valid sample headline','theme':d.theme if d.category!='renewal' else 'renewal'} for d in drafts]}))
     def publish(self,schedule=True):
         return run(self.fb,schedule,self.batches,self.out,clock=lambda:NOW,sleep=lambda x:None)
     def manifest(self):
@@ -64,13 +68,21 @@ class TestEvergreen(unittest.TestCase):
         m=self.publish(False)
         self.assertEqual(len(m['posts']),2)
         self.assertFalse(m['posts'][0]['approved'])
+        self.assertTrue((self.out/m['posts'][0]['image']).is_file())
         self.assertEqual(len(self.fb.requests),0)
+    def test_render_failure_blocks_all_writes(self):
+        self.batch(True)
+        with patch("evergreen_publish.make_evergreen",side_effect=ValueError("bad graphic")):
+            with self.assertRaises(ValueError): self.publish()
+        self.assertEqual(self.fb.requests,[])
+        self.assertTrue(manifest_safe(self.manifest()))
+
     def test_schedule_and_duplicate(self):
         self.batch(True)
         m=self.publish()
         self.assertEqual(len(self.fb.requests),2)
         self.assertTrue(all(p['status']=='scheduled_verified' for p in m['posts']))
-        self.assertIn('#LPBE20270104',self.fb.requests[0]['message'])
+        self.assertIn('#LPBE20270104',self.fb.requests[0]['caption'])
         self.assertEqual(self.publish()['posts'],[])
         self.assertEqual(len(self.fb.requests),2)
     def test_uncertain_post_is_not_safe(self):
@@ -110,6 +122,14 @@ class TestEvergreen(unittest.TestCase):
             with self.assertRaises(ValueError): load_batches(self.batches)
         self.batch('yes')
         with self.assertRaises(ValueError): load_batches(self.batches)
+    def test_graphics_render(self):
+        approved,pending=load_batches(Path(__file__).parent/'content'/'batches')
+        for draft in approved+pending:
+            path=make_evergreen(draft,self.out/(draft.day.isoformat()+'.png'))
+            with Image.open(path) as image:
+                self.assertEqual(image.size,(1080,1080))
+                self.assertEqual(image.format,'PNG')
+
     def test_repo_january_batch(self):
         approved,pending=load_batches(Path(__file__).parent/'content'/'batches')
         self.assertEqual(len([x for x in pending+approved if x.day.month==1 and x.day.year==2027]),8)

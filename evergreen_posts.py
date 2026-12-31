@@ -21,6 +21,8 @@ class Draft:
     day: date
     category: str
     caption: str
+    headline: str = ''
+    theme: str = 'education'
 
     @property
     def marker(self):
@@ -43,7 +45,7 @@ def load_batches(directory: Path):
         if not re.fullmatch(r'\d{4}-\d{2}', data['month']) or path.stem != data['month']:
             raise ValueError(f'Invalid month: {path.name}')
         for raw in data['posts']:
-            if not isinstance(raw, dict) or set(raw) != {'date', 'category', 'caption'}:
+            if not isinstance(raw, dict) or set(raw) != {'date', 'category', 'caption', 'headline', 'theme'}:
                 raise ValueError('Invalid evergreen post structure')
             day = date.fromisoformat(raw['date'])
             if day.isoformat()[:7] != data['month'] or day in seen_days:
@@ -51,6 +53,12 @@ def load_batches(directory: Path):
             cat = raw['category']
             if (day.weekday(), cat) not in ((0, 'education'), (2, 'renewal'), (2, 'savings')):
                 raise ValueError('Use Monday education or Wednesday renewal/savings')
+            headline = raw['headline']
+            theme = raw['theme']
+            if not isinstance(headline, str) or not 8 <= len(headline.strip()) <= 105 or '\n' in headline or 'http' in headline.lower():
+                raise ValueError('Invalid graphic headline')
+            if theme not in ('education','renewal','savings','moving') or (cat == 'renewal' and theme != 'renewal'):
+                raise ValueError('Invalid graphic theme')
             caption = raw['caption']
             if not isinstance(caption, str) or not 20 <= len(caption.strip()) <= 1800:
                 raise ValueError('Invalid caption length')
@@ -70,7 +78,7 @@ def load_batches(directory: Path):
             if data['approved']:
                 captions.add(normalized)
             seen_days.add(day)
-            (approved if data['approved'] else pending).append(Draft(day, cat, caption))
+            (approved if data['approved'] else pending).append(Draft(day, cat, caption, headline.strip(), theme))
     return sorted(approved, key=lambda p:p.day), sorted(pending, key=lambda p:p.day)
 
 
