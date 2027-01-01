@@ -1,10 +1,10 @@
-Lubbock electricity rate update | December 25, 2026
+Lubbock electricity rate update | January 01, 2027
 
 ZIP 79414 — lowest listed fixed rates at 500 kWh/month:
-6 months: 12.9¢/kWh (+0.0¢ vs prior weekly snapshot)
-12 months: 13.9¢/kWh (+0.0¢ vs prior weekly snapshot)
-24 months: 14.7¢/kWh (-0.1¢ vs prior weekly snapshot)
-36 months: 15.3¢/kWh (-0.1¢ vs prior weekly snapshot)
+6 months: 12.5¢/kWh (-0.4¢ vs prior weekly snapshot)
+12 months: 13.6¢/kWh (-0.3¢ vs prior weekly snapshot)
+24 months: 14.5¢/kWh (-0.2¢ vs prior weekly snapshot)
+36 months: 15.2¢/kWh (-0.1¢ vs prior weekly snapshot)
 
 Rates and availability may change; delivery charges may change. Check the plan’s Electricity Facts Label before enrolling.
 Compare plans for your ZIP: https://www.energyego.co/br/lubbockpowerbroker

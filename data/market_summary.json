@@ -1,5 +1,5 @@
 {
-  "collected_at": "2026-12-25T12:44:21-06:00",
+  "collected_at": "2027-01-01T13:54:17-06:00",
   "source": "https://www.energyego.co/br/lubbockpowerbroker",
   "dashboard": "https://shaunkmorgan.github.io/lubbock-electricity-rates/",
   "usage_kwh": [
@@ -11,3332 +11,3332 @@
   "zips": {
     "79414": {
       "status": "ok",
-      "plan_count": 34,
+      "plan_count": 16,
       "terms": {
         "3": {
           "500": {
-            "rate": 13.3,
+            "rate": 12.6,
             "provider": "APG&E",
             "plan": "Energy Ego 3",
             "efl": "https://artemis-api.apge.com/api/v1/document?documentId=73&offerCode=ISGTX_LPL_NA_NA_RES_FPR_SD0_T3_NEW",
-            "median": 13.5,
-            "prior_at": "2026-12-18T11:43:59-06:00",
-            "change": -0.2
+            "median": 12.8,
+            "prior_at": "2026-12-25T12:44:21-06:00",
+            "change": -0.7
           },
           "1000": {
-            "rate": 13.1,
+            "rate": 12.3,
             "provider": "APG&E",
             "plan": "Energy Ego 3",
             "efl": "https://artemis-api.apge.com/api/v1/document?documentId=73&offerCode=ISGTX_LPL_NA_NA_RES_FPR_SD0_T3_NEW",
-            "median": 13.25,
-            "prior_at": "2026-12-18T11:43:59-06:00",
-            "change": -0.1
+            "median": 12.5,
+            "prior_at": "2026-12-25T12:44:21-06:00",
+            "change": -0.8
           },
           "2000": {
-            "rate": 12.9,
+            "rate": 12.2,
             "provider": "APG&E",
             "plan": "Energy Ego 3",
             "efl": "https://artemis-api.apge.com/api/v1/document?documentId=73&offerCode=ISGTX_LPL_NA_NA_RES_FPR_SD0_T3_NEW",
-            "median": 13.1,
-            "prior_at": "2026-12-18T11:43:59-06:00",
-            "change": -0.2
+            "median": 12.4,
+            "prior_at": "2026-12-25T12:44:21-06:00",
+            "change": -0.7
           }
         },
         "6": {
           "500": {
-            "rate": 12.9,
-            "provider": "APG&E",
-            "plan": "Energy Ego 6",
-            "efl": "https://artemis-api.apge.com/api/v1/document?documentId=73&offerCode=ISGTX_LPL_NA_NA_RES_FPR_SD0_T6_NEW",
-            "median": 14.0,
-            "prior_at": "2026-12-18T11:43:59-06:00",
-            "change": 0.0
-          },
-          "1000": {
-            "rate": 12.6,
-            "provider": "APG&E",
-            "plan": "Energy Ego 6",
-            "efl": "https://artemis-api.apge.com/api/v1/document?documentId=73&offerCode=ISGTX_LPL_NA_NA_RES_FPR_SD0_T6_NEW",
-            "median": 13.7,
-            "prior_at": "2026-12-18T11:43:59-06:00",
-            "change": 0.0
-          },
-          "2000": {
             "rate": 12.5,
             "provider": "APG&E",
             "plan": "Energy Ego 6",
             "efl": "https://artemis-api.apge.com/api/v1/document?documentId=73&offerCode=ISGTX_LPL_NA_NA_RES_FPR_SD0_T6_NEW",
-            "median": 13.6,
-            "prior_at": "2026-12-18T11:43:59-06:00",
-            "change": 0.0
+            "median": 12.65,
+            "prior_at": "2026-12-25T12:44:21-06:00",
+            "change": -0.4
+          },
+          "1000": {
+            "rate": 12.2,
+            "provider": "APG&E",
+            "plan": "Energy Ego 6",
+            "efl": "https://artemis-api.apge.com/api/v1/document?documentId=73&offerCode=ISGTX_LPL_NA_NA_RES_FPR_SD0_T6_NEW",
+            "median": 12.4,
+            "prior_at": "2026-12-25T12:44:21-06:00",
+            "change": -0.4
+          },
+          "2000": {
+            "rate": 12.1,
+            "provider": "APG&E",
+            "plan": "Energy Ego 6",
+            "efl": "https://artemis-api.apge.com/api/v1/document?documentId=73&offerCode=ISGTX_LPL_NA_NA_RES_FPR_SD0_T6_NEW",
+            "median": 12.3,
+            "prior_at": "2026-12-25T12:44:21-06:00",
+            "change": -0.4
           }
         },
         "9": {
           "500": {
-            "rate": 13.9,
-            "provider": "APG&E",
-            "plan": "Energy Ego 9",
-            "efl": "https://artemis-api.apge.com/api/v1/document?documentId=73&offerCode=ISGTX_LPL_NA_NA_RES_FPR_SD0_T9_NEW",
-            "median": 14.3,
-            "prior_at": "2026-12-18T11:43:59-06:00",
-            "change": -0.1
-          },
-          "1000": {
             "rate": 13.7,
             "provider": "APG&E",
             "plan": "Energy Ego 9",
             "efl": "https://artemis-api.apge.com/api/v1/document?documentId=73&offerCode=ISGTX_LPL_NA_NA_RES_FPR_SD0_T9_NEW",
-            "median": 14.1,
-            "prior_at": "2026-12-18T11:43:59-06:00",
-            "change": 0.0
+            "median": 13.85,
+            "prior_at": "2026-12-25T12:44:21-06:00",
+            "change": -0.2
           },
-          "2000": {
-            "rate": 13.5,
+          "1000": {
+            "rate": 13.4,
             "provider": "APG&E",
             "plan": "Energy Ego 9",
             "efl": "https://artemis-api.apge.com/api/v1/document?documentId=73&offerCode=ISGTX_LPL_NA_NA_RES_FPR_SD0_T9_NEW",
-            "median": 13.9,
-            "prior_at": "2026-12-18T11:43:59-06:00",
-            "change": -0.1
+            "median": 13.6,
+            "prior_at": "2026-12-25T12:44:21-06:00",
+            "change": -0.3
+          },
+          "2000": {
+            "rate": 13.3,
+            "provider": "APG&E",
+            "plan": "Energy Ego 9",
+            "efl": "https://artemis-api.apge.com/api/v1/document?documentId=73&offerCode=ISGTX_LPL_NA_NA_RES_FPR_SD0_T9_NEW",
+            "median": 13.5,
+            "prior_at": "2026-12-25T12:44:21-06:00",
+            "change": -0.2
           }
         },
         "10": {
           "500": {
-            "rate": 13.9,
+            "rate": 13.6,
             "provider": "APG&E",
             "plan": "Energy Ego 10",
             "efl": "https://artemis-api.apge.com/api/v1/document?documentId=73&offerCode=ISGTX_LPL_NA_NA_RES_FPR_SD0_T10_NEW",
-            "median": 14.1,
-            "prior_at": "2026-12-18T11:43:59-06:00",
-            "change": -0.1
+            "median": 13.8,
+            "prior_at": "2026-12-25T12:44:21-06:00",
+            "change": -0.3
           },
           "1000": {
-            "rate": 13.7,
+            "rate": 13.4,
             "provider": "APG&E",
             "plan": "Energy Ego 10",
             "efl": "https://artemis-api.apge.com/api/v1/document?documentId=73&offerCode=ISGTX_LPL_NA_NA_RES_FPR_SD0_T10_NEW",
-            "median": 13.85,
-            "prior_at": "2026-12-18T11:43:59-06:00",
-            "change": 0.0
+            "median": 13.6,
+            "prior_at": "2026-12-25T12:44:21-06:00",
+            "change": -0.3
           },
           "2000": {
-            "rate": 13.5,
+            "rate": 13.3,
             "provider": "APG&E",
             "plan": "Energy Ego 10",
             "efl": "https://artemis-api.apge.com/api/v1/document?documentId=73&offerCode=ISGTX_LPL_NA_NA_RES_FPR_SD0_T10_NEW",
-            "median": 13.7,
-            "prior_at": "2026-12-18T11:43:59-06:00",
-            "change": -0.1
+            "median": 13.45,
+            "prior_at": "2026-12-25T12:44:21-06:00",
+            "change": -0.2
           }
         },
         "12": {
           "500": {
-            "rate": 13.9,
-            "provider": "APG&E",
-            "plan": "Energy Ego 12",
-            "efl": "https://artemis-api.apge.com/api/v1/document?documentId=73&offerCode=ISGTX_LPL_NA_NA_RES_FPR_SD0_T12_NEW",
-            "median": 15.3,
-            "prior_at": "2026-12-18T11:43:59-06:00",
-            "change": 0.0
-          },
-          "1000": {
             "rate": 13.6,
             "provider": "APG&E",
             "plan": "Energy Ego 12",
             "efl": "https://artemis-api.apge.com/api/v1/document?documentId=73&offerCode=ISGTX_LPL_NA_NA_RES_FPR_SD0_T12_NEW",
-            "median": 15.0,
-            "prior_at": "2026-12-18T11:43:59-06:00",
-            "change": -0.1
+            "median": 13.8,
+            "prior_at": "2026-12-25T12:44:21-06:00",
+            "change": -0.3
           },
-          "2000": {
-            "rate": 13.5,
+          "1000": {
+            "rate": 13.4,
             "provider": "APG&E",
             "plan": "Energy Ego 12",
             "efl": "https://artemis-api.apge.com/api/v1/document?documentId=73&offerCode=ISGTX_LPL_NA_NA_RES_FPR_SD0_T12_NEW",
-            "median": 14.9,
-            "prior_at": "2026-12-18T11:43:59-06:00",
-            "change": -0.1
+            "median": 13.6,
+            "prior_at": "2026-12-25T12:44:21-06:00",
+            "change": -0.2
+          },
+          "2000": {
+            "rate": 13.3,
+            "provider": "APG&E",
+            "plan": "Energy Ego 12",
+            "efl": "https://artemis-api.apge.com/api/v1/document?documentId=73&offerCode=ISGTX_LPL_NA_NA_RES_FPR_SD0_T12_NEW",
+            "median": 13.45,
+            "prior_at": "2026-12-25T12:44:21-06:00",
+            "change": -0.2
           }
         },
         "15": {
           "500": {
-            "rate": 14.2,
+            "rate": 13.9,
             "provider": "APG&E",
             "plan": "Energy Ego 15",
             "efl": "https://artemis-api.apge.com/api/v1/document?documentId=73&offerCode=ISGTX_LPL_NA_NA_RES_FPR_SD0_T15_NEW",
-            "median": 14.6,
-            "prior_at": "2026-12-18T11:43:59-06:00",
-            "change": -0.1
+            "median": 14.1,
+            "prior_at": "2026-12-25T12:44:21-06:00",
+            "change": -0.3
           },
           "1000": {
-            "rate": 14.0,
+            "rate": 13.7,
             "provider": "APG&E",
             "plan": "Energy Ego 15",
             "efl": "https://artemis-api.apge.com/api/v1/document?documentId=73&offerCode=ISGTX_LPL_NA_NA_RES_FPR_SD0_T15_NEW",
-            "median": 14.3,
-            "prior_at": "2026-12-18T11:43:59-06:00",
-            "change": 0.0
+            "median": 13.9,
+            "prior_at": "2026-12-25T12:44:21-06:00",
+            "change": -0.3
           },
           "2000": {
-            "rate": 13.8,
+            "rate": 13.6,
             "provider": "APG&E",
             "plan": "Energy Ego 15",
             "efl": "https://artemis-api.apge.com/api/v1/document?documentId=73&offerCode=ISGTX_LPL_NA_NA_RES_FPR_SD0_T15_NEW",
-            "median": 14.2,
-            "prior_at": "2026-12-18T11:43:59-06:00",
-            "change": -0.1
+            "median": 13.8,
+            "prior_at": "2026-12-25T12:44:21-06:00",
+            "change": -0.2
           }
         },
         "24": {
           "500": {
-            "rate": 14.7,
+            "rate": 14.5,
             "provider": "APG&E",
             "plan": "Energy Ego 24",
             "efl": "https://artemis-api.apge.com/api/v1/document?documentId=73&offerCode=ISGTX_LPL_NA_NA_RES_FPR_SD0_T24_NEW",
-            "median": 16.1,
-            "prior_at": "2026-12-18T11:43:59-06:00",
-            "change": -0.1
+            "median": 14.7,
+            "prior_at": "2026-12-25T12:44:21-06:00",
+            "change": -0.2
           },
           "1000": {
-            "rate": 14.4,
-            "provider": "APG&E",
-            "plan": "Energy Ego 24",
-            "efl": "https://artemis-api.apge.com/api/v1/document?documentId=73&offerCode=ISGTX_LPL_NA_NA_RES_FPR_SD0_T24_NEW",
-            "median": 15.8,
-            "prior_at": "2026-12-18T11:43:59-06:00",
-            "change": -0.1
-          },
-          "2000": {
             "rate": 14.3,
             "provider": "APG&E",
             "plan": "Energy Ego 24",
             "efl": "https://artemis-api.apge.com/api/v1/document?documentId=73&offerCode=ISGTX_LPL_NA_NA_RES_FPR_SD0_T24_NEW",
-            "median": 15.7,
-            "prior_at": "2026-12-18T11:43:59-06:00",
+            "median": 14.5,
+            "prior_at": "2026-12-25T12:44:21-06:00",
             "change": -0.1
+          },
+          "2000": {
+            "rate": 14.1,
+            "provider": "APG&E",
+            "plan": "Energy Ego 24",
+            "efl": "https://artemis-api.apge.com/api/v1/document?documentId=73&offerCode=ISGTX_LPL_NA_NA_RES_FPR_SD0_T24_NEW",
+            "median": 14.3,
+            "prior_at": "2026-12-25T12:44:21-06:00",
+            "change": -0.2
           }
         },
         "36": {
           "500": {
-            "rate": 15.3,
+            "rate": 15.2,
             "provider": "APG&E",
             "plan": "Energy Ego 36",
             "efl": "https://artemis-api.apge.com/api/v1/document?documentId=73&offerCode=ISGTX_LPL_NA_NA_RES_FPR_SD0_T36_NEW",
-            "median": 16.7,
-            "prior_at": "2026-12-18T11:43:59-06:00",
+            "median": 15.4,
+            "prior_at": "2026-12-25T12:44:21-06:00",
             "change": -0.1
           },
           "1000": {
-            "rate": 15.1,
-            "provider": "APG&E",
-            "plan": "Energy Ego 36",
-            "efl": "https://artemis-api.apge.com/api/v1/document?documentId=73&offerCode=ISGTX_LPL_NA_NA_RES_FPR_SD0_T36_NEW",
-            "median": 16.2,
-            "prior_at": "2026-12-18T11:43:59-06:00",
-            "change": -0.1
-          },
-          "2000": {
             "rate": 15.0,
             "provider": "APG&E",
             "plan": "Energy Ego 36",
             "efl": "https://artemis-api.apge.com/api/v1/document?documentId=73&offerCode=ISGTX_LPL_NA_NA_RES_FPR_SD0_T36_NEW",
-            "median": 15.95,
-            "prior_at": "2026-12-18T11:43:59-06:00",
-            "change": 0.0
+            "median": 15.15,
+            "prior_at": "2026-12-25T12:44:21-06:00",
+            "change": -0.1
+          },
+          "2000": {
+            "rate": 14.8,
+            "provider": "APG&E",
+            "plan": "Energy Ego 36",
+            "efl": "https://artemis-api.apge.com/api/v1/document?documentId=73&offerCode=ISGTX_LPL_NA_NA_RES_FPR_SD0_T36_NEW",
+            "median": 15.0,
+            "prior_at": "2026-12-25T12:44:21-06:00",
+            "change": -0.2
           }
         }
       }
     },
     "79407": {
       "status": "ok",
-      "plan_count": 34,
+      "plan_count": 16,
       "terms": {
         "3": {
           "500": {
-            "rate": 13.3,
+            "rate": 12.6,
             "provider": "APG&E",
             "plan": "Energy Ego 3",
             "efl": "https://artemis-api.apge.com/api/v1/document?documentId=73&offerCode=ISGTX_LPL_NA_NA_RES_FPR_SD0_T3_NEW",
-            "median": 13.5,
-            "prior_at": "2026-12-18T11:43:59-06:00",
-            "change": -0.2
+            "median": 12.8,
+            "prior_at": "2026-12-25T12:44:21-06:00",
+            "change": -0.7
           },
           "1000": {
-            "rate": 13.1,
+            "rate": 12.3,
             "provider": "APG&E",
             "plan": "Energy Ego 3",
             "efl": "https://artemis-api.apge.com/api/v1/document?documentId=73&offerCode=ISGTX_LPL_NA_NA_RES_FPR_SD0_T3_NEW",
-            "median": 13.25,
-            "prior_at": "2026-12-18T11:43:59-06:00",
-            "change": -0.1
+            "median": 12.5,
+            "prior_at": "2026-12-25T12:44:21-06:00",
+            "change": -0.8
           },
           "2000": {
-            "rate": 12.9,
+            "rate": 12.2,
             "provider": "APG&E",
             "plan": "Energy Ego 3",
             "efl": "https://artemis-api.apge.com/api/v1/document?documentId=73&offerCode=ISGTX_LPL_NA_NA_RES_FPR_SD0_T3_NEW",
-            "median": 13.1,
-            "prior_at": "2026-12-18T11:43:59-06:00",
-            "change": -0.2
+            "median": 12.4,
+            "prior_at": "2026-12-25T12:44:21-06:00",
+            "change": -0.7
           }
         },
         "6": {
           "500": {
-            "rate": 12.9,
-            "provider": "APG&E",
-            "plan": "Energy Ego 6",
-            "efl": "https://artemis-api.apge.com/api/v1/document?documentId=73&offerCode=ISGTX_LPL_NA_NA_RES_FPR_SD0_T6_NEW",
-            "median": 14.0,
-            "prior_at": "2026-12-18T11:43:59-06:00",
-            "change": 0.0
-          },
-          "1000": {
-            "rate": 12.6,
-            "provider": "APG&E",
-            "plan": "Energy Ego 6",
-            "efl": "https://artemis-api.apge.com/api/v1/document?documentId=73&offerCode=ISGTX_LPL_NA_NA_RES_FPR_SD0_T6_NEW",
-            "median": 13.7,
-            "prior_at": "2026-12-18T11:43:59-06:00",
-            "change": 0.0
-          },
-          "2000": {
             "rate": 12.5,
             "provider": "APG&E",
             "plan": "Energy Ego 6",
             "efl": "https://artemis-api.apge.com/api/v1/document?documentId=73&offerCode=ISGTX_LPL_NA_NA_RES_FPR_SD0_T6_NEW",
-            "median": 13.6,
-            "prior_at": "2026-12-18T11:43:59-06:00",
-            "change": 0.0
+            "median": 12.65,
+            "prior_at": "2026-12-25T12:44:21-06:00",
+            "change": -0.4
+          },
+          "1000": {
+            "rate": 12.2,
+            "provider": "APG&E",
+            "plan": "Energy Ego 6",
+            "efl": "https://artemis-api.apge.com/api/v1/document?documentId=73&offerCode=ISGTX_LPL_NA_NA_RES_FPR_SD0_T6_NEW",
+            "median": 12.4,
+            "prior_at": "2026-12-25T12:44:21-06:00",
+            "change": -0.4
+          },
+          "2000": {
+            "rate": 12.1,
+            "provider": "APG&E",
+            "plan": "Energy Ego 6",
+            "efl": "https://artemis-api.apge.com/api/v1/document?documentId=73&offerCode=ISGTX_LPL_NA_NA_RES_FPR_SD0_T6_NEW",
+            "median": 12.3,
+            "prior_at": "2026-12-25T12:44:21-06:00",
+            "change": -0.4
           }
         },
         "9": {
           "500": {
-            "rate": 13.9,
-            "provider": "APG&E",
-            "plan": "Energy Ego 9",
-            "efl": "https://artemis-api.apge.com/api/v1/document?documentId=73&offerCode=ISGTX_LPL_NA_NA_RES_FPR_SD0_T9_NEW",
-            "median": 14.3,
-            "prior_at": "2026-12-18T11:43:59-06:00",
-            "change": -0.1
-          },
-          "1000": {
             "rate": 13.7,
             "provider": "APG&E",
             "plan": "Energy Ego 9",
             "efl": "https://artemis-api.apge.com/api/v1/document?documentId=73&offerCode=ISGTX_LPL_NA_NA_RES_FPR_SD0_T9_NEW",
-            "median": 14.1,
-            "prior_at": "2026-12-18T11:43:59-06:00",
-            "change": 0.0
+            "median": 13.85,
+            "prior_at": "2026-12-25T12:44:21-06:00",
+            "change": -0.2
           },
-          "2000": {
-            "rate": 13.5,
+          "1000": {
+            "rate": 13.4,
             "provider": "APG&E",
             "plan": "Energy Ego 9",
             "efl": "https://artemis-api.apge.com/api/v1/document?documentId=73&offerCode=ISGTX_LPL_NA_NA_RES_FPR_SD0_T9_NEW",
-            "median": 13.9,
-            "prior_at": "2026-12-18T11:43:59-06:00",
-            "change": -0.1
+            "median": 13.6,
+            "prior_at": "2026-12-25T12:44:21-06:00",
+            "change": -0.3
+          },
+          "2000": {
+            "rate": 13.3,
+            "provider": "APG&E",
+            "plan": "Energy Ego 9",
+            "efl": "https://artemis-api.apge.com/api/v1/document?documentId=73&offerCode=ISGTX_LPL_NA_NA_RES_FPR_SD0_T9_NEW",
+            "median": 13.5,
+            "prior_at": "2026-12-25T12:44:21-06:00",
+            "change": -0.2
           }
         },
         "10": {
           "500": {
-            "rate": 13.9,
+            "rate": 13.6,
             "provider": "APG&E",
             "plan": "Energy Ego 10",
             "efl": "https://artemis-api.apge.com/api/v1/document?documentId=73&offerCode=ISGTX_LPL_NA_NA_RES_FPR_SD0_T10_NEW",
-            "median": 14.1,
-            "prior_at": "2026-12-18T11:43:59-06:00",
-            "change": -0.1
+            "median": 13.8,
+            "prior_at": "2026-12-25T12:44:21-06:00",
+            "change": -0.3
           },
           "1000": {
-            "rate": 13.7,
+            "rate": 13.4,
             "provider": "APG&E",
             "plan": "Energy Ego 10",
             "efl": "https://artemis-api.apge.com/api/v1/document?documentId=73&offerCode=ISGTX_LPL_NA_NA_RES_FPR_SD0_T10_NEW",
-            "median": 13.85,
-            "prior_at": "2026-12-18T11:43:59-06:00",
-            "change": 0.0
+            "median": 13.6,
+            "prior_at": "2026-12-25T12:44:21-06:00",
+            "change": -0.3
           },
           "2000": {
-            "rate": 13.5,
+            "rate": 13.3,
             "provider": "APG&E",
             "plan": "Energy Ego 10",
             "efl": "https://artemis-api.apge.com/api/v1/document?documentId=73&offerCode=ISGTX_LPL_NA_NA_RES_FPR_SD0_T10_NEW",
-            "median": 13.7,
-            "prior_at": "2026-12-18T11:43:59-06:00",
-            "change": -0.1
+            "median": 13.45,
+            "prior_at": "2026-12-25T12:44:21-06:00",
+            "change": -0.2
           }
         },
         "12": {
           "500": {
-            "rate": 13.9,
-            "provider": "APG&E",
-            "plan": "Energy Ego 12",
-            "efl": "https://artemis-api.apge.com/api/v1/document?documentId=73&offerCode=ISGTX_LPL_NA_NA_RES_FPR_SD0_T12_NEW",
-            "median": 15.3,
-            "prior_at": "2026-12-18T11:43:59-06:00",
-            "change": 0.0
-          },
-          "1000": {
             "rate": 13.6,
             "provider": "APG&E",
             "plan": "Energy Ego 12",
             "efl": "https://artemis-api.apge.com/api/v1/document?documentId=73&offerCode=ISGTX_LPL_NA_NA_RES_FPR_SD0_T12_NEW",
-            "median": 15.0,
-            "prior_at": "2026-12-18T11:43:59-06:00",
-            "change": -0.1
+            "median": 13.8,
+            "prior_at": "2026-12-25T12:44:21-06:00",
+            "change": -0.3
           },
-          "2000": {
-            "rate": 13.5,
+          "1000": {
+            "rate": 13.4,
             "provider": "APG&E",
             "plan": "Energy Ego 12",
             "efl": "https://artemis-api.apge.com/api/v1/document?documentId=73&offerCode=ISGTX_LPL_NA_NA_RES_FPR_SD0_T12_NEW",
-            "median": 14.9,
-            "prior_at": "2026-12-18T11:43:59-06:00",
-            "change": -0.1
+            "median": 13.6,
+            "prior_at": "2026-12-25T12:44:21-06:00",
+            "change": -0.2
+          },
+          "2000": {
+            "rate": 13.3,
+            "provider": "APG&E",
+            "plan": "Energy Ego 12",
+            "efl": "https://artemis-api.apge.com/api/v1/document?documentId=73&offerCode=ISGTX_LPL_NA_NA_RES_FPR_SD0_T12_NEW",
+            "median": 13.45,
+            "prior_at": "2026-12-25T12:44:21-06:00",
+            "change": -0.2
           }
         },
         "15": {
           "500": {
-            "rate": 14.2,
+            "rate": 13.9,
             "provider": "APG&E",
             "plan": "Energy Ego 15",
             "efl": "https://artemis-api.apge.com/api/v1/document?documentId=73&offerCode=ISGTX_LPL_NA_NA_RES_FPR_SD0_T15_NEW",
-            "median": 14.6,
-            "prior_at": "2026-12-18T11:43:59-06:00",
-            "change": -0.1
+            "median": 14.1,
+            "prior_at": "2026-12-25T12:44:21-06:00",
+            "change": -0.3
           },
           "1000": {
-            "rate": 14.0,
+            "rate": 13.7,
             "provider": "APG&E",
             "plan": "Energy Ego 15",
             "efl": "https://artemis-api.apge.com/api/v1/document?documentId=73&offerCode=ISGTX_LPL_NA_NA_RES_FPR_SD0_T15_NEW",
-            "median": 14.3,
-            "prior_at": "2026-12-18T11:43:59-06:00",
-            "change": 0.0
+            "median": 13.9,
+            "prior_at": "2026-12-25T12:44:21-06:00",
+            "change": -0.3
           },
           "2000": {
-            "rate": 13.8,
+            "rate": 13.6,
             "provider": "APG&E",
             "plan": "Energy Ego 15",
             "efl": "https://artemis-api.apge.com/api/v1/document?documentId=73&offerCode=ISGTX_LPL_NA_NA_RES_FPR_SD0_T15_NEW",
-            "median": 14.2,
-            "prior_at": "2026-12-18T11:43:59-06:00",
-            "change": -0.1
+            "median": 13.8,
+            "prior_at": "2026-12-25T12:44:21-06:00",
+            "change": -0.2
           }
         },
         "24": {
           "500": {
-            "rate": 14.7,
+            "rate": 14.5,
             "provider": "APG&E",
             "plan": "Energy Ego 24",
             "efl": "https://artemis-api.apge.com/api/v1/document?documentId=73&offerCode=ISGTX_LPL_NA_NA_RES_FPR_SD0_T24_NEW",
-            "median": 16.1,
-            "prior_at": "2026-12-18T11:43:59-06:00",
-            "change": -0.1
+            "median": 14.7,
+            "prior_at": "2026-12-25T12:44:21-06:00",
+            "change": -0.2
           },
           "1000": {
-            "rate": 14.4,
-            "provider": "APG&E",
-            "plan": "Energy Ego 24",
-            "efl": "https://artemis-api.apge.com/api/v1/document?documentId=73&offerCode=ISGTX_LPL_NA_NA_RES_FPR_SD0_T24_NEW",
-            "median": 15.8,
-            "prior_at": "2026-12-18T11:43:59-06:00",
-            "change": -0.1
-          },
-          "2000": {
             "rate": 14.3,
             "provider": "APG&E",
             "plan": "Energy Ego 24",
             "efl": "https://artemis-api.apge.com/api/v1/document?documentId=73&offerCode=ISGTX_LPL_NA_NA_RES_FPR_SD0_T24_NEW",
-            "median": 15.7,
-            "prior_at": "2026-12-18T11:43:59-06:00",
+            "median": 14.5,
+            "prior_at": "2026-12-25T12:44:21-06:00",
             "change": -0.1
+          },
+          "2000": {
+            "rate": 14.1,
+            "provider": "APG&E",
+            "plan": "Energy Ego 24",
+            "efl": "https://artemis-api.apge.com/api/v1/document?documentId=73&offerCode=ISGTX_LPL_NA_NA_RES_FPR_SD0_T24_NEW",
+            "median": 14.3,
+            "prior_at": "2026-12-25T12:44:21-06:00",
+            "change": -0.2
           }
         },
         "36": {
           "500": {
-            "rate": 15.3,
+            "rate": 15.2,
             "provider": "APG&E",
             "plan": "Energy Ego 36",
             "efl": "https://artemis-api.apge.com/api/v1/document?documentId=73&offerCode=ISGTX_LPL_NA_NA_RES_FPR_SD0_T36_NEW",
-            "median": 16.7,
-            "prior_at": "2026-12-18T11:43:59-06:00",
+            "median": 15.4,
+            "prior_at": "2026-12-25T12:44:21-06:00",
             "change": -0.1
           },
           "1000": {
-            "rate": 15.1,
-            "provider": "APG&E",
-            "plan": "Energy Ego 36",
-            "efl": "https://artemis-api.apge.com/api/v1/document?documentId=73&offerCode=ISGTX_LPL_NA_NA_RES_FPR_SD0_T36_NEW",
-            "median": 16.2,
-            "prior_at": "2026-12-18T11:43:59-06:00",
-            "change": -0.1
-          },
-          "2000": {
             "rate": 15.0,
             "provider": "APG&E",
             "plan": "Energy Ego 36",
             "efl": "https://artemis-api.apge.com/api/v1/document?documentId=73&offerCode=ISGTX_LPL_NA_NA_RES_FPR_SD0_T36_NEW",
-            "median": 15.95,
-            "prior_at": "2026-12-18T11:43:59-06:00",
-            "change": 0.0
+            "median": 15.15,
+            "prior_at": "2026-12-25T12:44:21-06:00",
+            "change": -0.1
+          },
+          "2000": {
+            "rate": 14.8,
+            "provider": "APG&E",
+            "plan": "Energy Ego 36",
+            "efl": "https://artemis-api.apge.com/api/v1/document?documentId=73&offerCode=ISGTX_LPL_NA_NA_RES_FPR_SD0_T36_NEW",
+            "median": 15.0,
+            "prior_at": "2026-12-25T12:44:21-06:00",
+            "change": -0.2
           }
         }
       }
     },
     "79416": {
       "status": "ok",
-      "plan_count": 34,
+      "plan_count": 16,
       "terms": {
         "3": {
           "500": {
-            "rate": 13.3,
+            "rate": 12.6,
             "provider": "APG&E",
             "plan": "Energy Ego 3",
             "efl": "https://artemis-api.apge.com/api/v1/document?documentId=73&offerCode=ISGTX_LPL_NA_NA_RES_FPR_SD0_T3_NEW",
-            "median": 13.5,
-            "prior_at": "2026-12-18T11:43:59-06:00",
-            "change": -0.2
+            "median": 12.8,
+            "prior_at": "2026-12-25T12:44:21-06:00",
+            "change": -0.7
           },
           "1000": {
-            "rate": 13.1,
+            "rate": 12.3,
             "provider": "APG&E",
             "plan": "Energy Ego 3",
             "efl": "https://artemis-api.apge.com/api/v1/document?documentId=73&offerCode=ISGTX_LPL_NA_NA_RES_FPR_SD0_T3_NEW",
-            "median": 13.25,
-            "prior_at": "2026-12-18T11:43:59-06:00",
-            "change": -0.1
+            "median": 12.5,
+            "prior_at": "2026-12-25T12:44:21-06:00",
+            "change": -0.8
           },
           "2000": {
-            "rate": 12.9,
+            "rate": 12.2,
             "provider": "APG&E",
             "plan": "Energy Ego 3",
             "efl": "https://artemis-api.apge.com/api/v1/document?documentId=73&offerCode=ISGTX_LPL_NA_NA_RES_FPR_SD0_T3_NEW",
-            "median": 13.1,
-            "prior_at": "2026-12-18T11:43:59-06:00",
-            "change": -0.2
+            "median": 12.4,
+            "prior_at": "2026-12-25T12:44:21-06:00",
+            "change": -0.7
           }
         },
         "6": {
           "500": {
-            "rate": 12.9,
-            "provider": "APG&E",
-            "plan": "Energy Ego 6",
-            "efl": "https://artemis-api.apge.com/api/v1/document?documentId=73&offerCode=ISGTX_LPL_NA_NA_RES_FPR_SD0_T6_NEW",
-            "median": 14.0,
-            "prior_at": "2026-12-18T11:43:59-06:00",
-            "change": 0.0
-          },
-          "1000": {
-            "rate": 12.6,
-            "provider": "APG&E",
-            "plan": "Energy Ego 6",
-            "efl": "https://artemis-api.apge.com/api/v1/document?documentId=73&offerCode=ISGTX_LPL_NA_NA_RES_FPR_SD0_T6_NEW",
-            "median": 13.7,
-            "prior_at": "2026-12-18T11:43:59-06:00",
-            "change": 0.0
-          },
-          "2000": {
             "rate": 12.5,
             "provider": "APG&E",
             "plan": "Energy Ego 6",
             "efl": "https://artemis-api.apge.com/api/v1/document?documentId=73&offerCode=ISGTX_LPL_NA_NA_RES_FPR_SD0_T6_NEW",
-            "median": 13.6,
-            "prior_at": "2026-12-18T11:43:59-06:00",
-            "change": 0.0
+            "median": 12.65,
+            "prior_at": "2026-12-25T12:44:21-06:00",
+            "change": -0.4
+          },
+          "1000": {
+            "rate": 12.2,
+            "provider": "APG&E",
+            "plan": "Energy Ego 6",
+            "efl": "https://artemis-api.apge.com/api/v1/document?documentId=73&offerCode=ISGTX_LPL_NA_NA_RES_FPR_SD0_T6_NEW",
+            "median": 12.4,
+            "prior_at": "2026-12-25T12:44:21-06:00",
+            "change": -0.4
+          },
+          "2000": {
+            "rate": 12.1,
+            "provider": "APG&E",
+            "plan": "Energy Ego 6",
+            "efl": "https://artemis-api.apge.com/api/v1/document?documentId=73&offerCode=ISGTX_LPL_NA_NA_RES_FPR_SD0_T6_NEW",
+            "median": 12.3,
+            "prior_at": "2026-12-25T12:44:21-06:00",
+            "change": -0.4
           }
         },
         "9": {
           "500": {
-            "rate": 13.9,
-            "provider": "APG&E",
-            "plan": "Energy Ego 9",
-            "efl": "https://artemis-api.apge.com/api/v1/document?documentId=73&offerCode=ISGTX_LPL_NA_NA_RES_FPR_SD0_T9_NEW",
-            "median": 14.3,
-            "prior_at": "2026-12-18T11:43:59-06:00",
-            "change": -0.1
-          },
-          "1000": {
             "rate": 13.7,
             "provider": "APG&E",
             "plan": "Energy Ego 9",
             "efl": "https://artemis-api.apge.com/api/v1/document?documentId=73&offerCode=ISGTX_LPL_NA_NA_RES_FPR_SD0_T9_NEW",
-            "median": 14.1,
-            "prior_at": "2026-12-18T11:43:59-06:00",
-            "change": 0.0
+            "median": 13.85,
+            "prior_at": "2026-12-25T12:44:21-06:00",
+            "change": -0.2
           },
-          "2000": {
-            "rate": 13.5,
+          "1000": {
+            "rate": 13.4,
             "provider": "APG&E",
             "plan": "Energy Ego 9",
             "efl": "https://artemis-api.apge.com/api/v1/document?documentId=73&offerCode=ISGTX_LPL_NA_NA_RES_FPR_SD0_T9_NEW",
-            "median": 13.9,
-            "prior_at": "2026-12-18T11:43:59-06:00",
-            "change": -0.1
+            "median": 13.6,
+            "prior_at": "2026-12-25T12:44:21-06:00",
+            "change": -0.3
+          },
+          "2000": {
+            "rate": 13.3,
+            "provider": "APG&E",
+            "plan": "Energy Ego 9",
+            "efl": "https://artemis-api.apge.com/api/v1/document?documentId=73&offerCode=ISGTX_LPL_NA_NA_RES_FPR_SD0_T9_NEW",
+            "median": 13.5,
+            "prior_at": "2026-12-25T12:44:21-06:00",
+            "change": -0.2
           }
         },
         "10": {
           "500": {
-            "rate": 13.9,
+            "rate": 13.6,
             "provider": "APG&E",
             "plan": "Energy Ego 10",
             "efl": "https://artemis-api.apge.com/api/v1/document?documentId=73&offerCode=ISGTX_LPL_NA_NA_RES_FPR_SD0_T10_NEW",
-            "median": 14.1,
-            "prior_at": "2026-12-18T11:43:59-06:00",
-            "change": -0.1
+            "median": 13.8,
+            "prior_at": "2026-12-25T12:44:21-06:00",
+            "change": -0.3
           },
           "1000": {
-            "rate": 13.7,
+            "rate": 13.4,
             "provider": "APG&E",
             "plan": "Energy Ego 10",
             "efl": "https://artemis-api.apge.com/api/v1/document?documentId=73&offerCode=ISGTX_LPL_NA_NA_RES_FPR_SD0_T10_NEW",
-            "median": 13.85,
-            "prior_at": "2026-12-18T11:43:59-06:00",
-            "change": 0.0
+            "median": 13.6,
+            "prior_at": "2026-12-25T12:44:21-06:00",
+            "change": -0.3
           },
           "2000": {
-            "rate": 13.5,
+            "rate": 13.3,
             "provider": "APG&E",
             "plan": "Energy Ego 10",
             "efl": "https://artemis-api.apge.com/api/v1/document?documentId=73&offerCode=ISGTX_LPL_NA_NA_RES_FPR_SD0_T10_NEW",
-            "median": 13.7,
-            "prior_at": "2026-12-18T11:43:59-06:00",
-            "change": -0.1
+            "median": 13.45,
+            "prior_at": "2026-12-25T12:44:21-06:00",
+            "change": -0.2
           }
         },
         "12": {
           "500": {
-            "rate": 13.9,
-            "provider": "APG&E",
-            "plan": "Energy Ego 12",
-            "efl": "https://artemis-api.apge.com/api/v1/document?documentId=73&offerCode=ISGTX_LPL_NA_NA_RES_FPR_SD0_T12_NEW",
-            "median": 15.3,
-            "prior_at": "2026-12-18T11:43:59-06:00",
-            "change": 0.0
-          },
-          "1000": {
             "rate": 13.6,
             "provider": "APG&E",
             "plan": "Energy Ego 12",
             "efl": "https://artemis-api.apge.com/api/v1/document?documentId=73&offerCode=ISGTX_LPL_NA_NA_RES_FPR_SD0_T12_NEW",
-            "median": 15.0,
-            "prior_at": "2026-12-18T11:43:59-06:00",
-            "change": -0.1
+            "median": 13.8,
+            "prior_at": "2026-12-25T12:44:21-06:00",
+            "change": -0.3
           },
-          "2000": {
-            "rate": 13.5,
+          "1000": {
+            "rate": 13.4,
             "provider": "APG&E",
             "plan": "Energy Ego 12",
             "efl": "https://artemis-api.apge.com/api/v1/document?documentId=73&offerCode=ISGTX_LPL_NA_NA_RES_FPR_SD0_T12_NEW",
-            "median": 14.9,
-            "prior_at": "2026-12-18T11:43:59-06:00",
-            "change": -0.1
+            "median": 13.6,
+            "prior_at": "2026-12-25T12:44:21-06:00",
+            "change": -0.2
+          },
+          "2000": {
+            "rate": 13.3,
+            "provider": "APG&E",
+            "plan": "Energy Ego 12",
+            "efl": "https://artemis-api.apge.com/api/v1/document?documentId=73&offerCode=ISGTX_LPL_NA_NA_RES_FPR_SD0_T12_NEW",
+            "median": 13.45,
+            "prior_at": "2026-12-25T12:44:21-06:00",
+            "change": -0.2
           }
         },
         "15": {
           "500": {
-            "rate": 14.2,
+            "rate": 13.9,
             "provider": "APG&E",
             "plan": "Energy Ego 15",
             "efl": "https://artemis-api.apge.com/api/v1/document?documentId=73&offerCode=ISGTX_LPL_NA_NA_RES_FPR_SD0_T15_NEW",
-            "median": 14.6,
-            "prior_at": "2026-12-18T11:43:59-06:00",
-            "change": -0.1
+            "median": 14.1,
+            "prior_at": "2026-12-25T12:44:21-06:00",
+            "change": -0.3
           },
           "1000": {
-            "rate": 14.0,
+            "rate": 13.7,
             "provider": "APG&E",
             "plan": "Energy Ego 15",
             "efl": "https://artemis-api.apge.com/api/v1/document?documentId=73&offerCode=ISGTX_LPL_NA_NA_RES_FPR_SD0_T15_NEW",
-            "median": 14.3,
-            "prior_at": "2026-12-18T11:43:59-06:00",
-            "change": 0.0
+            "median": 13.9,
+            "prior_at": "2026-12-25T12:44:21-06:00",
+            "change": -0.3
           },
           "2000": {
-            "rate": 13.8,
+            "rate": 13.6,
             "provider": "APG&E",
             "plan": "Energy Ego 15",
             "efl": "https://artemis-api.apge.com/api/v1/document?documentId=73&offerCode=ISGTX_LPL_NA_NA_RES_FPR_SD0_T15_NEW",
-            "median": 14.2,
-            "prior_at": "2026-12-18T11:43:59-06:00",
-            "change": -0.1
+            "median": 13.8,
+            "prior_at": "2026-12-25T12:44:21-06:00",
+            "change": -0.2
           }
         },
         "24": {
           "500": {
-            "rate": 14.7,
+            "rate": 14.5,
             "provider": "APG&E",
             "plan": "Energy Ego 24",
             "efl": "https://artemis-api.apge.com/api/v1/document?documentId=73&offerCode=ISGTX_LPL_NA_NA_RES_FPR_SD0_T24_NEW",
-            "median": 16.1,
-            "prior_at": "2026-12-18T11:43:59-06:00",
-            "change": -0.1
+            "median": 14.7,
+            "prior_at": "2026-12-25T12:44:21-06:00",
+            "change": -0.2
           },
           "1000": {
-            "rate": 14.4,
-            "provider": "APG&E",
-            "plan": "Energy Ego 24",
-            "efl": "https://artemis-api.apge.com/api/v1/document?documentId=73&offerCode=ISGTX_LPL_NA_NA_RES_FPR_SD0_T24_NEW",
-            "median": 15.8,
-            "prior_at": "2026-12-18T11:43:59-06:00",
-            "change": -0.1
-          },
-          "2000": {
             "rate": 14.3,
             "provider": "APG&E",
             "plan": "Energy Ego 24",
             "efl": "https://artemis-api.apge.com/api/v1/document?documentId=73&offerCode=ISGTX_LPL_NA_NA_RES_FPR_SD0_T24_NEW",
-            "median": 15.7,
-            "prior_at": "2026-12-18T11:43:59-06:00",
+            "median": 14.5,
+            "prior_at": "2026-12-25T12:44:21-06:00",
             "change": -0.1
+          },
+          "2000": {
+            "rate": 14.1,
+            "provider": "APG&E",
+            "plan": "Energy Ego 24",
+            "efl": "https://artemis-api.apge.com/api/v1/document?documentId=73&offerCode=ISGTX_LPL_NA_NA_RES_FPR_SD0_T24_NEW",
+            "median": 14.3,
+            "prior_at": "2026-12-25T12:44:21-06:00",
+            "change": -0.2
           }
         },
         "36": {
           "500": {
-            "rate": 15.3,
+            "rate": 15.2,
             "provider": "APG&E",
             "plan": "Energy Ego 36",
             "efl": "https://artemis-api.apge.com/api/v1/document?documentId=73&offerCode=ISGTX_LPL_NA_NA_RES_FPR_SD0_T36_NEW",
-            "median": 16.7,
-            "prior_at": "2026-12-18T11:43:59-06:00",
+            "median": 15.4,
+            "prior_at": "2026-12-25T12:44:21-06:00",
             "change": -0.1
           },
           "1000": {
-            "rate": 15.1,
-            "provider": "APG&E",
-            "plan": "Energy Ego 36",
-            "efl": "https://artemis-api.apge.com/api/v1/document?documentId=73&offerCode=ISGTX_LPL_NA_NA_RES_FPR_SD0_T36_NEW",
-            "median": 16.2,
-            "prior_at": "2026-12-18T11:43:59-06:00",
-            "change": -0.1
-          },
-          "2000": {
             "rate": 15.0,
             "provider": "APG&E",
             "plan": "Energy Ego 36",
             "efl": "https://artemis-api.apge.com/api/v1/document?documentId=73&offerCode=ISGTX_LPL_NA_NA_RES_FPR_SD0_T36_NEW",
-            "median": 15.95,
-            "prior_at": "2026-12-18T11:43:59-06:00",
-            "change": 0.0
+            "median": 15.15,
+            "prior_at": "2026-12-25T12:44:21-06:00",
+            "change": -0.1
+          },
+          "2000": {
+            "rate": 14.8,
+            "provider": "APG&E",
+            "plan": "Energy Ego 36",
+            "efl": "https://artemis-api.apge.com/api/v1/document?documentId=73&offerCode=ISGTX_LPL_NA_NA_RES_FPR_SD0_T36_NEW",
+            "median": 15.0,
+            "prior_at": "2026-12-25T12:44:21-06:00",
+            "change": -0.2
           }
         }
       }
     },
     "79413": {
       "status": "ok",
-      "plan_count": 34,
+      "plan_count": 16,
       "terms": {
         "3": {
           "500": {
-            "rate": 13.3,
+            "rate": 12.6,
             "provider": "APG&E",
             "plan": "Energy Ego 3",
             "efl": "https://artemis-api.apge.com/api/v1/document?documentId=73&offerCode=ISGTX_LPL_NA_NA_RES_FPR_SD0_T3_NEW",
-            "median": 13.5,
-            "prior_at": "2026-12-18T11:43:59-06:00",
-            "change": -0.2
+            "median": 12.8,
+            "prior_at": "2026-12-25T12:44:21-06:00",
+            "change": -0.7
           },
           "1000": {
-            "rate": 13.1,
+            "rate": 12.3,
             "provider": "APG&E",
             "plan": "Energy Ego 3",
             "efl": "https://artemis-api.apge.com/api/v1/document?documentId=73&offerCode=ISGTX_LPL_NA_NA_RES_FPR_SD0_T3_NEW",
-            "median": 13.25,
-            "prior_at": "2026-12-18T11:43:59-06:00",
-            "change": -0.1
+            "median": 12.5,
+            "prior_at": "2026-12-25T12:44:21-06:00",
+            "change": -0.8
           },
           "2000": {
-            "rate": 12.9,
+            "rate": 12.2,
             "provider": "APG&E",
             "plan": "Energy Ego 3",
             "efl": "https://artemis-api.apge.com/api/v1/document?documentId=73&offerCode=ISGTX_LPL_NA_NA_RES_FPR_SD0_T3_NEW",
-            "median": 13.1,
-            "prior_at": "2026-12-18T11:43:59-06:00",
-            "change": -0.2
+            "median": 12.4,
+            "prior_at": "2026-12-25T12:44:21-06:00",
+            "change": -0.7
           }
         },
         "6": {
           "500": {
-            "rate": 12.9,
-            "provider": "APG&E",
-            "plan": "Energy Ego 6",
-            "efl": "https://artemis-api.apge.com/api/v1/document?documentId=73&offerCode=ISGTX_LPL_NA_NA_RES_FPR_SD0_T6_NEW",
-            "median": 14.0,
-            "prior_at": "2026-12-18T11:43:59-06:00",
-            "change": 0.0
-          },
-          "1000": {
-            "rate": 12.6,
-            "provider": "APG&E",
-            "plan": "Energy Ego 6",
-            "efl": "https://artemis-api.apge.com/api/v1/document?documentId=73&offerCode=ISGTX_LPL_NA_NA_RES_FPR_SD0_T6_NEW",
-            "median": 13.7,
-            "prior_at": "2026-12-18T11:43:59-06:00",
-            "change": 0.0
-          },
-          "2000": {
             "rate": 12.5,
             "provider": "APG&E",
             "plan": "Energy Ego 6",
             "efl": "https://artemis-api.apge.com/api/v1/document?documentId=73&offerCode=ISGTX_LPL_NA_NA_RES_FPR_SD0_T6_NEW",
-            "median": 13.6,
-            "prior_at": "2026-12-18T11:43:59-06:00",
-            "change": 0.0
+            "median": 12.65,
+            "prior_at": "2026-12-25T12:44:21-06:00",
+            "change": -0.4
+          },
+          "1000": {
+            "rate": 12.2,
+            "provider": "APG&E",
+            "plan": "Energy Ego 6",
+            "efl": "https://artemis-api.apge.com/api/v1/document?documentId=73&offerCode=ISGTX_LPL_NA_NA_RES_FPR_SD0_T6_NEW",
+            "median": 12.4,
+            "prior_at": "2026-12-25T12:44:21-06:00",
+            "change": -0.4
+          },
+          "2000": {
+            "rate": 12.1,
+            "provider": "APG&E",
+            "plan": "Energy Ego 6",
+            "efl": "https://artemis-api.apge.com/api/v1/document?documentId=73&offerCode=ISGTX_LPL_NA_NA_RES_FPR_SD0_T6_NEW",
+            "median": 12.3,
+            "prior_at": "2026-12-25T12:44:21-06:00",
+            "change": -0.4
           }
         },
         "9": {
           "500": {
-            "rate": 13.9,
-            "provider": "APG&E",
-            "plan": "Energy Ego 9",
-            "efl": "https://artemis-api.apge.com/api/v1/document?documentId=73&offerCode=ISGTX_LPL_NA_NA_RES_FPR_SD0_T9_NEW",
-            "median": 14.3,
-            "prior_at": "2026-12-18T11:43:59-06:00",
-            "change": -0.1
-          },
-          "1000": {
             "rate": 13.7,
             "provider": "APG&E",
             "plan": "Energy Ego 9",
             "efl": "https://artemis-api.apge.com/api/v1/document?documentId=73&offerCode=ISGTX_LPL_NA_NA_RES_FPR_SD0_T9_NEW",
-            "median": 14.1,
-            "prior_at": "2026-12-18T11:43:59-06:00",
-            "change": 0.0
+            "median": 13.85,
+            "prior_at": "2026-12-25T12:44:21-06:00",
+            "change": -0.2
           },
-          "2000": {
-            "rate": 13.5,
+          "1000": {
+            "rate": 13.4,
             "provider": "APG&E",
             "plan": "Energy Ego 9",
             "efl": "https://artemis-api.apge.com/api/v1/document?documentId=73&offerCode=ISGTX_LPL_NA_NA_RES_FPR_SD0_T9_NEW",
-            "median": 13.9,
-            "prior_at": "2026-12-18T11:43:59-06:00",
-            "change": -0.1
+            "median": 13.6,
+            "prior_at": "2026-12-25T12:44:21-06:00",
+            "change": -0.3
+          },
+          "2000": {
+            "rate": 13.3,
+            "provider": "APG&E",
+            "plan": "Energy Ego 9",
+            "efl": "https://artemis-api.apge.com/api/v1/document?documentId=73&offerCode=ISGTX_LPL_NA_NA_RES_FPR_SD0_T9_NEW",
+            "median": 13.5,
+            "prior_at": "2026-12-25T12:44:21-06:00",
+            "change": -0.2
           }
         },
         "10": {
           "500": {
-            "rate": 13.9,
+            "rate": 13.6,
             "provider": "APG&E",
             "plan": "Energy Ego 10",
             "efl": "https://artemis-api.apge.com/api/v1/document?documentId=73&offerCode=ISGTX_LPL_NA_NA_RES_FPR_SD0_T10_NEW",
-            "median": 14.1,
-            "prior_at": "2026-12-18T11:43:59-06:00",
-            "change": -0.1
+            "median": 13.8,
+            "prior_at": "2026-12-25T12:44:21-06:00",
+            "change": -0.3
           },
           "1000": {
-            "rate": 13.7,
+            "rate": 13.4,
             "provider": "APG&E",
             "plan": "Energy Ego 10",
             "efl": "https://artemis-api.apge.com/api/v1/document?documentId=73&offerCode=ISGTX_LPL_NA_NA_RES_FPR_SD0_T10_NEW",
-            "median": 13.85,
-            "prior_at": "2026-12-18T11:43:59-06:00",
-            "change": 0.0
+            "median": 13.6,
+            "prior_at": "2026-12-25T12:44:21-06:00",
+            "change": -0.3
           },
           "2000": {
-            "rate": 13.5,
+            "rate": 13.3,
             "provider": "APG&E",
             "plan": "Energy Ego 10",
             "efl": "https://artemis-api.apge.com/api/v1/document?documentId=73&offerCode=ISGTX_LPL_NA_NA_RES_FPR_SD0_T10_NEW",
-            "median": 13.7,
-            "prior_at": "2026-12-18T11:43:59-06:00",
-            "change": -0.1
+            "median": 13.45,
+            "prior_at": "2026-12-25T12:44:21-06:00",
+            "change": -0.2
           }
         },
         "12": {
           "500": {
-            "rate": 13.9,
-            "provider": "APG&E",
-            "plan": "Energy Ego 12",
-            "efl": "https://artemis-api.apge.com/api/v1/document?documentId=73&offerCode=ISGTX_LPL_NA_NA_RES_FPR_SD0_T12_NEW",
-            "median": 15.3,
-            "prior_at": "2026-12-18T11:43:59-06:00",
-            "change": 0.0
-          },
-          "1000": {
             "rate": 13.6,
             "provider": "APG&E",
             "plan": "Energy Ego 12",
             "efl": "https://artemis-api.apge.com/api/v1/document?documentId=73&offerCode=ISGTX_LPL_NA_NA_RES_FPR_SD0_T12_NEW",
-            "median": 15.0,
-            "prior_at": "2026-12-18T11:43:59-06:00",
-            "change": -0.1
+            "median": 13.8,
+            "prior_at": "2026-12-25T12:44:21-06:00",
+            "change": -0.3
           },
-          "2000": {
-            "rate": 13.5,
+          "1000": {
+            "rate": 13.4,
             "provider": "APG&E",
             "plan": "Energy Ego 12",
             "efl": "https://artemis-api.apge.com/api/v1/document?documentId=73&offerCode=ISGTX_LPL_NA_NA_RES_FPR_SD0_T12_NEW",
-            "median": 14.9,
-            "prior_at": "2026-12-18T11:43:59-06:00",
-            "change": -0.1
+            "median": 13.6,
+            "prior_at": "2026-12-25T12:44:21-06:00",
+            "change": -0.2
+          },
+          "2000": {
+            "rate": 13.3,
+            "provider": "APG&E",
+            "plan": "Energy Ego 12",
+            "efl": "https://artemis-api.apge.com/api/v1/document?documentId=73&offerCode=ISGTX_LPL_NA_NA_RES_FPR_SD0_T12_NEW",
+            "median": 13.45,
+            "prior_at": "2026-12-25T12:44:21-06:00",
+            "change": -0.2
           }
         },
         "15": {
           "500": {
-            "rate": 14.2,
+            "rate": 13.9,
             "provider": "APG&E",
             "plan": "Energy Ego 15",
             "efl": "https://artemis-api.apge.com/api/v1/document?documentId=73&offerCode=ISGTX_LPL_NA_NA_RES_FPR_SD0_T15_NEW",
-            "median": 14.6,
-            "prior_at": "2026-12-18T11:43:59-06:00",
-            "change": -0.1
+            "median": 14.1,
+            "prior_at": "2026-12-25T12:44:21-06:00",
+            "change": -0.3
           },
           "1000": {
-            "rate": 14.0,
+            "rate": 13.7,
             "provider": "APG&E",
             "plan": "Energy Ego 15",
             "efl": "https://artemis-api.apge.com/api/v1/document?documentId=73&offerCode=ISGTX_LPL_NA_NA_RES_FPR_SD0_T15_NEW",
-            "median": 14.3,
-            "prior_at": "2026-12-18T11:43:59-06:00",
-            "change": 0.0
+            "median": 13.9,
+            "prior_at": "2026-12-25T12:44:21-06:00",
+            "change": -0.3
           },
           "2000": {
-            "rate": 13.8,
+            "rate": 13.6,
             "provider": "APG&E",
             "plan": "Energy Ego 15",
             "efl": "https://artemis-api.apge.com/api/v1/document?documentId=73&offerCode=ISGTX_LPL_NA_NA_RES_FPR_SD0_T15_NEW",
-            "median": 14.2,
-            "prior_at": "2026-12-18T11:43:59-06:00",
-            "change": -0.1
+            "median": 13.8,
+            "prior_at": "2026-12-25T12:44:21-06:00",
+            "change": -0.2
           }
         },
         "24": {
           "500": {
-            "rate": 14.7,
+            "rate": 14.5,
             "provider": "APG&E",
             "plan": "Energy Ego 24",
             "efl": "https://artemis-api.apge.com/api/v1/document?documentId=73&offerCode=ISGTX_LPL_NA_NA_RES_FPR_SD0_T24_NEW",
-            "median": 16.1,
-            "prior_at": "2026-12-18T11:43:59-06:00",
-            "change": -0.1
+            "median": 14.7,
+            "prior_at": "2026-12-25T12:44:21-06:00",
+            "change": -0.2
           },
           "1000": {
-            "rate": 14.4,
-            "provider": "APG&E",
-            "plan": "Energy Ego 24",
-            "efl": "https://artemis-api.apge.com/api/v1/document?documentId=73&offerCode=ISGTX_LPL_NA_NA_RES_FPR_SD0_T24_NEW",
-            "median": 15.8,
-            "prior_at": "2026-12-18T11:43:59-06:00",
-            "change": -0.1
-          },
-          "2000": {
             "rate": 14.3,
             "provider": "APG&E",
             "plan": "Energy Ego 24",
             "efl": "https://artemis-api.apge.com/api/v1/document?documentId=73&offerCode=ISGTX_LPL_NA_NA_RES_FPR_SD0_T24_NEW",
-            "median": 15.7,
-            "prior_at": "2026-12-18T11:43:59-06:00",
+            "median": 14.5,
+            "prior_at": "2026-12-25T12:44:21-06:00",
             "change": -0.1
+          },
+          "2000": {
+            "rate": 14.1,
+            "provider": "APG&E",
+            "plan": "Energy Ego 24",
+            "efl": "https://artemis-api.apge.com/api/v1/document?documentId=73&offerCode=ISGTX_LPL_NA_NA_RES_FPR_SD0_T24_NEW",
+            "median": 14.3,
+            "prior_at": "2026-12-25T12:44:21-06:00",
+            "change": -0.2
           }
         },
         "36": {
           "500": {
-            "rate": 15.3,
+            "rate": 15.2,
             "provider": "APG&E",
             "plan": "Energy Ego 36",
             "efl": "https://artemis-api.apge.com/api/v1/document?documentId=73&offerCode=ISGTX_LPL_NA_NA_RES_FPR_SD0_T36_NEW",
-            "median": 16.7,
-            "prior_at": "2026-12-18T11:43:59-06:00",
+            "median": 15.4,
+            "prior_at": "2026-12-25T12:44:21-06:00",
             "change": -0.1
           },
           "1000": {
-            "rate": 15.1,
-            "provider": "APG&E",
-            "plan": "Energy Ego 36",
-            "efl": "https://artemis-api.apge.com/api/v1/document?documentId=73&offerCode=ISGTX_LPL_NA_NA_RES_FPR_SD0_T36_NEW",
-            "median": 16.2,
-            "prior_at": "2026-12-18T11:43:59-06:00",
-            "change": -0.1
-          },
-          "2000": {
             "rate": 15.0,
             "provider": "APG&E",
             "plan": "Energy Ego 36",
             "efl": "https://artemis-api.apge.com/api/v1/document?documentId=73&offerCode=ISGTX_LPL_NA_NA_RES_FPR_SD0_T36_NEW",
-            "median": 15.95,
-            "prior_at": "2026-12-18T11:43:59-06:00",
-            "change": 0.0
+            "median": 15.15,
+            "prior_at": "2026-12-25T12:44:21-06:00",
+            "change": -0.1
+          },
+          "2000": {
+            "rate": 14.8,
+            "provider": "APG&E",
+            "plan": "Energy Ego 36",
+            "efl": "https://artemis-api.apge.com/api/v1/document?documentId=73&offerCode=ISGTX_LPL_NA_NA_RES_FPR_SD0_T36_NEW",
+            "median": 15.0,
+            "prior_at": "2026-12-25T12:44:21-06:00",
+            "change": -0.2
           }
         }
       }
     },
     "79412": {
       "status": "ok",
-      "plan_count": 34,
+      "plan_count": 16,
       "terms": {
         "3": {
           "500": {
-            "rate": 13.3,
+            "rate": 12.6,
             "provider": "APG&E",
             "plan": "Energy Ego 3",
             "efl": "https://artemis-api.apge.com/api/v1/document?documentId=73&offerCode=ISGTX_LPL_NA_NA_RES_FPR_SD0_T3_NEW",
-            "median": 13.5,
-            "prior_at": "2026-12-18T11:43:59-06:00",
-            "change": -0.2
+            "median": 12.8,
+            "prior_at": "2026-12-25T12:44:21-06:00",
+            "change": -0.7
           },
           "1000": {
-            "rate": 13.1,
+            "rate": 12.3,
             "provider": "APG&E",
             "plan": "Energy Ego 3",
             "efl": "https://artemis-api.apge.com/api/v1/document?documentId=73&offerCode=ISGTX_LPL_NA_NA_RES_FPR_SD0_T3_NEW",
-            "median": 13.25,
-            "prior_at": "2026-12-18T11:43:59-06:00",
-            "change": -0.1
+            "median": 12.5,
+            "prior_at": "2026-12-25T12:44:21-06:00",
+            "change": -0.8
           },
           "2000": {
-            "rate": 12.9,
+            "rate": 12.2,
             "provider": "APG&E",
             "plan": "Energy Ego 3",
             "efl": "https://artemis-api.apge.com/api/v1/document?documentId=73&offerCode=ISGTX_LPL_NA_NA_RES_FPR_SD0_T3_NEW",
-            "median": 13.1,
-            "prior_at": "2026-12-18T11:43:59-06:00",
-            "change": -0.2
+            "median": 12.4,
+            "prior_at": "2026-12-25T12:44:21-06:00",
+            "change": -0.7
           }
         },
         "6": {
           "500": {
-            "rate": 12.9,
-            "provider": "APG&E",
-            "plan": "Energy Ego 6",
-            "efl": "https://artemis-api.apge.com/api/v1/document?documentId=73&offerCode=ISGTX_LPL_NA_NA_RES_FPR_SD0_T6_NEW",
-            "median": 14.0,
-            "prior_at": "2026-12-18T11:43:59-06:00",
-            "change": 0.0
-          },
-          "1000": {
-            "rate": 12.6,
-            "provider": "APG&E",
-            "plan": "Energy Ego 6",
-            "efl": "https://artemis-api.apge.com/api/v1/document?documentId=73&offerCode=ISGTX_LPL_NA_NA_RES_FPR_SD0_T6_NEW",
-            "median": 13.7,
-            "prior_at": "2026-12-18T11:43:59-06:00",
-            "change": 0.0
-          },
-          "2000": {
             "rate": 12.5,
             "provider": "APG&E",
             "plan": "Energy Ego 6",
             "efl": "https://artemis-api.apge.com/api/v1/document?documentId=73&offerCode=ISGTX_LPL_NA_NA_RES_FPR_SD0_T6_NEW",
-            "median": 13.6,
-            "prior_at": "2026-12-18T11:43:59-06:00",
-            "change": 0.0
+            "median": 12.65,
+            "prior_at": "2026-12-25T12:44:21-06:00",
+            "change": -0.4
+          },
+          "1000": {
+            "rate": 12.2,
+            "provider": "APG&E",
+            "plan": "Energy Ego 6",
+            "efl": "https://artemis-api.apge.com/api/v1/document?documentId=73&offerCode=ISGTX_LPL_NA_NA_RES_FPR_SD0_T6_NEW",
+            "median": 12.4,
+            "prior_at": "2026-12-25T12:44:21-06:00",
+            "change": -0.4
+          },
+          "2000": {
+            "rate": 12.1,
+            "provider": "APG&E",
+            "plan": "Energy Ego 6",
+            "efl": "https://artemis-api.apge.com/api/v1/document?documentId=73&offerCode=ISGTX_LPL_NA_NA_RES_FPR_SD0_T6_NEW",
+            "median": 12.3,
+            "prior_at": "2026-12-25T12:44:21-06:00",
+            "change": -0.4
           }
         },
         "9": {
           "500": {
-            "rate": 13.9,
-            "provider": "APG&E",
-            "plan": "Energy Ego 9",
-            "efl": "https://artemis-api.apge.com/api/v1/document?documentId=73&offerCode=ISGTX_LPL_NA_NA_RES_FPR_SD0_T9_NEW",
-            "median": 14.3,
-            "prior_at": "2026-12-18T11:43:59-06:00",
-            "change": -0.1
-          },
-          "1000": {
             "rate": 13.7,
             "provider": "APG&E",
             "plan": "Energy Ego 9",
             "efl": "https://artemis-api.apge.com/api/v1/document?documentId=73&offerCode=ISGTX_LPL_NA_NA_RES_FPR_SD0_T9_NEW",
-            "median": 14.1,
-            "prior_at": "2026-12-18T11:43:59-06:00",
-            "change": 0.0
+            "median": 13.85,
+            "prior_at": "2026-12-25T12:44:21-06:00",
+            "change": -0.2
           },
-          "2000": {
-            "rate": 13.5,
+          "1000": {
+            "rate": 13.4,
             "provider": "APG&E",
             "plan": "Energy Ego 9",
             "efl": "https://artemis-api.apge.com/api/v1/document?documentId=73&offerCode=ISGTX_LPL_NA_NA_RES_FPR_SD0_T9_NEW",
-            "median": 13.9,
-            "prior_at": "2026-12-18T11:43:59-06:00",
-            "change": -0.1
+            "median": 13.6,
+            "prior_at": "2026-12-25T12:44:21-06:00",
+            "change": -0.3
+          },
+          "2000": {
+            "rate": 13.3,
+            "provider": "APG&E",
+            "plan": "Energy Ego 9",
+            "efl": "https://artemis-api.apge.com/api/v1/document?documentId=73&offerCode=ISGTX_LPL_NA_NA_RES_FPR_SD0_T9_NEW",
+            "median": 13.5,
+            "prior_at": "2026-12-25T12:44:21-06:00",
+            "change": -0.2
           }
         },
         "10": {
           "500": {
-            "rate": 13.9,
+            "rate": 13.6,
             "provider": "APG&E",
             "plan": "Energy Ego 10",
             "efl": "https://artemis-api.apge.com/api/v1/document?documentId=73&offerCode=ISGTX_LPL_NA_NA_RES_FPR_SD0_T10_NEW",
-            "median": 14.1,
-            "prior_at": "2026-12-18T11:43:59-06:00",
-            "change": -0.1
+            "median": 13.8,
+            "prior_at": "2026-12-25T12:44:21-06:00",
+            "change": -0.3
           },
           "1000": {
-            "rate": 13.7,
+            "rate": 13.4,
             "provider": "APG&E",
             "plan": "Energy Ego 10",
             "efl": "https://artemis-api.apge.com/api/v1/document?documentId=73&offerCode=ISGTX_LPL_NA_NA_RES_FPR_SD0_T10_NEW",
-            "median": 13.85,
-            "prior_at": "2026-12-18T11:43:59-06:00",
-            "change": 0.0
+            "median": 13.6,
+            "prior_at": "2026-12-25T12:44:21-06:00",
+            "change": -0.3
           },
           "2000": {
-            "rate": 13.5,
+            "rate": 13.3,
             "provider": "APG&E",
             "plan": "Energy Ego 10",
             "efl": "https://artemis-api.apge.com/api/v1/document?documentId=73&offerCode=ISGTX_LPL_NA_NA_RES_FPR_SD0_T10_NEW",
-            "median": 13.7,
-            "prior_at": "2026-12-18T11:43:59-06:00",
-            "change": -0.1
+            "median": 13.45,
+            "prior_at": "2026-12-25T12:44:21-06:00",
+            "change": -0.2
           }
         },
         "12": {
           "500": {
-            "rate": 13.9,
-            "provider": "APG&E",
-            "plan": "Energy Ego 12",
-            "efl": "https://artemis-api.apge.com/api/v1/document?documentId=73&offerCode=ISGTX_LPL_NA_NA_RES_FPR_SD0_T12_NEW",
-            "median": 15.3,
-            "prior_at": "2026-12-18T11:43:59-06:00",
-            "change": 0.0
-          },
-          "1000": {
             "rate": 13.6,
             "provider": "APG&E",
             "plan": "Energy Ego 12",
             "efl": "https://artemis-api.apge.com/api/v1/document?documentId=73&offerCode=ISGTX_LPL_NA_NA_RES_FPR_SD0_T12_NEW",
-            "median": 15.0,
-            "prior_at": "2026-12-18T11:43:59-06:00",
-            "change": -0.1
+            "median": 13.8,
+            "prior_at": "2026-12-25T12:44:21-06:00",
+            "change": -0.3
           },
-          "2000": {
-            "rate": 13.5,
+          "1000": {
+            "rate": 13.4,
             "provider": "APG&E",
             "plan": "Energy Ego 12",
             "efl": "https://artemis-api.apge.com/api/v1/document?documentId=73&offerCode=ISGTX_LPL_NA_NA_RES_FPR_SD0_T12_NEW",
-            "median": 14.9,
-            "prior_at": "2026-12-18T11:43:59-06:00",
-            "change": -0.1
+            "median": 13.6,
+            "prior_at": "2026-12-25T12:44:21-06:00",
+            "change": -0.2
+          },
+          "2000": {
+            "rate": 13.3,
+            "provider": "APG&E",
+            "plan": "Energy Ego 12",
+            "efl": "https://artemis-api.apge.com/api/v1/document?documentId=73&offerCode=ISGTX_LPL_NA_NA_RES_FPR_SD0_T12_NEW",
+            "median": 13.45,
+            "prior_at": "2026-12-25T12:44:21-06:00",
+            "change": -0.2
           }
         },
         "15": {
           "500": {
-            "rate": 14.2,
+            "rate": 13.9,
             "provider": "APG&E",
             "plan": "Energy Ego 15",
             "efl": "https://artemis-api.apge.com/api/v1/document?documentId=73&offerCode=ISGTX_LPL_NA_NA_RES_FPR_SD0_T15_NEW",
-            "median": 14.6,
-            "prior_at": "2026-12-18T11:43:59-06:00",
-            "change": -0.1
+            "median": 14.1,
+            "prior_at": "2026-12-25T12:44:21-06:00",
+            "change": -0.3
           },
           "1000": {
-            "rate": 14.0,
+            "rate": 13.7,
             "provider": "APG&E",
             "plan": "Energy Ego 15",
             "efl": "https://artemis-api.apge.com/api/v1/document?documentId=73&offerCode=ISGTX_LPL_NA_NA_RES_FPR_SD0_T15_NEW",
-            "median": 14.3,
-            "prior_at": "2026-12-18T11:43:59-06:00",
-            "change": 0.0
+            "median": 13.9,
+            "prior_at": "2026-12-25T12:44:21-06:00",
+            "change": -0.3
           },
           "2000": {
-            "rate": 13.8,
+            "rate": 13.6,
             "provider": "APG&E",
             "plan": "Energy Ego 15",
             "efl": "https://artemis-api.apge.com/api/v1/document?documentId=73&offerCode=ISGTX_LPL_NA_NA_RES_FPR_SD0_T15_NEW",
-            "median": 14.2,
-            "prior_at": "2026-12-18T11:43:59-06:00",
-            "change": -0.1
+            "median": 13.8,
+            "prior_at": "2026-12-25T12:44:21-06:00",
+            "change": -0.2
           }
         },
         "24": {
           "500": {
-            "rate": 14.7,
+            "rate": 14.5,
             "provider": "APG&E",
             "plan": "Energy Ego 24",
             "efl": "https://artemis-api.apge.com/api/v1/document?documentId=73&offerCode=ISGTX_LPL_NA_NA_RES_FPR_SD0_T24_NEW",
-            "median": 16.1,
-            "prior_at": "2026-12-18T11:43:59-06:00",
-            "change": -0.1
+            "median": 14.7,
+            "prior_at": "2026-12-25T12:44:21-06:00",
+            "change": -0.2
           },
           "1000": {
-            "rate": 14.4,
-            "provider": "APG&E",
-            "plan": "Energy Ego 24",
-            "efl": "https://artemis-api.apge.com/api/v1/document?documentId=73&offerCode=ISGTX_LPL_NA_NA_RES_FPR_SD0_T24_NEW",
-            "median": 15.8,
-            "prior_at": "2026-12-18T11:43:59-06:00",
-            "change": -0.1
-          },
-          "2000": {
             "rate": 14.3,
             "provider": "APG&E",
             "plan": "Energy Ego 24",
             "efl": "https://artemis-api.apge.com/api/v1/document?documentId=73&offerCode=ISGTX_LPL_NA_NA_RES_FPR_SD0_T24_NEW",
-            "median": 15.7,
-            "prior_at": "2026-12-18T11:43:59-06:00",
+            "median": 14.5,
+            "prior_at": "2026-12-25T12:44:21-06:00",
             "change": -0.1
+          },
+          "2000": {
+            "rate": 14.1,
+            "provider": "APG&E",
+            "plan": "Energy Ego 24",
+            "efl": "https://artemis-api.apge.com/api/v1/document?documentId=73&offerCode=ISGTX_LPL_NA_NA_RES_FPR_SD0_T24_NEW",
+            "median": 14.3,
+            "prior_at": "2026-12-25T12:44:21-06:00",
+            "change": -0.2
           }
         },
         "36": {
           "500": {
-            "rate": 15.3,
+            "rate": 15.2,
             "provider": "APG&E",
             "plan": "Energy Ego 36",
             "efl": "https://artemis-api.apge.com/api/v1/document?documentId=73&offerCode=ISGTX_LPL_NA_NA_RES_FPR_SD0_T36_NEW",
-            "median": 16.7,
-            "prior_at": "2026-12-18T11:43:59-06:00",
+            "median": 15.4,
+            "prior_at": "2026-12-25T12:44:21-06:00",
             "change": -0.1
           },
           "1000": {
-            "rate": 15.1,
-            "provider": "APG&E",
-            "plan": "Energy Ego 36",
-            "efl": "https://artemis-api.apge.com/api/v1/document?documentId=73&offerCode=ISGTX_LPL_NA_NA_RES_FPR_SD0_T36_NEW",
-            "median": 16.2,
-            "prior_at": "2026-12-18T11:43:59-06:00",
-            "change": -0.1
-          },
-          "2000": {
             "rate": 15.0,
             "provider": "APG&E",
             "plan": "Energy Ego 36",
             "efl": "https://artemis-api.apge.com/api/v1/document?documentId=73&offerCode=ISGTX_LPL_NA_NA_RES_FPR_SD0_T36_NEW",
-            "median": 15.95,
-            "prior_at": "2026-12-18T11:43:59-06:00",
-            "change": 0.0
+            "median": 15.15,
+            "prior_at": "2026-12-25T12:44:21-06:00",
+            "change": -0.1
+          },
+          "2000": {
+            "rate": 14.8,
+            "provider": "APG&E",
+            "plan": "Energy Ego 36",
+            "efl": "https://artemis-api.apge.com/api/v1/document?documentId=73&offerCode=ISGTX_LPL_NA_NA_RES_FPR_SD0_T36_NEW",
+            "median": 15.0,
+            "prior_at": "2026-12-25T12:44:21-06:00",
+            "change": -0.2
           }
         }
       }
     },
     "79410": {
       "status": "ok",
-      "plan_count": 34,
+      "plan_count": 16,
       "terms": {
         "3": {
           "500": {
-            "rate": 13.3,
+            "rate": 12.6,
             "provider": "APG&E",
             "plan": "Energy Ego 3",
             "efl": "https://artemis-api.apge.com/api/v1/document?documentId=73&offerCode=ISGTX_LPL_NA_NA_RES_FPR_SD0_T3_NEW",
-            "median": 13.5,
-            "prior_at": "2026-12-18T11:43:59-06:00",
-            "change": -0.2
+            "median": 12.8,
+            "prior_at": "2026-12-25T12:44:21-06:00",
+            "change": -0.7
           },
           "1000": {
-            "rate": 13.1,
+            "rate": 12.3,
             "provider": "APG&E",
             "plan": "Energy Ego 3",
             "efl": "https://artemis-api.apge.com/api/v1/document?documentId=73&offerCode=ISGTX_LPL_NA_NA_RES_FPR_SD0_T3_NEW",
-            "median": 13.25,
-            "prior_at": "2026-12-18T11:43:59-06:00",
-            "change": -0.1
+            "median": 12.5,
+            "prior_at": "2026-12-25T12:44:21-06:00",
+            "change": -0.8
           },
           "2000": {
-            "rate": 12.9,
+            "rate": 12.2,
             "provider": "APG&E",
             "plan": "Energy Ego 3",
             "efl": "https://artemis-api.apge.com/api/v1/document?documentId=73&offerCode=ISGTX_LPL_NA_NA_RES_FPR_SD0_T3_NEW",
-            "median": 13.1,
-            "prior_at": "2026-12-18T11:43:59-06:00",
-            "change": -0.2
+            "median": 12.4,
+            "prior_at": "2026-12-25T12:44:21-06:00",
+            "change": -0.7
           }
         },
         "6": {
           "500": {
-            "rate": 12.9,
-            "provider": "APG&E",
-            "plan": "Energy Ego 6",
-            "efl": "https://artemis-api.apge.com/api/v1/document?documentId=73&offerCode=ISGTX_LPL_NA_NA_RES_FPR_SD0_T6_NEW",
-            "median": 14.0,
-            "prior_at": "2026-12-18T11:43:59-06:00",
-            "change": 0.0
-          },
-          "1000": {
-            "rate": 12.6,
-            "provider": "APG&E",
-            "plan": "Energy Ego 6",
-            "efl": "https://artemis-api.apge.com/api/v1/document?documentId=73&offerCode=ISGTX_LPL_NA_NA_RES_FPR_SD0_T6_NEW",
-            "median": 13.7,
-            "prior_at": "2026-12-18T11:43:59-06:00",
-            "change": 0.0
-          },
-          "2000": {
             "rate": 12.5,
             "provider": "APG&E",
             "plan": "Energy Ego 6",
             "efl": "https://artemis-api.apge.com/api/v1/document?documentId=73&offerCode=ISGTX_LPL_NA_NA_RES_FPR_SD0_T6_NEW",
-            "median": 13.6,
-            "prior_at": "2026-12-18T11:43:59-06:00",
-            "change": 0.0
+            "median": 12.65,
+            "prior_at": "2026-12-25T12:44:21-06:00",
+            "change": -0.4
+          },
+          "1000": {
+            "rate": 12.2,
+            "provider": "APG&E",
+            "plan": "Energy Ego 6",
+            "efl": "https://artemis-api.apge.com/api/v1/document?documentId=73&offerCode=ISGTX_LPL_NA_NA_RES_FPR_SD0_T6_NEW",
+            "median": 12.4,
+            "prior_at": "2026-12-25T12:44:21-06:00",
+            "change": -0.4
+          },
+          "2000": {
+            "rate": 12.1,
+            "provider": "APG&E",
+            "plan": "Energy Ego 6",
+            "efl": "https://artemis-api.apge.com/api/v1/document?documentId=73&offerCode=ISGTX_LPL_NA_NA_RES_FPR_SD0_T6_NEW",
+            "median": 12.3,
+            "prior_at": "2026-12-25T12:44:21-06:00",
+            "change": -0.4
           }
         },
         "9": {
           "500": {
-            "rate": 13.9,
-            "provider": "APG&E",
-            "plan": "Energy Ego 9",
-            "efl": "https://artemis-api.apge.com/api/v1/document?documentId=73&offerCode=ISGTX_LPL_NA_NA_RES_FPR_SD0_T9_NEW",
-            "median": 14.3,
-            "prior_at": "2026-12-18T11:43:59-06:00",
-            "change": -0.1
-          },
-          "1000": {
             "rate": 13.7,
             "provider": "APG&E",
             "plan": "Energy Ego 9",
             "efl": "https://artemis-api.apge.com/api/v1/document?documentId=73&offerCode=ISGTX_LPL_NA_NA_RES_FPR_SD0_T9_NEW",
-            "median": 14.1,
-            "prior_at": "2026-12-18T11:43:59-06:00",
-            "change": 0.0
+            "median": 13.85,
+            "prior_at": "2026-12-25T12:44:21-06:00",
+            "change": -0.2
           },
-          "2000": {
-            "rate": 13.5,
+          "1000": {
+            "rate": 13.4,
             "provider": "APG&E",
             "plan": "Energy Ego 9",
             "efl": "https://artemis-api.apge.com/api/v1/document?documentId=73&offerCode=ISGTX_LPL_NA_NA_RES_FPR_SD0_T9_NEW",
-            "median": 13.9,
-            "prior_at": "2026-12-18T11:43:59-06:00",
-            "change": -0.1
+            "median": 13.6,
+            "prior_at": "2026-12-25T12:44:21-06:00",
+            "change": -0.3
+          },
+          "2000": {
+            "rate": 13.3,
+            "provider": "APG&E",
+            "plan": "Energy Ego 9",
+            "efl": "https://artemis-api.apge.com/api/v1/document?documentId=73&offerCode=ISGTX_LPL_NA_NA_RES_FPR_SD0_T9_NEW",
+            "median": 13.5,
+            "prior_at": "2026-12-25T12:44:21-06:00",
+            "change": -0.2
           }
         },
         "10": {
           "500": {
-            "rate": 13.9,
+            "rate": 13.6,
             "provider": "APG&E",
             "plan": "Energy Ego 10",
             "efl": "https://artemis-api.apge.com/api/v1/document?documentId=73&offerCode=ISGTX_LPL_NA_NA_RES_FPR_SD0_T10_NEW",
-            "median": 14.1,
-            "prior_at": "2026-12-18T11:43:59-06:00",
-            "change": -0.1
+            "median": 13.8,
+            "prior_at": "2026-12-25T12:44:21-06:00",
+            "change": -0.3
           },
           "1000": {
-            "rate": 13.7,
+            "rate": 13.4,
             "provider": "APG&E",
             "plan": "Energy Ego 10",
             "efl": "https://artemis-api.apge.com/api/v1/document?documentId=73&offerCode=ISGTX_LPL_NA_NA_RES_FPR_SD0_T10_NEW",
-            "median": 13.85,
-            "prior_at": "2026-12-18T11:43:59-06:00",
-            "change": 0.0
+            "median": 13.6,
+            "prior_at": "2026-12-25T12:44:21-06:00",
+            "change": -0.3
           },
           "2000": {
-            "rate": 13.5,
+            "rate": 13.3,
             "provider": "APG&E",
             "plan": "Energy Ego 10",
             "efl": "https://artemis-api.apge.com/api/v1/document?documentId=73&offerCode=ISGTX_LPL_NA_NA_RES_FPR_SD0_T10_NEW",
-            "median": 13.7,
-            "prior_at": "2026-12-18T11:43:59-06:00",
-            "change": -0.1
+            "median": 13.45,
+            "prior_at": "2026-12-25T12:44:21-06:00",
+            "change": -0.2
           }
         },
         "12": {
           "500": {
-            "rate": 13.9,
-            "provider": "APG&E",
-            "plan": "Energy Ego 12",
-            "efl": "https://artemis-api.apge.com/api/v1/document?documentId=73&offerCode=ISGTX_LPL_NA_NA_RES_FPR_SD0_T12_NEW",
-            "median": 15.3,
-            "prior_at": "2026-12-18T11:43:59-06:00",
-            "change": 0.0
-          },
-          "1000": {
             "rate": 13.6,
             "provider": "APG&E",
             "plan": "Energy Ego 12",
             "efl": "https://artemis-api.apge.com/api/v1/document?documentId=73&offerCode=ISGTX_LPL_NA_NA_RES_FPR_SD0_T12_NEW",
-            "median": 15.0,
-            "prior_at": "2026-12-18T11:43:59-06:00",
-            "change": -0.1
+            "median": 13.8,
+            "prior_at": "2026-12-25T12:44:21-06:00",
+            "change": -0.3
           },
-          "2000": {
-            "rate": 13.5,
+          "1000": {
+            "rate": 13.4,
             "provider": "APG&E",
             "plan": "Energy Ego 12",
             "efl": "https://artemis-api.apge.com/api/v1/document?documentId=73&offerCode=ISGTX_LPL_NA_NA_RES_FPR_SD0_T12_NEW",
-            "median": 14.9,
-            "prior_at": "2026-12-18T11:43:59-06:00",
-            "change": -0.1
+            "median": 13.6,
+            "prior_at": "2026-12-25T12:44:21-06:00",
+            "change": -0.2
+          },
+          "2000": {
+            "rate": 13.3,
+            "provider": "APG&E",
+            "plan": "Energy Ego 12",
+            "efl": "https://artemis-api.apge.com/api/v1/document?documentId=73&offerCode=ISGTX_LPL_NA_NA_RES_FPR_SD0_T12_NEW",
+            "median": 13.45,
+            "prior_at": "2026-12-25T12:44:21-06:00",
+            "change": -0.2
           }
         },
         "15": {
           "500": {
-            "rate": 14.2,
+            "rate": 13.9,
             "provider": "APG&E",
             "plan": "Energy Ego 15",
             "efl": "https://artemis-api.apge.com/api/v1/document?documentId=73&offerCode=ISGTX_LPL_NA_NA_RES_FPR_SD0_T15_NEW",
-            "median": 14.6,
-            "prior_at": "2026-12-18T11:43:59-06:00",
-            "change": -0.1
+            "median": 14.1,
+            "prior_at": "2026-12-25T12:44:21-06:00",
+            "change": -0.3
           },
           "1000": {
-            "rate": 14.0,
+            "rate": 13.7,
             "provider": "APG&E",
             "plan": "Energy Ego 15",
             "efl": "https://artemis-api.apge.com/api/v1/document?documentId=73&offerCode=ISGTX_LPL_NA_NA_RES_FPR_SD0_T15_NEW",
-            "median": 14.3,
-            "prior_at": "2026-12-18T11:43:59-06:00",
-            "change": 0.0
+            "median": 13.9,
+            "prior_at": "2026-12-25T12:44:21-06:00",
+            "change": -0.3
           },
           "2000": {
-            "rate": 13.8,
+            "rate": 13.6,
             "provider": "APG&E",
             "plan": "Energy Ego 15",
             "efl": "https://artemis-api.apge.com/api/v1/document?documentId=73&offerCode=ISGTX_LPL_NA_NA_RES_FPR_SD0_T15_NEW",
-            "median": 14.2,
-            "prior_at": "2026-12-18T11:43:59-06:00",
-            "change": -0.1
+            "median": 13.8,
+            "prior_at": "2026-12-25T12:44:21-06:00",
+            "change": -0.2
           }
         },
         "24": {
           "500": {
-            "rate": 14.7,
+            "rate": 14.5,
             "provider": "APG&E",
             "plan": "Energy Ego 24",
             "efl": "https://artemis-api.apge.com/api/v1/document?documentId=73&offerCode=ISGTX_LPL_NA_NA_RES_FPR_SD0_T24_NEW",
-            "median": 16.1,
-            "prior_at": "2026-12-18T11:43:59-06:00",
-            "change": -0.1
+            "median": 14.7,
+            "prior_at": "2026-12-25T12:44:21-06:00",
+            "change": -0.2
           },
           "1000": {
-            "rate": 14.4,
-            "provider": "APG&E",
-            "plan": "Energy Ego 24",
-            "efl": "https://artemis-api.apge.com/api/v1/document?documentId=73&offerCode=ISGTX_LPL_NA_NA_RES_FPR_SD0_T24_NEW",
-            "median": 15.8,
-            "prior_at": "2026-12-18T11:43:59-06:00",
-            "change": -0.1
-          },
-          "2000": {
             "rate": 14.3,
             "provider": "APG&E",
             "plan": "Energy Ego 24",
             "efl": "https://artemis-api.apge.com/api/v1/document?documentId=73&offerCode=ISGTX_LPL_NA_NA_RES_FPR_SD0_T24_NEW",
-            "median": 15.7,
-            "prior_at": "2026-12-18T11:43:59-06:00",
+            "median": 14.5,
+            "prior_at": "2026-12-25T12:44:21-06:00",
             "change": -0.1
+          },
+          "2000": {
+            "rate": 14.1,
+            "provider": "APG&E",
+            "plan": "Energy Ego 24",
+            "efl": "https://artemis-api.apge.com/api/v1/document?documentId=73&offerCode=ISGTX_LPL_NA_NA_RES_FPR_SD0_T24_NEW",
+            "median": 14.3,
+            "prior_at": "2026-12-25T12:44:21-06:00",
+            "change": -0.2
           }
         },
         "36": {
           "500": {
-            "rate": 15.3,
+            "rate": 15.2,
             "provider": "APG&E",
             "plan": "Energy Ego 36",
             "efl": "https://artemis-api.apge.com/api/v1/document?documentId=73&offerCode=ISGTX_LPL_NA_NA_RES_FPR_SD0_T36_NEW",
-            "median": 16.7,
-            "prior_at": "2026-12-18T11:43:59-06:00",
+            "median": 15.4,
+            "prior_at": "2026-12-25T12:44:21-06:00",
             "change": -0.1
           },
           "1000": {
-            "rate": 15.1,
-            "provider": "APG&E",
-            "plan": "Energy Ego 36",
-            "efl": "https://artemis-api.apge.com/api/v1/document?documentId=73&offerCode=ISGTX_LPL_NA_NA_RES_FPR_SD0_T36_NEW",
-            "median": 16.2,
-            "prior_at": "2026-12-18T11:43:59-06:00",
-            "change": -0.1
-          },
-          "2000": {
             "rate": 15.0,
             "provider": "APG&E",
             "plan": "Energy Ego 36",
             "efl": "https://artemis-api.apge.com/api/v1/document?documentId=73&offerCode=ISGTX_LPL_NA_NA_RES_FPR_SD0_T36_NEW",
-            "median": 15.95,
-            "prior_at": "2026-12-18T11:43:59-06:00",
-            "change": 0.0
+            "median": 15.15,
+            "prior_at": "2026-12-25T12:44:21-06:00",
+            "change": -0.1
+          },
+          "2000": {
+            "rate": 14.8,
+            "provider": "APG&E",
+            "plan": "Energy Ego 36",
+            "efl": "https://artemis-api.apge.com/api/v1/document?documentId=73&offerCode=ISGTX_LPL_NA_NA_RES_FPR_SD0_T36_NEW",
+            "median": 15.0,
+            "prior_at": "2026-12-25T12:44:21-06:00",
+            "change": -0.2
           }
         }
       }
     },
     "79411": {
       "status": "ok",
-      "plan_count": 34,
+      "plan_count": 16,
       "terms": {
         "3": {
           "500": {
-            "rate": 13.3,
+            "rate": 12.6,
             "provider": "APG&E",
             "plan": "Energy Ego 3",
             "efl": "https://artemis-api.apge.com/api/v1/document?documentId=73&offerCode=ISGTX_LPL_NA_NA_RES_FPR_SD0_T3_NEW",
-            "median": 13.5,
-            "prior_at": "2026-12-18T11:43:59-06:00",
-            "change": -0.2
+            "median": 12.8,
+            "prior_at": "2026-12-25T12:44:21-06:00",
+            "change": -0.7
           },
           "1000": {
-            "rate": 13.1,
+            "rate": 12.3,
             "provider": "APG&E",
             "plan": "Energy Ego 3",
             "efl": "https://artemis-api.apge.com/api/v1/document?documentId=73&offerCode=ISGTX_LPL_NA_NA_RES_FPR_SD0_T3_NEW",
-            "median": 13.25,
-            "prior_at": "2026-12-18T11:43:59-06:00",
-            "change": -0.1
+            "median": 12.5,
+            "prior_at": "2026-12-25T12:44:21-06:00",
+            "change": -0.8
           },
           "2000": {
-            "rate": 12.9,
+            "rate": 12.2,
             "provider": "APG&E",
             "plan": "Energy Ego 3",
             "efl": "https://artemis-api.apge.com/api/v1/document?documentId=73&offerCode=ISGTX_LPL_NA_NA_RES_FPR_SD0_T3_NEW",
-            "median": 13.1,
-            "prior_at": "2026-12-18T11:43:59-06:00",
-            "change": -0.2
+            "median": 12.4,
+            "prior_at": "2026-12-25T12:44:21-06:00",
+            "change": -0.7
           }
         },
         "6": {
           "500": {
-            "rate": 12.9,
-            "provider": "APG&E",
-            "plan": "Energy Ego 6",
-            "efl": "https://artemis-api.apge.com/api/v1/document?documentId=73&offerCode=ISGTX_LPL_NA_NA_RES_FPR_SD0_T6_NEW",
-            "median": 14.0,
-            "prior_at": "2026-12-18T11:43:59-06:00",
-            "change": 0.0
-          },
-          "1000": {
-            "rate": 12.6,
-            "provider": "APG&E",
-            "plan": "Energy Ego 6",
-            "efl": "https://artemis-api.apge.com/api/v1/document?documentId=73&offerCode=ISGTX_LPL_NA_NA_RES_FPR_SD0_T6_NEW",
-            "median": 13.7,
-            "prior_at": "2026-12-18T11:43:59-06:00",
-            "change": 0.0
-          },
-          "2000": {
             "rate": 12.5,
             "provider": "APG&E",
             "plan": "Energy Ego 6",
             "efl": "https://artemis-api.apge.com/api/v1/document?documentId=73&offerCode=ISGTX_LPL_NA_NA_RES_FPR_SD0_T6_NEW",
-            "median": 13.6,
-            "prior_at": "2026-12-18T11:43:59-06:00",
-            "change": 0.0
+            "median": 12.65,
+            "prior_at": "2026-12-25T12:44:21-06:00",
+            "change": -0.4
+          },
+          "1000": {
+            "rate": 12.2,
+            "provider": "APG&E",
+            "plan": "Energy Ego 6",
+            "efl": "https://artemis-api.apge.com/api/v1/document?documentId=73&offerCode=ISGTX_LPL_NA_NA_RES_FPR_SD0_T6_NEW",
+            "median": 12.4,
+            "prior_at": "2026-12-25T12:44:21-06:00",
+            "change": -0.4
+          },
+          "2000": {
+            "rate": 12.1,
+            "provider": "APG&E",
+            "plan": "Energy Ego 6",
+            "efl": "https://artemis-api.apge.com/api/v1/document?documentId=73&offerCode=ISGTX_LPL_NA_NA_RES_FPR_SD0_T6_NEW",
+            "median": 12.3,
+            "prior_at": "2026-12-25T12:44:21-06:00",
+            "change": -0.4
           }
         },
         "9": {
           "500": {
-            "rate": 13.9,
-            "provider": "APG&E",
-            "plan": "Energy Ego 9",
-            "efl": "https://artemis-api.apge.com/api/v1/document?documentId=73&offerCode=ISGTX_LPL_NA_NA_RES_FPR_SD0_T9_NEW",
-            "median": 14.3,
-            "prior_at": "2026-12-18T11:43:59-06:00",
-            "change": -0.1
-          },
-          "1000": {
             "rate": 13.7,
             "provider": "APG&E",
             "plan": "Energy Ego 9",
             "efl": "https://artemis-api.apge.com/api/v1/document?documentId=73&offerCode=ISGTX_LPL_NA_NA_RES_FPR_SD0_T9_NEW",
-            "median": 14.1,
-            "prior_at": "2026-12-18T11:43:59-06:00",
-            "change": 0.0
+            "median": 13.85,
+            "prior_at": "2026-12-25T12:44:21-06:00",
+            "change": -0.2
           },
-          "2000": {
-            "rate": 13.5,
+          "1000": {
+            "rate": 13.4,
             "provider": "APG&E",
             "plan": "Energy Ego 9",
             "efl": "https://artemis-api.apge.com/api/v1/document?documentId=73&offerCode=ISGTX_LPL_NA_NA_RES_FPR_SD0_T9_NEW",
-            "median": 13.9,
-            "prior_at": "2026-12-18T11:43:59-06:00",
-            "change": -0.1
+            "median": 13.6,
+            "prior_at": "2026-12-25T12:44:21-06:00",
+            "change": -0.3
+          },
+          "2000": {
+            "rate": 13.3,
+            "provider": "APG&E",
+            "plan": "Energy Ego 9",
+            "efl": "https://artemis-api.apge.com/api/v1/document?documentId=73&offerCode=ISGTX_LPL_NA_NA_RES_FPR_SD0_T9_NEW",
+            "median": 13.5,
+            "prior_at": "2026-12-25T12:44:21-06:00",
+            "change": -0.2
           }
         },
         "10": {
           "500": {
-            "rate": 13.9,
+            "rate": 13.6,
             "provider": "APG&E",
             "plan": "Energy Ego 10",
             "efl": "https://artemis-api.apge.com/api/v1/document?documentId=73&offerCode=ISGTX_LPL_NA_NA_RES_FPR_SD0_T10_NEW",
-            "median": 14.1,
-            "prior_at": "2026-12-18T11:43:59-06:00",
-            "change": -0.1
+            "median": 13.8,
+            "prior_at": "2026-12-25T12:44:21-06:00",
+            "change": -0.3
           },
           "1000": {
-            "rate": 13.7,
+            "rate": 13.4,
             "provider": "APG&E",
             "plan": "Energy Ego 10",
             "efl": "https://artemis-api.apge.com/api/v1/document?documentId=73&offerCode=ISGTX_LPL_NA_NA_RES_FPR_SD0_T10_NEW",
-            "median": 13.85,
-            "prior_at": "2026-12-18T11:43:59-06:00",
-            "change": 0.0
+            "median": 13.6,
+            "prior_at": "2026-12-25T12:44:21-06:00",
+            "change": -0.3
           },
           "2000": {
-            "rate": 13.5,
+            "rate": 13.3,
             "provider": "APG&E",
             "plan": "Energy Ego 10",
             "efl": "https://artemis-api.apge.com/api/v1/document?documentId=73&offerCode=ISGTX_LPL_NA_NA_RES_FPR_SD0_T10_NEW",
-            "median": 13.7,
-            "prior_at": "2026-12-18T11:43:59-06:00",
-            "change": -0.1
+            "median": 13.45,
+            "prior_at": "2026-12-25T12:44:21-06:00",
+            "change": -0.2
           }
         },
         "12": {
           "500": {
-            "rate": 13.9,
-            "provider": "APG&E",
-            "plan": "Energy Ego 12",
-            "efl": "https://artemis-api.apge.com/api/v1/document?documentId=73&offerCode=ISGTX_LPL_NA_NA_RES_FPR_SD0_T12_NEW",
-            "median": 15.3,
-            "prior_at": "2026-12-18T11:43:59-06:00",
-            "change": 0.0
-          },
-          "1000": {
             "rate": 13.6,
             "provider": "APG&E",
             "plan": "Energy Ego 12",
             "efl": "https://artemis-api.apge.com/api/v1/document?documentId=73&offerCode=ISGTX_LPL_NA_NA_RES_FPR_SD0_T12_NEW",
-            "median": 15.0,
-            "prior_at": "2026-12-18T11:43:59-06:00",
-            "change": -0.1
+            "median": 13.8,
+            "prior_at": "2026-12-25T12:44:21-06:00",
+            "change": -0.3
           },
-          "2000": {
-            "rate": 13.5,
+          "1000": {
+            "rate": 13.4,
             "provider": "APG&E",
             "plan": "Energy Ego 12",
             "efl": "https://artemis-api.apge.com/api/v1/document?documentId=73&offerCode=ISGTX_LPL_NA_NA_RES_FPR_SD0_T12_NEW",
-            "median": 14.9,
-            "prior_at": "2026-12-18T11:43:59-06:00",
-            "change": -0.1
+            "median": 13.6,
+            "prior_at": "2026-12-25T12:44:21-06:00",
+            "change": -0.2
+          },
+          "2000": {
+            "rate": 13.3,
+            "provider": "APG&E",
+            "plan": "Energy Ego 12",
+            "efl": "https://artemis-api.apge.com/api/v1/document?documentId=73&offerCode=ISGTX_LPL_NA_NA_RES_FPR_SD0_T12_NEW",
+            "median": 13.45,
+            "prior_at": "2026-12-25T12:44:21-06:00",
+            "change": -0.2
           }
         },
         "15": {
           "500": {
-            "rate": 14.2,
+            "rate": 13.9,
             "provider": "APG&E",
             "plan": "Energy Ego 15",
             "efl": "https://artemis-api.apge.com/api/v1/document?documentId=73&offerCode=ISGTX_LPL_NA_NA_RES_FPR_SD0_T15_NEW",
-            "median": 14.6,
-            "prior_at": "2026-12-18T11:43:59-06:00",
-            "change": -0.1
+            "median": 14.1,
+            "prior_at": "2026-12-25T12:44:21-06:00",
+            "change": -0.3
           },
           "1000": {
-            "rate": 14.0,
+            "rate": 13.7,
             "provider": "APG&E",
             "plan": "Energy Ego 15",
             "efl": "https://artemis-api.apge.com/api/v1/document?documentId=73&offerCode=ISGTX_LPL_NA_NA_RES_FPR_SD0_T15_NEW",
-            "median": 14.3,
-            "prior_at": "2026-12-18T11:43:59-06:00",
-            "change": 0.0
+            "median": 13.9,
+            "prior_at": "2026-12-25T12:44:21-06:00",
+            "change": -0.3
           },
           "2000": {
-            "rate": 13.8,
+            "rate": 13.6,
             "provider": "APG&E",
             "plan": "Energy Ego 15",
             "efl": "https://artemis-api.apge.com/api/v1/document?documentId=73&offerCode=ISGTX_LPL_NA_NA_RES_FPR_SD0_T15_NEW",
-            "median": 14.2,
-            "prior_at": "2026-12-18T11:43:59-06:00",
-            "change": -0.1
+            "median": 13.8,
+            "prior_at": "2026-12-25T12:44:21-06:00",
+            "change": -0.2
           }
         },
         "24": {
           "500": {
-            "rate": 14.7,
+            "rate": 14.5,
             "provider": "APG&E",
             "plan": "Energy Ego 24",
             "efl": "https://artemis-api.apge.com/api/v1/document?documentId=73&offerCode=ISGTX_LPL_NA_NA_RES_FPR_SD0_T24_NEW",
-            "median": 16.1,
-            "prior_at": "2026-12-18T11:43:59-06:00",
-            "change": -0.1
+            "median": 14.7,
+            "prior_at": "2026-12-25T12:44:21-06:00",
+            "change": -0.2
           },
           "1000": {
-            "rate": 14.4,
-            "provider": "APG&E",
-            "plan": "Energy Ego 24",
-            "efl": "https://artemis-api.apge.com/api/v1/document?documentId=73&offerCode=ISGTX_LPL_NA_NA_RES_FPR_SD0_T24_NEW",
-            "median": 15.8,
-            "prior_at": "2026-12-18T11:43:59-06:00",
-            "change": -0.1
-          },
-          "2000": {
             "rate": 14.3,
             "provider": "APG&E",
             "plan": "Energy Ego 24",
             "efl": "https://artemis-api.apge.com/api/v1/document?documentId=73&offerCode=ISGTX_LPL_NA_NA_RES_FPR_SD0_T24_NEW",
-            "median": 15.7,
-            "prior_at": "2026-12-18T11:43:59-06:00",
+            "median": 14.5,
+            "prior_at": "2026-12-25T12:44:21-06:00",
             "change": -0.1
+          },
+          "2000": {
+            "rate": 14.1,
+            "provider": "APG&E",
+            "plan": "Energy Ego 24",
+            "efl": "https://artemis-api.apge.com/api/v1/document?documentId=73&offerCode=ISGTX_LPL_NA_NA_RES_FPR_SD0_T24_NEW",
+            "median": 14.3,
+            "prior_at": "2026-12-25T12:44:21-06:00",
+            "change": -0.2
           }
         },
         "36": {
           "500": {
-            "rate": 15.3,
+            "rate": 15.2,
             "provider": "APG&E",
             "plan": "Energy Ego 36",
             "efl": "https://artemis-api.apge.com/api/v1/document?documentId=73&offerCode=ISGTX_LPL_NA_NA_RES_FPR_SD0_T36_NEW",
-            "median": 16.7,
-            "prior_at": "2026-12-18T11:43:59-06:00",
+            "median": 15.4,
+            "prior_at": "2026-12-25T12:44:21-06:00",
             "change": -0.1
           },
           "1000": {
-            "rate": 15.1,
-            "provider": "APG&E",
-            "plan": "Energy Ego 36",
-            "efl": "https://artemis-api.apge.com/api/v1/document?documentId=73&offerCode=ISGTX_LPL_NA_NA_RES_FPR_SD0_T36_NEW",
-            "median": 16.2,
-            "prior_at": "2026-12-18T11:43:59-06:00",
-            "change": -0.1
-          },
-          "2000": {
             "rate": 15.0,
             "provider": "APG&E",
             "plan": "Energy Ego 36",
             "efl": "https://artemis-api.apge.com/api/v1/document?documentId=73&offerCode=ISGTX_LPL_NA_NA_RES_FPR_SD0_T36_NEW",
-            "median": 15.95,
-            "prior_at": "2026-12-18T11:43:59-06:00",
-            "change": 0.0
+            "median": 15.15,
+            "prior_at": "2026-12-25T12:44:21-06:00",
+            "change": -0.1
+          },
+          "2000": {
+            "rate": 14.8,
+            "provider": "APG&E",
+            "plan": "Energy Ego 36",
+            "efl": "https://artemis-api.apge.com/api/v1/document?documentId=73&offerCode=ISGTX_LPL_NA_NA_RES_FPR_SD0_T36_NEW",
+            "median": 15.0,
+            "prior_at": "2026-12-25T12:44:21-06:00",
+            "change": -0.2
           }
         }
       }
     },
     "79406": {
       "status": "ok",
-      "plan_count": 34,
+      "plan_count": 16,
       "terms": {
         "3": {
           "500": {
-            "rate": 13.3,
+            "rate": 12.6,
             "provider": "APG&E",
             "plan": "Energy Ego 3",
             "efl": "https://artemis-api.apge.com/api/v1/document?documentId=73&offerCode=ISGTX_LPL_NA_NA_RES_FPR_SD0_T3_NEW",
-            "median": 13.5,
-            "prior_at": "2026-12-18T11:43:59-06:00",
-            "change": -0.2
+            "median": 12.8,
+            "prior_at": "2026-12-25T12:44:21-06:00",
+            "change": -0.7
           },
           "1000": {
-            "rate": 13.1,
+            "rate": 12.3,
             "provider": "APG&E",
             "plan": "Energy Ego 3",
             "efl": "https://artemis-api.apge.com/api/v1/document?documentId=73&offerCode=ISGTX_LPL_NA_NA_RES_FPR_SD0_T3_NEW",
-            "median": 13.25,
-            "prior_at": "2026-12-18T11:43:59-06:00",
-            "change": -0.1
+            "median": 12.5,
+            "prior_at": "2026-12-25T12:44:21-06:00",
+            "change": -0.8
           },
           "2000": {
-            "rate": 12.9,
+            "rate": 12.2,
             "provider": "APG&E",
             "plan": "Energy Ego 3",
             "efl": "https://artemis-api.apge.com/api/v1/document?documentId=73&offerCode=ISGTX_LPL_NA_NA_RES_FPR_SD0_T3_NEW",
-            "median": 13.1,
-            "prior_at": "2026-12-18T11:43:59-06:00",
-            "change": -0.2
+            "median": 12.4,
+            "prior_at": "2026-12-25T12:44:21-06:00",
+            "change": -0.7
           }
         },
         "6": {
           "500": {
-            "rate": 12.9,
-            "provider": "APG&E",
-            "plan": "Energy Ego 6",
-            "efl": "https://artemis-api.apge.com/api/v1/document?documentId=73&offerCode=ISGTX_LPL_NA_NA_RES_FPR_SD0_T6_NEW",
-            "median": 14.0,
-            "prior_at": "2026-12-18T11:43:59-06:00",
-            "change": 0.0
-          },
-          "1000": {
-            "rate": 12.6,
-            "provider": "APG&E",
-            "plan": "Energy Ego 6",
-            "efl": "https://artemis-api.apge.com/api/v1/document?documentId=73&offerCode=ISGTX_LPL_NA_NA_RES_FPR_SD0_T6_NEW",
-            "median": 13.7,
-            "prior_at": "2026-12-18T11:43:59-06:00",
-            "change": 0.0
-          },
-          "2000": {
             "rate": 12.5,
             "provider": "APG&E",
             "plan": "Energy Ego 6",
             "efl": "https://artemis-api.apge.com/api/v1/document?documentId=73&offerCode=ISGTX_LPL_NA_NA_RES_FPR_SD0_T6_NEW",
-            "median": 13.6,
-            "prior_at": "2026-12-18T11:43:59-06:00",
-            "change": 0.0
+            "median": 12.65,
+            "prior_at": "2026-12-25T12:44:21-06:00",
+            "change": -0.4
+          },
+          "1000": {
+            "rate": 12.2,
+            "provider": "APG&E",
+            "plan": "Energy Ego 6",
+            "efl": "https://artemis-api.apge.com/api/v1/document?documentId=73&offerCode=ISGTX_LPL_NA_NA_RES_FPR_SD0_T6_NEW",
+            "median": 12.4,
+            "prior_at": "2026-12-25T12:44:21-06:00",
+            "change": -0.4
+          },
+          "2000": {
+            "rate": 12.1,
+            "provider": "APG&E",
+            "plan": "Energy Ego 6",
+            "efl": "https://artemis-api.apge.com/api/v1/document?documentId=73&offerCode=ISGTX_LPL_NA_NA_RES_FPR_SD0_T6_NEW",
+            "median": 12.3,
+            "prior_at": "2026-12-25T12:44:21-06:00",
+            "change": -0.4
           }
         },
         "9": {
           "500": {
-            "rate": 13.9,
-            "provider": "APG&E",
-            "plan": "Energy Ego 9",
-            "efl": "https://artemis-api.apge.com/api/v1/document?documentId=73&offerCode=ISGTX_LPL_NA_NA_RES_FPR_SD0_T9_NEW",
-            "median": 14.3,
-            "prior_at": "2026-12-18T11:43:59-06:00",
-            "change": -0.1
-          },
-          "1000": {
             "rate": 13.7,
             "provider": "APG&E",
             "plan": "Energy Ego 9",
             "efl": "https://artemis-api.apge.com/api/v1/document?documentId=73&offerCode=ISGTX_LPL_NA_NA_RES_FPR_SD0_T9_NEW",
-            "median": 14.1,
-            "prior_at": "2026-12-18T11:43:59-06:00",
-            "change": 0.0
+            "median": 13.85,
+            "prior_at": "2026-12-25T12:44:21-06:00",
+            "change": -0.2
           },
-          "2000": {
-            "rate": 13.5,
+          "1000": {
+            "rate": 13.4,
             "provider": "APG&E",
             "plan": "Energy Ego 9",
             "efl": "https://artemis-api.apge.com/api/v1/document?documentId=73&offerCode=ISGTX_LPL_NA_NA_RES_FPR_SD0_T9_NEW",
-            "median": 13.9,
-            "prior_at": "2026-12-18T11:43:59-06:00",
-            "change": -0.1
+            "median": 13.6,
+            "prior_at": "2026-12-25T12:44:21-06:00",
+            "change": -0.3
+          },
+          "2000": {
+            "rate": 13.3,
+            "provider": "APG&E",
+            "plan": "Energy Ego 9",
+            "efl": "https://artemis-api.apge.com/api/v1/document?documentId=73&offerCode=ISGTX_LPL_NA_NA_RES_FPR_SD0_T9_NEW",
+            "median": 13.5,
+            "prior_at": "2026-12-25T12:44:21-06:00",
+            "change": -0.2
           }
         },
         "10": {
           "500": {
-            "rate": 13.9,
+            "rate": 13.6,
             "provider": "APG&E",
             "plan": "Energy Ego 10",
             "efl": "https://artemis-api.apge.com/api/v1/document?documentId=73&offerCode=ISGTX_LPL_NA_NA_RES_FPR_SD0_T10_NEW",
-            "median": 14.1,
-            "prior_at": "2026-12-18T11:43:59-06:00",
-            "change": -0.1
+            "median": 13.8,
+            "prior_at": "2026-12-25T12:44:21-06:00",
+            "change": -0.3
           },
           "1000": {
-            "rate": 13.7,
+            "rate": 13.4,
             "provider": "APG&E",
             "plan": "Energy Ego 10",
             "efl": "https://artemis-api.apge.com/api/v1/document?documentId=73&offerCode=ISGTX_LPL_NA_NA_RES_FPR_SD0_T10_NEW",
-            "median": 13.85,
-            "prior_at": "2026-12-18T11:43:59-06:00",
-            "change": 0.0
+            "median": 13.6,
+            "prior_at": "2026-12-25T12:44:21-06:00",
+            "change": -0.3
           },
           "2000": {
-            "rate": 13.5,
+            "rate": 13.3,
             "provider": "APG&E",
             "plan": "Energy Ego 10",
             "efl": "https://artemis-api.apge.com/api/v1/document?documentId=73&offerCode=ISGTX_LPL_NA_NA_RES_FPR_SD0_T10_NEW",
-            "median": 13.7,
-            "prior_at": "2026-12-18T11:43:59-06:00",
-            "change": -0.1
+            "median": 13.45,
+            "prior_at": "2026-12-25T12:44:21-06:00",
+            "change": -0.2
           }
         },
         "12": {
           "500": {
-            "rate": 13.9,
-            "provider": "APG&E",
-            "plan": "Energy Ego 12",
-            "efl": "https://artemis-api.apge.com/api/v1/document?documentId=73&offerCode=ISGTX_LPL_NA_NA_RES_FPR_SD0_T12_NEW",
-            "median": 15.3,
-            "prior_at": "2026-12-18T11:43:59-06:00",
-            "change": 0.0
-          },
-          "1000": {
             "rate": 13.6,
             "provider": "APG&E",
             "plan": "Energy Ego 12",
             "efl": "https://artemis-api.apge.com/api/v1/document?documentId=73&offerCode=ISGTX_LPL_NA_NA_RES_FPR_SD0_T12_NEW",
-            "median": 15.0,
-            "prior_at": "2026-12-18T11:43:59-06:00",
-            "change": -0.1
+            "median": 13.8,
+            "prior_at": "2026-12-25T12:44:21-06:00",
+            "change": -0.3
           },
-          "2000": {
-            "rate": 13.5,
+          "1000": {
+            "rate": 13.4,
             "provider": "APG&E",
             "plan": "Energy Ego 12",
             "efl": "https://artemis-api.apge.com/api/v1/document?documentId=73&offerCode=ISGTX_LPL_NA_NA_RES_FPR_SD0_T12_NEW",
-            "median": 14.9,
-            "prior_at": "2026-12-18T11:43:59-06:00",
-            "change": -0.1
+            "median": 13.6,
+            "prior_at": "2026-12-25T12:44:21-06:00",
+            "change": -0.2
+          },
+          "2000": {
+            "rate": 13.3,
+            "provider": "APG&E",
+            "plan": "Energy Ego 12",
+            "efl": "https://artemis-api.apge.com/api/v1/document?documentId=73&offerCode=ISGTX_LPL_NA_NA_RES_FPR_SD0_T12_NEW",
+            "median": 13.45,
+            "prior_at": "2026-12-25T12:44:21-06:00",
+            "change": -0.2
           }
         },
         "15": {
           "500": {
-            "rate": 14.2,
+            "rate": 13.9,
             "provider": "APG&E",
             "plan": "Energy Ego 15",
             "efl": "https://artemis-api.apge.com/api/v1/document?documentId=73&offerCode=ISGTX_LPL_NA_NA_RES_FPR_SD0_T15_NEW",
-            "median": 14.6,
-            "prior_at": "2026-12-18T11:43:59-06:00",
-            "change": -0.1
+            "median": 14.1,
+            "prior_at": "2026-12-25T12:44:21-06:00",
+            "change": -0.3
           },
           "1000": {
-            "rate": 14.0,
+            "rate": 13.7,
             "provider": "APG&E",
             "plan": "Energy Ego 15",
             "efl": "https://artemis-api.apge.com/api/v1/document?documentId=73&offerCode=ISGTX_LPL_NA_NA_RES_FPR_SD0_T15_NEW",
-            "median": 14.3,
-            "prior_at": "2026-12-18T11:43:59-06:00",
-            "change": 0.0
+            "median": 13.9,
+            "prior_at": "2026-12-25T12:44:21-06:00",
+            "change": -0.3
           },
           "2000": {
-            "rate": 13.8,
+            "rate": 13.6,
             "provider": "APG&E",
             "plan": "Energy Ego 15",
             "efl": "https://artemis-api.apge.com/api/v1/document?documentId=73&offerCode=ISGTX_LPL_NA_NA_RES_FPR_SD0_T15_NEW",
-            "median": 14.2,
-            "prior_at": "2026-12-18T11:43:59-06:00",
-            "change": -0.1
+            "median": 13.8,
+            "prior_at": "2026-12-25T12:44:21-06:00",
+            "change": -0.2
           }
         },
         "24": {
           "500": {
-            "rate": 14.7,
+            "rate": 14.5,
             "provider": "APG&E",
             "plan": "Energy Ego 24",
             "efl": "https://artemis-api.apge.com/api/v1/document?documentId=73&offerCode=ISGTX_LPL_NA_NA_RES_FPR_SD0_T24_NEW",
-            "median": 16.1,
-            "prior_at": "2026-12-18T11:43:59-06:00",
-            "change": -0.1
+            "median": 14.7,
+            "prior_at": "2026-12-25T12:44:21-06:00",
+            "change": -0.2
           },
           "1000": {
-            "rate": 14.4,
-            "provider": "APG&E",
-            "plan": "Energy Ego 24",
-            "efl": "https://artemis-api.apge.com/api/v1/document?documentId=73&offerCode=ISGTX_LPL_NA_NA_RES_FPR_SD0_T24_NEW",
-            "median": 15.8,
-            "prior_at": "2026-12-18T11:43:59-06:00",
-            "change": -0.1
-          },
-          "2000": {
             "rate": 14.3,
             "provider": "APG&E",
             "plan": "Energy Ego 24",
             "efl": "https://artemis-api.apge.com/api/v1/document?documentId=73&offerCode=ISGTX_LPL_NA_NA_RES_FPR_SD0_T24_NEW",
-            "median": 15.7,
-            "prior_at": "2026-12-18T11:43:59-06:00",
+            "median": 14.5,
+            "prior_at": "2026-12-25T12:44:21-06:00",
             "change": -0.1
+          },
+          "2000": {
+            "rate": 14.1,
+            "provider": "APG&E",
+            "plan": "Energy Ego 24",
+            "efl": "https://artemis-api.apge.com/api/v1/document?documentId=73&offerCode=ISGTX_LPL_NA_NA_RES_FPR_SD0_T24_NEW",
+            "median": 14.3,
+            "prior_at": "2026-12-25T12:44:21-06:00",
+            "change": -0.2
           }
         },
         "36": {
           "500": {
-            "rate": 15.3,
+            "rate": 15.2,
             "provider": "APG&E",
             "plan": "Energy Ego 36",
             "efl": "https://artemis-api.apge.com/api/v1/document?documentId=73&offerCode=ISGTX_LPL_NA_NA_RES_FPR_SD0_T36_NEW",
-            "median": 16.7,
-            "prior_at": "2026-12-18T11:43:59-06:00",
+            "median": 15.4,
+            "prior_at": "2026-12-25T12:44:21-06:00",
             "change": -0.1
           },
           "1000": {
-            "rate": 15.1,
-            "provider": "APG&E",
-            "plan": "Energy Ego 36",
-            "efl": "https://artemis-api.apge.com/api/v1/document?documentId=73&offerCode=ISGTX_LPL_NA_NA_RES_FPR_SD0_T36_NEW",
-            "median": 16.2,
-            "prior_at": "2026-12-18T11:43:59-06:00",
-            "change": -0.1
-          },
-          "2000": {
             "rate": 15.0,
             "provider": "APG&E",
             "plan": "Energy Ego 36",
             "efl": "https://artemis-api.apge.com/api/v1/document?documentId=73&offerCode=ISGTX_LPL_NA_NA_RES_FPR_SD0_T36_NEW",
-            "median": 15.95,
-            "prior_at": "2026-12-18T11:43:59-06:00",
-            "change": 0.0
+            "median": 15.15,
+            "prior_at": "2026-12-25T12:44:21-06:00",
+            "change": -0.1
+          },
+          "2000": {
+            "rate": 14.8,
+            "provider": "APG&E",
+            "plan": "Energy Ego 36",
+            "efl": "https://artemis-api.apge.com/api/v1/document?documentId=73&offerCode=ISGTX_LPL_NA_NA_RES_FPR_SD0_T36_NEW",
+            "median": 15.0,
+            "prior_at": "2026-12-25T12:44:21-06:00",
+            "change": -0.2
           }
         }
       }
     },
     "79401": {
       "status": "ok",
-      "plan_count": 34,
+      "plan_count": 16,
       "terms": {
         "3": {
           "500": {
-            "rate": 13.3,
+            "rate": 12.6,
             "provider": "APG&E",
             "plan": "Energy Ego 3",
             "efl": "https://artemis-api.apge.com/api/v1/document?documentId=73&offerCode=ISGTX_LPL_NA_NA_RES_FPR_SD0_T3_NEW",
-            "median": 13.5,
-            "prior_at": "2026-12-18T11:43:59-06:00",
-            "change": -0.2
+            "median": 12.8,
+            "prior_at": "2026-12-25T12:44:21-06:00",
+            "change": -0.7
           },
           "1000": {
-            "rate": 13.1,
+            "rate": 12.3,
             "provider": "APG&E",
             "plan": "Energy Ego 3",
             "efl": "https://artemis-api.apge.com/api/v1/document?documentId=73&offerCode=ISGTX_LPL_NA_NA_RES_FPR_SD0_T3_NEW",
-            "median": 13.25,
-            "prior_at": "2026-12-18T11:43:59-06:00",
-            "change": -0.1
+            "median": 12.5,
+            "prior_at": "2026-12-25T12:44:21-06:00",
+            "change": -0.8
           },
           "2000": {
-            "rate": 12.9,
+            "rate": 12.2,
             "provider": "APG&E",
             "plan": "Energy Ego 3",
             "efl": "https://artemis-api.apge.com/api/v1/document?documentId=73&offerCode=ISGTX_LPL_NA_NA_RES_FPR_SD0_T3_NEW",
-            "median": 13.1,
-            "prior_at": "2026-12-18T11:43:59-06:00",
-            "change": -0.2
+            "median": 12.4,
+            "prior_at": "2026-12-25T12:44:21-06:00",
+            "change": -0.7
           }
         },
         "6": {
           "500": {
-            "rate": 12.9,
-            "provider": "APG&E",
-            "plan": "Energy Ego 6",
-            "efl": "https://artemis-api.apge.com/api/v1/document?documentId=73&offerCode=ISGTX_LPL_NA_NA_RES_FPR_SD0_T6_NEW",
-            "median": 14.0,
-            "prior_at": "2026-12-18T11:43:59-06:00",
-            "change": 0.0
-          },
-          "1000": {
-            "rate": 12.6,
-            "provider": "APG&E",
-            "plan": "Energy Ego 6",
-            "efl": "https://artemis-api.apge.com/api/v1/document?documentId=73&offerCode=ISGTX_LPL_NA_NA_RES_FPR_SD0_T6_NEW",
-            "median": 13.7,
-            "prior_at": "2026-12-18T11:43:59-06:00",
-            "change": 0.0
-          },
-          "2000": {
             "rate": 12.5,
             "provider": "APG&E",
             "plan": "Energy Ego 6",
             "efl": "https://artemis-api.apge.com/api/v1/document?documentId=73&offerCode=ISGTX_LPL_NA_NA_RES_FPR_SD0_T6_NEW",
-            "median": 13.6,
-            "prior_at": "2026-12-18T11:43:59-06:00",
-            "change": 0.0
+            "median": 12.65,
+            "prior_at": "2026-12-25T12:44:21-06:00",
+            "change": -0.4
+          },
+          "1000": {
+            "rate": 12.2,
+            "provider": "APG&E",
+            "plan": "Energy Ego 6",
+            "efl": "https://artemis-api.apge.com/api/v1/document?documentId=73&offerCode=ISGTX_LPL_NA_NA_RES_FPR_SD0_T6_NEW",
+            "median": 12.4,
+            "prior_at": "2026-12-25T12:44:21-06:00",
+            "change": -0.4
+          },
+          "2000": {
+            "rate": 12.1,
+            "provider": "APG&E",
+            "plan": "Energy Ego 6",
+            "efl": "https://artemis-api.apge.com/api/v1/document?documentId=73&offerCode=ISGTX_LPL_NA_NA_RES_FPR_SD0_T6_NEW",
+            "median": 12.3,
+            "prior_at": "2026-12-25T12:44:21-06:00",
+            "change": -0.4
           }
         },
         "9": {
           "500": {
-            "rate": 13.9,
-            "provider": "APG&E",
-            "plan": "Energy Ego 9",
-            "efl": "https://artemis-api.apge.com/api/v1/document?documentId=73&offerCode=ISGTX_LPL_NA_NA_RES_FPR_SD0_T9_NEW",
-            "median": 14.3,
-            "prior_at": "2026-12-18T11:43:59-06:00",
-            "change": -0.1
-          },
-          "1000": {
             "rate": 13.7,
             "provider": "APG&E",
             "plan": "Energy Ego 9",
             "efl": "https://artemis-api.apge.com/api/v1/document?documentId=73&offerCode=ISGTX_LPL_NA_NA_RES_FPR_SD0_T9_NEW",
-            "median": 14.1,
-            "prior_at": "2026-12-18T11:43:59-06:00",
-            "change": 0.0
+            "median": 13.85,
+            "prior_at": "2026-12-25T12:44:21-06:00",
+            "change": -0.2
           },
-          "2000": {
-            "rate": 13.5,
+          "1000": {
+            "rate": 13.4,
             "provider": "APG&E",
             "plan": "Energy Ego 9",
             "efl": "https://artemis-api.apge.com/api/v1/document?documentId=73&offerCode=ISGTX_LPL_NA_NA_RES_FPR_SD0_T9_NEW",
-            "median": 13.9,
-            "prior_at": "2026-12-18T11:43:59-06:00",
-            "change": -0.1
+            "median": 13.6,
+            "prior_at": "2026-12-25T12:44:21-06:00",
+            "change": -0.3
+          },
+          "2000": {
+            "rate": 13.3,
+            "provider": "APG&E",
+            "plan": "Energy Ego 9",
+            "efl": "https://artemis-api.apge.com/api/v1/document?documentId=73&offerCode=ISGTX_LPL_NA_NA_RES_FPR_SD0_T9_NEW",
+            "median": 13.5,
+            "prior_at": "2026-12-25T12:44:21-06:00",
+            "change": -0.2
           }
         },
         "10": {
           "500": {
-            "rate": 13.9,
+            "rate": 13.6,
             "provider": "APG&E",
             "plan": "Energy Ego 10",
             "efl": "https://artemis-api.apge.com/api/v1/document?documentId=73&offerCode=ISGTX_LPL_NA_NA_RES_FPR_SD0_T10_NEW",
-            "median": 14.1,
-            "prior_at": "2026-12-18T11:43:59-06:00",
-            "change": -0.1
+            "median": 13.8,
+            "prior_at": "2026-12-25T12:44:21-06:00",
+            "change": -0.3
           },
           "1000": {
-            "rate": 13.7,
+            "rate": 13.4,
             "provider": "APG&E",
             "plan": "Energy Ego 10",
             "efl": "https://artemis-api.apge.com/api/v1/document?documentId=73&offerCode=ISGTX_LPL_NA_NA_RES_FPR_SD0_T10_NEW",
-            "median": 13.85,
-            "prior_at": "2026-12-18T11:43:59-06:00",
-            "change": 0.0
+            "median": 13.6,
+            "prior_at": "2026-12-25T12:44:21-06:00",
+            "change": -0.3
           },
           "2000": {
-            "rate": 13.5,
+            "rate": 13.3,
             "provider": "APG&E",
             "plan": "Energy Ego 10",
             "efl": "https://artemis-api.apge.com/api/v1/document?documentId=73&offerCode=ISGTX_LPL_NA_NA_RES_FPR_SD0_T10_NEW",
-            "median": 13.7,
-            "prior_at": "2026-12-18T11:43:59-06:00",
-            "change": -0.1
+            "median": 13.45,
+            "prior_at": "2026-12-25T12:44:21-06:00",
+            "change": -0.2
           }
         },
         "12": {
           "500": {
-            "rate": 13.9,
-            "provider": "APG&E",
-            "plan": "Energy Ego 12",
-            "efl": "https://artemis-api.apge.com/api/v1/document?documentId=73&offerCode=ISGTX_LPL_NA_NA_RES_FPR_SD0_T12_NEW",
-            "median": 15.3,
-            "prior_at": "2026-12-18T11:43:59-06:00",
-            "change": 0.0
-          },
-          "1000": {
             "rate": 13.6,
             "provider": "APG&E",
             "plan": "Energy Ego 12",
             "efl": "https://artemis-api.apge.com/api/v1/document?documentId=73&offerCode=ISGTX_LPL_NA_NA_RES_FPR_SD0_T12_NEW",
-            "median": 15.0,
-            "prior_at": "2026-12-18T11:43:59-06:00",
-            "change": -0.1
+            "median": 13.8,
+            "prior_at": "2026-12-25T12:44:21-06:00",
+            "change": -0.3
           },
-          "2000": {
-            "rate": 13.5,
+          "1000": {
+            "rate": 13.4,
             "provider": "APG&E",
             "plan": "Energy Ego 12",
             "efl": "https://artemis-api.apge.com/api/v1/document?documentId=73&offerCode=ISGTX_LPL_NA_NA_RES_FPR_SD0_T12_NEW",
-            "median": 14.9,
-            "prior_at": "2026-12-18T11:43:59-06:00",
-            "change": -0.1
+            "median": 13.6,
+            "prior_at": "2026-12-25T12:44:21-06:00",
+            "change": -0.2
+          },
+          "2000": {
+            "rate": 13.3,
+            "provider": "APG&E",
+            "plan": "Energy Ego 12",
+            "efl": "https://artemis-api.apge.com/api/v1/document?documentId=73&offerCode=ISGTX_LPL_NA_NA_RES_FPR_SD0_T12_NEW",
+            "median": 13.45,
+            "prior_at": "2026-12-25T12:44:21-06:00",
+            "change": -0.2
           }
         },
         "15": {
           "500": {
-            "rate": 14.2,
+            "rate": 13.9,
             "provider": "APG&E",
             "plan": "Energy Ego 15",
             "efl": "https://artemis-api.apge.com/api/v1/document?documentId=73&offerCode=ISGTX_LPL_NA_NA_RES_FPR_SD0_T15_NEW",
-            "median": 14.6,
-            "prior_at": "2026-12-18T11:43:59-06:00",
-            "change": -0.1
+            "median": 14.1,
+            "prior_at": "2026-12-25T12:44:21-06:00",
+            "change": -0.3
           },
           "1000": {
-            "rate": 14.0,
+            "rate": 13.7,
             "provider": "APG&E",
             "plan": "Energy Ego 15",
             "efl": "https://artemis-api.apge.com/api/v1/document?documentId=73&offerCode=ISGTX_LPL_NA_NA_RES_FPR_SD0_T15_NEW",
-            "median": 14.3,
-            "prior_at": "2026-12-18T11:43:59-06:00",
-            "change": 0.0
+            "median": 13.9,
+            "prior_at": "2026-12-25T12:44:21-06:00",
+            "change": -0.3
           },
           "2000": {
-            "rate": 13.8,
+            "rate": 13.6,
             "provider": "APG&E",
             "plan": "Energy Ego 15",
             "efl": "https://artemis-api.apge.com/api/v1/document?documentId=73&offerCode=ISGTX_LPL_NA_NA_RES_FPR_SD0_T15_NEW",
-            "median": 14.2,
-            "prior_at": "2026-12-18T11:43:59-06:00",
-            "change": -0.1
+            "median": 13.8,
+            "prior_at": "2026-12-25T12:44:21-06:00",
+            "change": -0.2
           }
         },
         "24": {
           "500": {
-            "rate": 14.7,
+            "rate": 14.5,
             "provider": "APG&E",
             "plan": "Energy Ego 24",
             "efl": "https://artemis-api.apge.com/api/v1/document?documentId=73&offerCode=ISGTX_LPL_NA_NA_RES_FPR_SD0_T24_NEW",
-            "median": 16.1,
-            "prior_at": "2026-12-18T11:43:59-06:00",
-            "change": -0.1
+            "median": 14.7,
+            "prior_at": "2026-12-25T12:44:21-06:00",
+            "change": -0.2
           },
           "1000": {
-            "rate": 14.4,
-            "provider": "APG&E",
-            "plan": "Energy Ego 24",
-            "efl": "https://artemis-api.apge.com/api/v1/document?documentId=73&offerCode=ISGTX_LPL_NA_NA_RES_FPR_SD0_T24_NEW",
-            "median": 15.8,
-            "prior_at": "2026-12-18T11:43:59-06:00",
-            "change": -0.1
-          },
-          "2000": {
             "rate": 14.3,
             "provider": "APG&E",
             "plan": "Energy Ego 24",
             "efl": "https://artemis-api.apge.com/api/v1/document?documentId=73&offerCode=ISGTX_LPL_NA_NA_RES_FPR_SD0_T24_NEW",
-            "median": 15.7,
-            "prior_at": "2026-12-18T11:43:59-06:00",
+            "median": 14.5,
+            "prior_at": "2026-12-25T12:44:21-06:00",
             "change": -0.1
+          },
+          "2000": {
+            "rate": 14.1,
+            "provider": "APG&E",
+            "plan": "Energy Ego 24",
+            "efl": "https://artemis-api.apge.com/api/v1/document?documentId=73&offerCode=ISGTX_LPL_NA_NA_RES_FPR_SD0_T24_NEW",
+            "median": 14.3,
+            "prior_at": "2026-12-25T12:44:21-06:00",
+            "change": -0.2
           }
         },
         "36": {
           "500": {
-            "rate": 15.3,
+            "rate": 15.2,
             "provider": "APG&E",
             "plan": "Energy Ego 36",
             "efl": "https://artemis-api.apge.com/api/v1/document?documentId=73&offerCode=ISGTX_LPL_NA_NA_RES_FPR_SD0_T36_NEW",
-            "median": 16.7,
-            "prior_at": "2026-12-18T11:43:59-06:00",
+            "median": 15.4,
+            "prior_at": "2026-12-25T12:44:21-06:00",
             "change": -0.1
           },
           "1000": {
-            "rate": 15.1,
-            "provider": "APG&E",
-            "plan": "Energy Ego 36",
-            "efl": "https://artemis-api.apge.com/api/v1/document?documentId=73&offerCode=ISGTX_LPL_NA_NA_RES_FPR_SD0_T36_NEW",
-            "median": 16.2,
-            "prior_at": "2026-12-18T11:43:59-06:00",
-            "change": -0.1
-          },
-          "2000": {
             "rate": 15.0,
             "provider": "APG&E",
             "plan": "Energy Ego 36",
             "efl": "https://artemis-api.apge.com/api/v1/document?documentId=73&offerCode=ISGTX_LPL_NA_NA_RES_FPR_SD0_T36_NEW",
-            "median": 15.95,
-            "prior_at": "2026-12-18T11:43:59-06:00",
-            "change": 0.0
+            "median": 15.15,
+            "prior_at": "2026-12-25T12:44:21-06:00",
+            "change": -0.1
+          },
+          "2000": {
+            "rate": 14.8,
+            "provider": "APG&E",
+            "plan": "Energy Ego 36",
+            "efl": "https://artemis-api.apge.com/api/v1/document?documentId=73&offerCode=ISGTX_LPL_NA_NA_RES_FPR_SD0_T36_NEW",
+            "median": 15.0,
+            "prior_at": "2026-12-25T12:44:21-06:00",
+            "change": -0.2
           }
         }
       }
     },
     "79403": {
       "status": "ok",
-      "plan_count": 34,
+      "plan_count": 16,
       "terms": {
         "3": {
           "500": {
-            "rate": 13.3,
+            "rate": 12.6,
             "provider": "APG&E",
             "plan": "Energy Ego 3",
             "efl": "https://artemis-api.apge.com/api/v1/document?documentId=73&offerCode=ISGTX_LPL_NA_NA_RES_FPR_SD0_T3_NEW",
-            "median": 13.5,
-            "prior_at": "2026-12-18T11:43:59-06:00",
-            "change": -0.2
+            "median": 12.8,
+            "prior_at": "2026-12-25T12:44:21-06:00",
+            "change": -0.7
           },
           "1000": {
-            "rate": 13.1,
+            "rate": 12.3,
             "provider": "APG&E",
             "plan": "Energy Ego 3",
             "efl": "https://artemis-api.apge.com/api/v1/document?documentId=73&offerCode=ISGTX_LPL_NA_NA_RES_FPR_SD0_T3_NEW",
-            "median": 13.25,
-            "prior_at": "2026-12-18T11:43:59-06:00",
-            "change": -0.1
+            "median": 12.5,
+            "prior_at": "2026-12-25T12:44:21-06:00",
+            "change": -0.8
           },
           "2000": {
-            "rate": 12.9,
+            "rate": 12.2,
             "provider": "APG&E",
             "plan": "Energy Ego 3",
             "efl": "https://artemis-api.apge.com/api/v1/document?documentId=73&offerCode=ISGTX_LPL_NA_NA_RES_FPR_SD0_T3_NEW",
-            "median": 13.1,
-            "prior_at": "2026-12-18T11:43:59-06:00",
-            "change": -0.2
+            "median": 12.4,
+            "prior_at": "2026-12-25T12:44:21-06:00",
+            "change": -0.7
           }
         },
         "6": {
           "500": {
-            "rate": 12.9,
-            "provider": "APG&E",
-            "plan": "Energy Ego 6",
-            "efl": "https://artemis-api.apge.com/api/v1/document?documentId=73&offerCode=ISGTX_LPL_NA_NA_RES_FPR_SD0_T6_NEW",
-            "median": 14.0,
-            "prior_at": "2026-12-18T11:43:59-06:00",
-            "change": 0.0
-          },
-          "1000": {
-            "rate": 12.6,
-            "provider": "APG&E",
-            "plan": "Energy Ego 6",
-            "efl": "https://artemis-api.apge.com/api/v1/document?documentId=73&offerCode=ISGTX_LPL_NA_NA_RES_FPR_SD0_T6_NEW",
-            "median": 13.7,
-            "prior_at": "2026-12-18T11:43:59-06:00",
-            "change": 0.0
-          },
-          "2000": {
             "rate": 12.5,
             "provider": "APG&E",
             "plan": "Energy Ego 6",
             "efl": "https://artemis-api.apge.com/api/v1/document?documentId=73&offerCode=ISGTX_LPL_NA_NA_RES_FPR_SD0_T6_NEW",
-            "median": 13.6,
-            "prior_at": "2026-12-18T11:43:59-06:00",
-            "change": 0.0
+            "median": 12.65,
+            "prior_at": "2026-12-25T12:44:21-06:00",
+            "change": -0.4
+          },
+          "1000": {
+            "rate": 12.2,
+            "provider": "APG&E",
+            "plan": "Energy Ego 6",
+            "efl": "https://artemis-api.apge.com/api/v1/document?documentId=73&offerCode=ISGTX_LPL_NA_NA_RES_FPR_SD0_T6_NEW",
+            "median": 12.4,
+            "prior_at": "2026-12-25T12:44:21-06:00",
+            "change": -0.4
+          },
+          "2000": {
+            "rate": 12.1,
+            "provider": "APG&E",
+            "plan": "Energy Ego 6",
+            "efl": "https://artemis-api.apge.com/api/v1/document?documentId=73&offerCode=ISGTX_LPL_NA_NA_RES_FPR_SD0_T6_NEW",
+            "median": 12.3,
+            "prior_at": "2026-12-25T12:44:21-06:00",
+            "change": -0.4
           }
         },
         "9": {
           "500": {
-            "rate": 13.9,
-            "provider": "APG&E",
-            "plan": "Energy Ego 9",
-            "efl": "https://artemis-api.apge.com/api/v1/document?documentId=73&offerCode=ISGTX_LPL_NA_NA_RES_FPR_SD0_T9_NEW",
-            "median": 14.3,
-            "prior_at": "2026-12-18T11:43:59-06:00",
-            "change": -0.1
-          },
-          "1000": {
             "rate": 13.7,
             "provider": "APG&E",
             "plan": "Energy Ego 9",
             "efl": "https://artemis-api.apge.com/api/v1/document?documentId=73&offerCode=ISGTX_LPL_NA_NA_RES_FPR_SD0_T9_NEW",
-            "median": 14.1,
-            "prior_at": "2026-12-18T11:43:59-06:00",
-            "change": 0.0
+            "median": 13.85,
+            "prior_at": "2026-12-25T12:44:21-06:00",
+            "change": -0.2
           },
-          "2000": {
-            "rate": 13.5,
+          "1000": {
+            "rate": 13.4,
             "provider": "APG&E",
             "plan": "Energy Ego 9",
             "efl": "https://artemis-api.apge.com/api/v1/document?documentId=73&offerCode=ISGTX_LPL_NA_NA_RES_FPR_SD0_T9_NEW",
-            "median": 13.9,
-            "prior_at": "2026-12-18T11:43:59-06:00",
-            "change": -0.1
+            "median": 13.6,
+            "prior_at": "2026-12-25T12:44:21-06:00",
+            "change": -0.3
+          },
+          "2000": {
+            "rate": 13.3,
+            "provider": "APG&E",
+            "plan": "Energy Ego 9",
+            "efl": "https://artemis-api.apge.com/api/v1/document?documentId=73&offerCode=ISGTX_LPL_NA_NA_RES_FPR_SD0_T9_NEW",
+            "median": 13.5,
+            "prior_at": "2026-12-25T12:44:21-06:00",
+            "change": -0.2
           }
         },
         "10": {
           "500": {
-            "rate": 13.9,
+            "rate": 13.6,
             "provider": "APG&E",
             "plan": "Energy Ego 10",
             "efl": "https://artemis-api.apge.com/api/v1/document?documentId=73&offerCode=ISGTX_LPL_NA_NA_RES_FPR_SD0_T10_NEW",
-            "median": 14.1,
-            "prior_at": "2026-12-18T11:43:59-06:00",
-            "change": -0.1
+            "median": 13.8,
+            "prior_at": "2026-12-25T12:44:21-06:00",
+            "change": -0.3
           },
           "1000": {
-            "rate": 13.7,
+            "rate": 13.4,
             "provider": "APG&E",
             "plan": "Energy Ego 10",
             "efl": "https://artemis-api.apge.com/api/v1/document?documentId=73&offerCode=ISGTX_LPL_NA_NA_RES_FPR_SD0_T10_NEW",
-            "median": 13.85,
-            "prior_at": "2026-12-18T11:43:59-06:00",
-            "change": 0.0
+            "median": 13.6,
+            "prior_at": "2026-12-25T12:44:21-06:00",
+            "change": -0.3
           },
           "2000": {
-            "rate": 13.5,
+            "rate": 13.3,
             "provider": "APG&E",
             "plan": "Energy Ego 10",
             "efl": "https://artemis-api.apge.com/api/v1/document?documentId=73&offerCode=ISGTX_LPL_NA_NA_RES_FPR_SD0_T10_NEW",
-            "median": 13.7,
-            "prior_at": "2026-12-18T11:43:59-06:00",
-            "change": -0.1
+            "median": 13.45,
+            "prior_at": "2026-12-25T12:44:21-06:00",
+            "change": -0.2
           }
         },
         "12": {
           "500": {
-            "rate": 13.9,
-            "provider": "APG&E",
-            "plan": "Energy Ego 12",
-            "efl": "https://artemis-api.apge.com/api/v1/document?documentId=73&offerCode=ISGTX_LPL_NA_NA_RES_FPR_SD0_T12_NEW",
-            "median": 15.3,
-            "prior_at": "2026-12-18T11:43:59-06:00",
-            "change": 0.0
-          },
-          "1000": {
             "rate": 13.6,
             "provider": "APG&E",
             "plan": "Energy Ego 12",
             "efl": "https://artemis-api.apge.com/api/v1/document?documentId=73&offerCode=ISGTX_LPL_NA_NA_RES_FPR_SD0_T12_NEW",
-            "median": 15.0,
-            "prior_at": "2026-12-18T11:43:59-06:00",
-            "change": -0.1
+            "median": 13.8,
+            "prior_at": "2026-12-25T12:44:21-06:00",
+            "change": -0.3
           },
-          "2000": {
-            "rate": 13.5,
+          "1000": {
+            "rate": 13.4,
             "provider": "APG&E",
             "plan": "Energy Ego 12",
             "efl": "https://artemis-api.apge.com/api/v1/document?documentId=73&offerCode=ISGTX_LPL_NA_NA_RES_FPR_SD0_T12_NEW",
-            "median": 14.9,
-            "prior_at": "2026-12-18T11:43:59-06:00",
-            "change": -0.1
+            "median": 13.6,
+            "prior_at": "2026-12-25T12:44:21-06:00",
+            "change": -0.2
+          },
+          "2000": {
+            "rate": 13.3,
+            "provider": "APG&E",
+            "plan": "Energy Ego 12",
+            "efl": "https://artemis-api.apge.com/api/v1/document?documentId=73&offerCode=ISGTX_LPL_NA_NA_RES_FPR_SD0_T12_NEW",
+            "median": 13.45,
+            "prior_at": "2026-12-25T12:44:21-06:00",
+            "change": -0.2
           }
         },
         "15": {
           "500": {
-            "rate": 14.2,
+            "rate": 13.9,
             "provider": "APG&E",
             "plan": "Energy Ego 15",
             "efl": "https://artemis-api.apge.com/api/v1/document?documentId=73&offerCode=ISGTX_LPL_NA_NA_RES_FPR_SD0_T15_NEW",
-            "median": 14.6,
-            "prior_at": "2026-12-18T11:43:59-06:00",
-            "change": -0.1
+            "median": 14.1,
+            "prior_at": "2026-12-25T12:44:21-06:00",
+            "change": -0.3
           },
           "1000": {
-            "rate": 14.0,
+            "rate": 13.7,
             "provider": "APG&E",
             "plan": "Energy Ego 15",
             "efl": "https://artemis-api.apge.com/api/v1/document?documentId=73&offerCode=ISGTX_LPL_NA_NA_RES_FPR_SD0_T15_NEW",
-            "median": 14.3,
-            "prior_at": "2026-12-18T11:43:59-06:00",
-            "change": 0.0
+            "median": 13.9,
+            "prior_at": "2026-12-25T12:44:21-06:00",
+            "change": -0.3
           },
           "2000": {
-            "rate": 13.8,
+            "rate": 13.6,
             "provider": "APG&E",
             "plan": "Energy Ego 15",
             "efl": "https://artemis-api.apge.com/api/v1/document?documentId=73&offerCode=ISGTX_LPL_NA_NA_RES_FPR_SD0_T15_NEW",
-            "median": 14.2,
-            "prior_at": "2026-12-18T11:43:59-06:00",
-            "change": -0.1
+            "median": 13.8,
+            "prior_at": "2026-12-25T12:44:21-06:00",
+            "change": -0.2
           }
         },
         "24": {
           "500": {
-            "rate": 14.7,
+            "rate": 14.5,
             "provider": "APG&E",
             "plan": "Energy Ego 24",
             "efl": "https://artemis-api.apge.com/api/v1/document?documentId=73&offerCode=ISGTX_LPL_NA_NA_RES_FPR_SD0_T24_NEW",
-            "median": 16.1,
-            "prior_at": "2026-12-18T11:43:59-06:00",
-            "change": -0.1
+            "median": 14.7,
+            "prior_at": "2026-12-25T12:44:21-06:00",
+            "change": -0.2
           },
           "1000": {
-            "rate": 14.4,
-            "provider": "APG&E",
-            "plan": "Energy Ego 24",
-            "efl": "https://artemis-api.apge.com/api/v1/document?documentId=73&offerCode=ISGTX_LPL_NA_NA_RES_FPR_SD0_T24_NEW",
-            "median": 15.8,
-            "prior_at": "2026-12-18T11:43:59-06:00",
-            "change": -0.1
-          },
-          "2000": {
             "rate": 14.3,
             "provider": "APG&E",
             "plan": "Energy Ego 24",
             "efl": "https://artemis-api.apge.com/api/v1/document?documentId=73&offerCode=ISGTX_LPL_NA_NA_RES_FPR_SD0_T24_NEW",
-            "median": 15.7,
-            "prior_at": "2026-12-18T11:43:59-06:00",
+            "median": 14.5,
+            "prior_at": "2026-12-25T12:44:21-06:00",
             "change": -0.1
+          },
+          "2000": {
+            "rate": 14.1,
+            "provider": "APG&E",
+            "plan": "Energy Ego 24",
+            "efl": "https://artemis-api.apge.com/api/v1/document?documentId=73&offerCode=ISGTX_LPL_NA_NA_RES_FPR_SD0_T24_NEW",
+            "median": 14.3,
+            "prior_at": "2026-12-25T12:44:21-06:00",
+            "change": -0.2
           }
         },
         "36": {
           "500": {
-            "rate": 15.3,
+            "rate": 15.2,
             "provider": "APG&E",
             "plan": "Energy Ego 36",
             "efl": "https://artemis-api.apge.com/api/v1/document?documentId=73&offerCode=ISGTX_LPL_NA_NA_RES_FPR_SD0_T36_NEW",
-            "median": 16.7,
-            "prior_at": "2026-12-18T11:43:59-06:00",
+            "median": 15.4,
+            "prior_at": "2026-12-25T12:44:21-06:00",
             "change": -0.1
           },
           "1000": {
-            "rate": 15.1,
-            "provider": "APG&E",
-            "plan": "Energy Ego 36",
-            "efl": "https://artemis-api.apge.com/api/v1/document?documentId=73&offerCode=ISGTX_LPL_NA_NA_RES_FPR_SD0_T36_NEW",
-            "median": 16.2,
-            "prior_at": "2026-12-18T11:43:59-06:00",
-            "change": -0.1
-          },
-          "2000": {
             "rate": 15.0,
             "provider": "APG&E",
             "plan": "Energy Ego 36",
             "efl": "https://artemis-api.apge.com/api/v1/document?documentId=73&offerCode=ISGTX_LPL_NA_NA_RES_FPR_SD0_T36_NEW",
-            "median": 15.95,
-            "prior_at": "2026-12-18T11:43:59-06:00",
-            "change": 0.0
+            "median": 15.15,
+            "prior_at": "2026-12-25T12:44:21-06:00",
+            "change": -0.1
+          },
+          "2000": {
+            "rate": 14.8,
+            "provider": "APG&E",
+            "plan": "Energy Ego 36",
+            "efl": "https://artemis-api.apge.com/api/v1/document?documentId=73&offerCode=ISGTX_LPL_NA_NA_RES_FPR_SD0_T36_NEW",
+            "median": 15.0,
+            "prior_at": "2026-12-25T12:44:21-06:00",
+            "change": -0.2
           }
         }
       }
     },
     "79404": {
       "status": "ok",
-      "plan_count": 34,
+      "plan_count": 16,
       "terms": {
         "3": {
           "500": {
-            "rate": 13.3,
+            "rate": 12.6,
             "provider": "APG&E",
             "plan": "Energy Ego 3",
             "efl": "https://artemis-api.apge.com/api/v1/document?documentId=73&offerCode=ISGTX_LPL_NA_NA_RES_FPR_SD0_T3_NEW",
-            "median": 13.5,
-            "prior_at": "2026-12-18T11:43:59-06:00",
-            "change": -0.2
+            "median": 12.8,
+            "prior_at": "2026-12-25T12:44:21-06:00",
+            "change": -0.7
           },
           "1000": {
-            "rate": 13.1,
+            "rate": 12.3,
             "provider": "APG&E",
             "plan": "Energy Ego 3",
             "efl": "https://artemis-api.apge.com/api/v1/document?documentId=73&offerCode=ISGTX_LPL_NA_NA_RES_FPR_SD0_T3_NEW",
-            "median": 13.25,
-            "prior_at": "2026-12-18T11:43:59-06:00",
-            "change": -0.1
+            "median": 12.5,
+            "prior_at": "2026-12-25T12:44:21-06:00",
+            "change": -0.8
           },
           "2000": {
-            "rate": 12.9,
+            "rate": 12.2,
             "provider": "APG&E",
             "plan": "Energy Ego 3",
             "efl": "https://artemis-api.apge.com/api/v1/document?documentId=73&offerCode=ISGTX_LPL_NA_NA_RES_FPR_SD0_T3_NEW",
-            "median": 13.1,
-            "prior_at": "2026-12-18T11:43:59-06:00",
-            "change": -0.2
+            "median": 12.4,
+            "prior_at": "2026-12-25T12:44:21-06:00",
+            "change": -0.7
           }
         },
         "6": {
           "500": {
-            "rate": 12.9,
-            "provider": "APG&E",
-            "plan": "Energy Ego 6",
-            "efl": "https://artemis-api.apge.com/api/v1/document?documentId=73&offerCode=ISGTX_LPL_NA_NA_RES_FPR_SD0_T6_NEW",
-            "median": 14.0,
-            "prior_at": "2026-12-18T11:43:59-06:00",
-            "change": 0.0
-          },
-          "1000": {
-            "rate": 12.6,
-            "provider": "APG&E",
-            "plan": "Energy Ego 6",
-            "efl": "https://artemis-api.apge.com/api/v1/document?documentId=73&offerCode=ISGTX_LPL_NA_NA_RES_FPR_SD0_T6_NEW",
-            "median": 13.7,
-            "prior_at": "2026-12-18T11:43:59-06:00",
-            "change": 0.0
-          },
-          "2000": {
             "rate": 12.5,
             "provider": "APG&E",
             "plan": "Energy Ego 6",
             "efl": "https://artemis-api.apge.com/api/v1/document?documentId=73&offerCode=ISGTX_LPL_NA_NA_RES_FPR_SD0_T6_NEW",
-            "median": 13.6,
-            "prior_at": "2026-12-18T11:43:59-06:00",
-            "change": 0.0
+            "median": 12.65,
+            "prior_at": "2026-12-25T12:44:21-06:00",
+            "change": -0.4
+          },
+          "1000": {
+            "rate": 12.2,
+            "provider": "APG&E",
+            "plan": "Energy Ego 6",
+            "efl": "https://artemis-api.apge.com/api/v1/document?documentId=73&offerCode=ISGTX_LPL_NA_NA_RES_FPR_SD0_T6_NEW",
+            "median": 12.4,
+            "prior_at": "2026-12-25T12:44:21-06:00",
+            "change": -0.4
+          },
+          "2000": {
+            "rate": 12.1,
+            "provider": "APG&E",
+            "plan": "Energy Ego 6",
+            "efl": "https://artemis-api.apge.com/api/v1/document?documentId=73&offerCode=ISGTX_LPL_NA_NA_RES_FPR_SD0_T6_NEW",
+            "median": 12.3,
+            "prior_at": "2026-12-25T12:44:21-06:00",
+            "change": -0.4
           }
         },
         "9": {
           "500": {
-            "rate": 13.9,
-            "provider": "APG&E",
-            "plan": "Energy Ego 9",
-            "efl": "https://artemis-api.apge.com/api/v1/document?documentId=73&offerCode=ISGTX_LPL_NA_NA_RES_FPR_SD0_T9_NEW",
-            "median": 14.3,
-            "prior_at": "2026-12-18T11:43:59-06:00",
-            "change": -0.1
-          },
-          "1000": {
             "rate": 13.7,
             "provider": "APG&E",
             "plan": "Energy Ego 9",
             "efl": "https://artemis-api.apge.com/api/v1/document?documentId=73&offerCode=ISGTX_LPL_NA_NA_RES_FPR_SD0_T9_NEW",
-            "median": 14.1,
-            "prior_at": "2026-12-18T11:43:59-06:00",
-            "change": 0.0
+            "median": 13.85,
+            "prior_at": "2026-12-25T12:44:21-06:00",
+            "change": -0.2
           },
-          "2000": {
-            "rate": 13.5,
+          "1000": {
+            "rate": 13.4,
             "provider": "APG&E",
             "plan": "Energy Ego 9",
             "efl": "https://artemis-api.apge.com/api/v1/document?documentId=73&offerCode=ISGTX_LPL_NA_NA_RES_FPR_SD0_T9_NEW",
-            "median": 13.9,
-            "prior_at": "2026-12-18T11:43:59-06:00",
-            "change": -0.1
+            "median": 13.6,
+            "prior_at": "2026-12-25T12:44:21-06:00",
+            "change": -0.3
+          },
+          "2000": {
+            "rate": 13.3,
+            "provider": "APG&E",
+            "plan": "Energy Ego 9",
+            "efl": "https://artemis-api.apge.com/api/v1/document?documentId=73&offerCode=ISGTX_LPL_NA_NA_RES_FPR_SD0_T9_NEW",
+            "median": 13.5,
+            "prior_at": "2026-12-25T12:44:21-06:00",
+            "change": -0.2
           }
         },
         "10": {
           "500": {
-            "rate": 13.9,
+            "rate": 13.6,
             "provider": "APG&E",
             "plan": "Energy Ego 10",
             "efl": "https://artemis-api.apge.com/api/v1/document?documentId=73&offerCode=ISGTX_LPL_NA_NA_RES_FPR_SD0_T10_NEW",
-            "median": 14.1,
-            "prior_at": "2026-12-18T11:43:59-06:00",
-            "change": -0.1
+            "median": 13.8,
+            "prior_at": "2026-12-25T12:44:21-06:00",
+            "change": -0.3
           },
           "1000": {
-            "rate": 13.7,
+            "rate": 13.4,
             "provider": "APG&E",
             "plan": "Energy Ego 10",
             "efl": "https://artemis-api.apge.com/api/v1/document?documentId=73&offerCode=ISGTX_LPL_NA_NA_RES_FPR_SD0_T10_NEW",
-            "median": 13.85,
-            "prior_at": "2026-12-18T11:43:59-06:00",
-            "change": 0.0
+            "median": 13.6,
+            "prior_at": "2026-12-25T12:44:21-06:00",
+            "change": -0.3
           },
           "2000": {
-            "rate": 13.5,
+            "rate": 13.3,
             "provider": "APG&E",
             "plan": "Energy Ego 10",
             "efl": "https://artemis-api.apge.com/api/v1/document?documentId=73&offerCode=ISGTX_LPL_NA_NA_RES_FPR_SD0_T10_NEW",
-            "median": 13.7,
-            "prior_at": "2026-12-18T11:43:59-06:00",
-            "change": -0.1
+            "median": 13.45,
+            "prior_at": "2026-12-25T12:44:21-06:00",
+            "change": -0.2
           }
         },
         "12": {
           "500": {
-            "rate": 13.9,
-            "provider": "APG&E",
-            "plan": "Energy Ego 12",
-            "efl": "https://artemis-api.apge.com/api/v1/document?documentId=73&offerCode=ISGTX_LPL_NA_NA_RES_FPR_SD0_T12_NEW",
-            "median": 15.3,
-            "prior_at": "2026-12-18T11:43:59-06:00",
-            "change": 0.0
-          },
-          "1000": {
             "rate": 13.6,
             "provider": "APG&E",
             "plan": "Energy Ego 12",
             "efl": "https://artemis-api.apge.com/api/v1/document?documentId=73&offerCode=ISGTX_LPL_NA_NA_RES_FPR_SD0_T12_NEW",
-            "median": 15.0,
-            "prior_at": "2026-12-18T11:43:59-06:00",
-            "change": -0.1
+            "median": 13.8,
+            "prior_at": "2026-12-25T12:44:21-06:00",
+            "change": -0.3
           },
-          "2000": {
-            "rate": 13.5,
+          "1000": {
+            "rate": 13.4,
             "provider": "APG&E",
             "plan": "Energy Ego 12",
             "efl": "https://artemis-api.apge.com/api/v1/document?documentId=73&offerCode=ISGTX_LPL_NA_NA_RES_FPR_SD0_T12_NEW",
-            "median": 14.9,
-            "prior_at": "2026-12-18T11:43:59-06:00",
-            "change": -0.1
+            "median": 13.6,
+            "prior_at": "2026-12-25T12:44:21-06:00",
+            "change": -0.2
+          },
+          "2000": {
+            "rate": 13.3,
+            "provider": "APG&E",
+            "plan": "Energy Ego 12",
+            "efl": "https://artemis-api.apge.com/api/v1/document?documentId=73&offerCode=ISGTX_LPL_NA_NA_RES_FPR_SD0_T12_NEW",
+            "median": 13.45,
+            "prior_at": "2026-12-25T12:44:21-06:00",
+            "change": -0.2
           }
         },
         "15": {
           "500": {
-            "rate": 14.2,
+            "rate": 13.9,
             "provider": "APG&E",
             "plan": "Energy Ego 15",
             "efl": "https://artemis-api.apge.com/api/v1/document?documentId=73&offerCode=ISGTX_LPL_NA_NA_RES_FPR_SD0_T15_NEW",
-            "median": 14.6,
-            "prior_at": "2026-12-18T11:43:59-06:00",
-            "change": -0.1
+            "median": 14.1,
+            "prior_at": "2026-12-25T12:44:21-06:00",
+            "change": -0.3
           },
           "1000": {
-            "rate": 14.0,
+            "rate": 13.7,
             "provider": "APG&E",
             "plan": "Energy Ego 15",
             "efl": "https://artemis-api.apge.com/api/v1/document?documentId=73&offerCode=ISGTX_LPL_NA_NA_RES_FPR_SD0_T15_NEW",
-            "median": 14.3,
-            "prior_at": "2026-12-18T11:43:59-06:00",
-            "change": 0.0
+            "median": 13.9,
+            "prior_at": "2026-12-25T12:44:21-06:00",
+            "change": -0.3
           },
           "2000": {
-            "rate": 13.8,
+            "rate": 13.6,
             "provider": "APG&E",
             "plan": "Energy Ego 15",
             "efl": "https://artemis-api.apge.com/api/v1/document?documentId=73&offerCode=ISGTX_LPL_NA_NA_RES_FPR_SD0_T15_NEW",
-            "median": 14.2,
-            "prior_at": "2026-12-18T11:43:59-06:00",
-            "change": -0.1
+            "median": 13.8,
+            "prior_at": "2026-12-25T12:44:21-06:00",
+            "change": -0.2
           }
         },
         "24": {
           "500": {
-            "rate": 14.7,
+            "rate": 14.5,
             "provider": "APG&E",
             "plan": "Energy Ego 24",
             "efl": "https://artemis-api.apge.com/api/v1/document?documentId=73&offerCode=ISGTX_LPL_NA_NA_RES_FPR_SD0_T24_NEW",
-            "median": 16.1,
-            "prior_at": "2026-12-18T11:43:59-06:00",
-            "change": -0.1
+            "median": 14.7,
+            "prior_at": "2026-12-25T12:44:21-06:00",
+            "change": -0.2
           },
           "1000": {
-            "rate": 14.4,
-            "provider": "APG&E",
-            "plan": "Energy Ego 24",
-            "efl": "https://artemis-api.apge.com/api/v1/document?documentId=73&offerCode=ISGTX_LPL_NA_NA_RES_FPR_SD0_T24_NEW",
-            "median": 15.8,
-            "prior_at": "2026-12-18T11:43:59-06:00",
-            "change": -0.1
-          },
-          "2000": {
             "rate": 14.3,
             "provider": "APG&E",
             "plan": "Energy Ego 24",
             "efl": "https://artemis-api.apge.com/api/v1/document?documentId=73&offerCode=ISGTX_LPL_NA_NA_RES_FPR_SD0_T24_NEW",
-            "median": 15.7,
-            "prior_at": "2026-12-18T11:43:59-06:00",
+            "median": 14.5,
+            "prior_at": "2026-12-25T12:44:21-06:00",
             "change": -0.1
+          },
+          "2000": {
+            "rate": 14.1,
+            "provider": "APG&E",
+            "plan": "Energy Ego 24",
+            "efl": "https://artemis-api.apge.com/api/v1/document?documentId=73&offerCode=ISGTX_LPL_NA_NA_RES_FPR_SD0_T24_NEW",
+            "median": 14.3,
+            "prior_at": "2026-12-25T12:44:21-06:00",
+            "change": -0.2
           }
         },
         "36": {
           "500": {
-            "rate": 15.3,
+            "rate": 15.2,
             "provider": "APG&E",
             "plan": "Energy Ego 36",
             "efl": "https://artemis-api.apge.com/api/v1/document?documentId=73&offerCode=ISGTX_LPL_NA_NA_RES_FPR_SD0_T36_NEW",
-            "median": 16.7,
-            "prior_at": "2026-12-18T11:43:59-06:00",
+            "median": 15.4,
+            "prior_at": "2026-12-25T12:44:21-06:00",
             "change": -0.1
           },
           "1000": {
-            "rate": 15.1,
-            "provider": "APG&E",
-            "plan": "Energy Ego 36",
-            "efl": "https://artemis-api.apge.com/api/v1/document?documentId=73&offerCode=ISGTX_LPL_NA_NA_RES_FPR_SD0_T36_NEW",
-            "median": 16.2,
-            "prior_at": "2026-12-18T11:43:59-06:00",
-            "change": -0.1
-          },
-          "2000": {
             "rate": 15.0,
             "provider": "APG&E",
             "plan": "Energy Ego 36",
             "efl": "https://artemis-api.apge.com/api/v1/document?documentId=73&offerCode=ISGTX_LPL_NA_NA_RES_FPR_SD0_T36_NEW",
-            "median": 15.95,
-            "prior_at": "2026-12-18T11:43:59-06:00",
-            "change": 0.0
+            "median": 15.15,
+            "prior_at": "2026-12-25T12:44:21-06:00",
+            "change": -0.1
+          },
+          "2000": {
+            "rate": 14.8,
+            "provider": "APG&E",
+            "plan": "Energy Ego 36",
+            "efl": "https://artemis-api.apge.com/api/v1/document?documentId=73&offerCode=ISGTX_LPL_NA_NA_RES_FPR_SD0_T36_NEW",
+            "median": 15.0,
+            "prior_at": "2026-12-25T12:44:21-06:00",
+            "change": -0.2
           }
         }
       }
     },
     "79415": {
       "status": "ok",
-      "plan_count": 34,
+      "plan_count": 16,
       "terms": {
         "3": {
           "500": {
-            "rate": 13.3,
+            "rate": 12.6,
             "provider": "APG&E",
             "plan": "Energy Ego 3",
             "efl": "https://artemis-api.apge.com/api/v1/document?documentId=73&offerCode=ISGTX_LPL_NA_NA_RES_FPR_SD0_T3_NEW",
-            "median": 13.5,
-            "prior_at": "2026-12-18T11:43:59-06:00",
-            "change": -0.2
+            "median": 12.8,
+            "prior_at": "2026-12-25T12:44:21-06:00",
+            "change": -0.7
           },
           "1000": {
-            "rate": 13.1,
+            "rate": 12.3,
             "provider": "APG&E",
             "plan": "Energy Ego 3",
             "efl": "https://artemis-api.apge.com/api/v1/document?documentId=73&offerCode=ISGTX_LPL_NA_NA_RES_FPR_SD0_T3_NEW",
-            "median": 13.25,
-            "prior_at": "2026-12-18T11:43:59-06:00",
-            "change": -0.1
+            "median": 12.5,
+            "prior_at": "2026-12-25T12:44:21-06:00",
+            "change": -0.8
           },
           "2000": {
-            "rate": 12.9,
+            "rate": 12.2,
             "provider": "APG&E",
             "plan": "Energy Ego 3",
             "efl": "https://artemis-api.apge.com/api/v1/document?documentId=73&offerCode=ISGTX_LPL_NA_NA_RES_FPR_SD0_T3_NEW",
-            "median": 13.1,
-            "prior_at": "2026-12-18T11:43:59-06:00",
-            "change": -0.2
+            "median": 12.4,
+            "prior_at": "2026-12-25T12:44:21-06:00",
+            "change": -0.7
           }
         },
         "6": {
           "500": {
-            "rate": 12.9,
-            "provider": "APG&E",
-            "plan": "Energy Ego 6",
-            "efl": "https://artemis-api.apge.com/api/v1/document?documentId=73&offerCode=ISGTX_LPL_NA_NA_RES_FPR_SD0_T6_NEW",
-            "median": 14.0,
-            "prior_at": "2026-12-18T11:43:59-06:00",
-            "change": 0.0
-          },
-          "1000": {
-            "rate": 12.6,
-            "provider": "APG&E",
-            "plan": "Energy Ego 6",
-            "efl": "https://artemis-api.apge.com/api/v1/document?documentId=73&offerCode=ISGTX_LPL_NA_NA_RES_FPR_SD0_T6_NEW",
-            "median": 13.7,
-            "prior_at": "2026-12-18T11:43:59-06:00",
-            "change": 0.0
-          },
-          "2000": {
             "rate": 12.5,
             "provider": "APG&E",
             "plan": "Energy Ego 6",
             "efl": "https://artemis-api.apge.com/api/v1/document?documentId=73&offerCode=ISGTX_LPL_NA_NA_RES_FPR_SD0_T6_NEW",
-            "median": 13.6,
-            "prior_at": "2026-12-18T11:43:59-06:00",
-            "change": 0.0
+            "median": 12.65,
+            "prior_at": "2026-12-25T12:44:21-06:00",
+            "change": -0.4
+          },
+          "1000": {
+            "rate": 12.2,
+            "provider": "APG&E",
+            "plan": "Energy Ego 6",
+            "efl": "https://artemis-api.apge.com/api/v1/document?documentId=73&offerCode=ISGTX_LPL_NA_NA_RES_FPR_SD0_T6_NEW",
+            "median": 12.4,
+            "prior_at": "2026-12-25T12:44:21-06:00",
+            "change": -0.4
+          },
+          "2000": {
+            "rate": 12.1,
+            "provider": "APG&E",
+            "plan": "Energy Ego 6",
+            "efl": "https://artemis-api.apge.com/api/v1/document?documentId=73&offerCode=ISGTX_LPL_NA_NA_RES_FPR_SD0_T6_NEW",
+            "median": 12.3,
+            "prior_at": "2026-12-25T12:44:21-06:00",
+            "change": -0.4
           }
         },
         "9": {
           "500": {
-            "rate": 13.9,
-            "provider": "APG&E",
-            "plan": "Energy Ego 9",
-            "efl": "https://artemis-api.apge.com/api/v1/document?documentId=73&offerCode=ISGTX_LPL_NA_NA_RES_FPR_SD0_T9_NEW",
-            "median": 14.3,
-            "prior_at": "2026-12-18T11:43:59-06:00",
-            "change": -0.1
-          },
-          "1000": {
             "rate": 13.7,
             "provider": "APG&E",
             "plan": "Energy Ego 9",
             "efl": "https://artemis-api.apge.com/api/v1/document?documentId=73&offerCode=ISGTX_LPL_NA_NA_RES_FPR_SD0_T9_NEW",
-            "median": 14.1,
-            "prior_at": "2026-12-18T11:43:59-06:00",
-            "change": 0.0
+            "median": 13.85,
+            "prior_at": "2026-12-25T12:44:21-06:00",
+            "change": -0.2
           },
-          "2000": {
-            "rate": 13.5,
+          "1000": {
+            "rate": 13.4,
             "provider": "APG&E",
             "plan": "Energy Ego 9",
             "efl": "https://artemis-api.apge.com/api/v1/document?documentId=73&offerCode=ISGTX_LPL_NA_NA_RES_FPR_SD0_T9_NEW",
-            "median": 13.9,
-            "prior_at": "2026-12-18T11:43:59-06:00",
-            "change": -0.1
+            "median": 13.6,
+            "prior_at": "2026-12-25T12:44:21-06:00",
+            "change": -0.3
+          },
+          "2000": {
+            "rate": 13.3,
+            "provider": "APG&E",
+            "plan": "Energy Ego 9",
+            "efl": "https://artemis-api.apge.com/api/v1/document?documentId=73&offerCode=ISGTX_LPL_NA_NA_RES_FPR_SD0_T9_NEW",
+            "median": 13.5,
+            "prior_at": "2026-12-25T12:44:21-06:00",
+            "change": -0.2
           }
         },
         "10": {
           "500": {
-            "rate": 13.9,
+            "rate": 13.6,
             "provider": "APG&E",
             "plan": "Energy Ego 10",
             "efl": "https://artemis-api.apge.com/api/v1/document?documentId=73&offerCode=ISGTX_LPL_NA_NA_RES_FPR_SD0_T10_NEW",
-            "median": 14.1,
-            "prior_at": "2026-12-18T11:43:59-06:00",
-            "change": -0.1
+            "median": 13.8,
+            "prior_at": "2026-12-25T12:44:21-06:00",
+            "change": -0.3
           },
           "1000": {
-            "rate": 13.7,
+            "rate": 13.4,
             "provider": "APG&E",
             "plan": "Energy Ego 10",
             "efl": "https://artemis-api.apge.com/api/v1/document?documentId=73&offerCode=ISGTX_LPL_NA_NA_RES_FPR_SD0_T10_NEW",
-            "median": 13.85,
-            "prior_at": "2026-12-18T11:43:59-06:00",
-            "change": 0.0
+            "median": 13.6,
+            "prior_at": "2026-12-25T12:44:21-06:00",
+            "change": -0.3
           },
           "2000": {
-            "rate": 13.5,
+            "rate": 13.3,
             "provider": "APG&E",
             "plan": "Energy Ego 10",
             "efl": "https://artemis-api.apge.com/api/v1/document?documentId=73&offerCode=ISGTX_LPL_NA_NA_RES_FPR_SD0_T10_NEW",
-            "median": 13.7,
-            "prior_at": "2026-12-18T11:43:59-06:00",
-            "change": -0.1
+            "median": 13.45,
+            "prior_at": "2026-12-25T12:44:21-06:00",
+            "change": -0.2
           }
         },
         "12": {
           "500": {
-            "rate": 13.9,
-            "provider": "APG&E",
-            "plan": "Energy Ego 12",
-            "efl": "https://artemis-api.apge.com/api/v1/document?documentId=73&offerCode=ISGTX_LPL_NA_NA_RES_FPR_SD0_T12_NEW",
-            "median": 15.3,
-            "prior_at": "2026-12-18T11:43:59-06:00",
-            "change": 0.0
-          },
-          "1000": {
             "rate": 13.6,
             "provider": "APG&E",
             "plan": "Energy Ego 12",
             "efl": "https://artemis-api.apge.com/api/v1/document?documentId=73&offerCode=ISGTX_LPL_NA_NA_RES_FPR_SD0_T12_NEW",
-            "median": 15.0,
-            "prior_at": "2026-12-18T11:43:59-06:00",
-            "change": -0.1
+            "median": 13.8,
+            "prior_at": "2026-12-25T12:44:21-06:00",
+            "change": -0.3
           },
-          "2000": {
-            "rate": 13.5,
+          "1000": {
+            "rate": 13.4,
             "provider": "APG&E",
             "plan": "Energy Ego 12",
             "efl": "https://artemis-api.apge.com/api/v1/document?documentId=73&offerCode=ISGTX_LPL_NA_NA_RES_FPR_SD0_T12_NEW",
-            "median": 14.9,
-            "prior_at": "2026-12-18T11:43:59-06:00",
-            "change": -0.1
+            "median": 13.6,
+            "prior_at": "2026-12-25T12:44:21-06:00",
+            "change": -0.2
+          },
+          "2000": {
+            "rate": 13.3,
+            "provider": "APG&E",
+            "plan": "Energy Ego 12",
+            "efl": "https://artemis-api.apge.com/api/v1/document?documentId=73&offerCode=ISGTX_LPL_NA_NA_RES_FPR_SD0_T12_NEW",
+            "median": 13.45,
+            "prior_at": "2026-12-25T12:44:21-06:00",
+            "change": -0.2
           }
         },
         "15": {
           "500": {
-            "rate": 14.2,
+            "rate": 13.9,
             "provider": "APG&E",
             "plan": "Energy Ego 15",
             "efl": "https://artemis-api.apge.com/api/v1/document?documentId=73&offerCode=ISGTX_LPL_NA_NA_RES_FPR_SD0_T15_NEW",
-            "median": 14.6,
-            "prior_at": "2026-12-18T11:43:59-06:00",
-            "change": -0.1
+            "median": 14.1,
+            "prior_at": "2026-12-25T12:44:21-06:00",
+            "change": -0.3
           },
           "1000": {
-            "rate": 14.0,
+            "rate": 13.7,
             "provider": "APG&E",
             "plan": "Energy Ego 15",
             "efl": "https://artemis-api.apge.com/api/v1/document?documentId=73&offerCode=ISGTX_LPL_NA_NA_RES_FPR_SD0_T15_NEW",
-            "median": 14.3,
-            "prior_at": "2026-12-18T11:43:59-06:00",
-            "change": 0.0
+            "median": 13.9,
+            "prior_at": "2026-12-25T12:44:21-06:00",
+            "change": -0.3
           },
           "2000": {
-            "rate": 13.8,
+            "rate": 13.6,
             "provider": "APG&E",
             "plan": "Energy Ego 15",
             "efl": "https://artemis-api.apge.com/api/v1/document?documentId=73&offerCode=ISGTX_LPL_NA_NA_RES_FPR_SD0_T15_NEW",
-            "median": 14.2,
-            "prior_at": "2026-12-18T11:43:59-06:00",
-            "change": -0.1
+            "median": 13.8,
+            "prior_at": "2026-12-25T12:44:21-06:00",
+            "change": -0.2
           }
         },
         "24": {
           "500": {
-            "rate": 14.7,
+            "rate": 14.5,
             "provider": "APG&E",
             "plan": "Energy Ego 24",
             "efl": "https://artemis-api.apge.com/api/v1/document?documentId=73&offerCode=ISGTX_LPL_NA_NA_RES_FPR_SD0_T24_NEW",
-            "median": 16.1,
-            "prior_at": "2026-12-18T11:43:59-06:00",
-            "change": -0.1
+            "median": 14.7,
+            "prior_at": "2026-12-25T12:44:21-06:00",
+            "change": -0.2
           },
           "1000": {
-            "rate": 14.4,
-            "provider": "APG&E",
-            "plan": "Energy Ego 24",
-            "efl": "https://artemis-api.apge.com/api/v1/document?documentId=73&offerCode=ISGTX_LPL_NA_NA_RES_FPR_SD0_T24_NEW",
-            "median": 15.8,
-            "prior_at": "2026-12-18T11:43:59-06:00",
-            "change": -0.1
-          },
-          "2000": {
             "rate": 14.3,
             "provider": "APG&E",
             "plan": "Energy Ego 24",
             "efl": "https://artemis-api.apge.com/api/v1/document?documentId=73&offerCode=ISGTX_LPL_NA_NA_RES_FPR_SD0_T24_NEW",
-            "median": 15.7,
-            "prior_at": "2026-12-18T11:43:59-06:00",
+            "median": 14.5,
+            "prior_at": "2026-12-25T12:44:21-06:00",
             "change": -0.1
+          },
+          "2000": {
+            "rate": 14.1,
+            "provider": "APG&E",
+            "plan": "Energy Ego 24",
+            "efl": "https://artemis-api.apge.com/api/v1/document?documentId=73&offerCode=ISGTX_LPL_NA_NA_RES_FPR_SD0_T24_NEW",
+            "median": 14.3,
+            "prior_at": "2026-12-25T12:44:21-06:00",
+            "change": -0.2
           }
         },
         "36": {
           "500": {
-            "rate": 15.3,
+            "rate": 15.2,
             "provider": "APG&E",
             "plan": "Energy Ego 36",
             "efl": "https://artemis-api.apge.com/api/v1/document?documentId=73&offerCode=ISGTX_LPL_NA_NA_RES_FPR_SD0_T36_NEW",
-            "median": 16.7,
-            "prior_at": "2026-12-18T11:43:59-06:00",
+            "median": 15.4,
+            "prior_at": "2026-12-25T12:44:21-06:00",
             "change": -0.1
           },
           "1000": {
-            "rate": 15.1,
-            "provider": "APG&E",
-            "plan": "Energy Ego 36",
-            "efl": "https://artemis-api.apge.com/api/v1/document?documentId=73&offerCode=ISGTX_LPL_NA_NA_RES_FPR_SD0_T36_NEW",
-            "median": 16.2,
-            "prior_at": "2026-12-18T11:43:59-06:00",
-            "change": -0.1
-          },
-          "2000": {
             "rate": 15.0,
             "provider": "APG&E",
             "plan": "Energy Ego 36",
             "efl": "https://artemis-api.apge.com/api/v1/document?documentId=73&offerCode=ISGTX_LPL_NA_NA_RES_FPR_SD0_T36_NEW",
-            "median": 15.95,
-            "prior_at": "2026-12-18T11:43:59-06:00",
-            "change": 0.0
+            "median": 15.15,
+            "prior_at": "2026-12-25T12:44:21-06:00",
+            "change": -0.1
+          },
+          "2000": {
+            "rate": 14.8,
+            "provider": "APG&E",
+            "plan": "Energy Ego 36",
+            "efl": "https://artemis-api.apge.com/api/v1/document?documentId=73&offerCode=ISGTX_LPL_NA_NA_RES_FPR_SD0_T36_NEW",
+            "median": 15.0,
+            "prior_at": "2026-12-25T12:44:21-06:00",
+            "change": -0.2
           }
         }
       }
     },
     "79423": {
       "status": "ok",
-      "plan_count": 34,
+      "plan_count": 16,
       "terms": {
         "3": {
           "500": {
-            "rate": 13.3,
+            "rate": 12.6,
             "provider": "APG&E",
             "plan": "Energy Ego 3",
             "efl": "https://artemis-api.apge.com/api/v1/document?documentId=73&offerCode=ISGTX_LPL_NA_NA_RES_FPR_SD0_T3_NEW",
-            "median": 13.5,
-            "prior_at": "2026-12-18T11:43:59-06:00",
-            "change": -0.2
+            "median": 12.8,
+            "prior_at": "2026-12-25T12:44:21-06:00",
+            "change": -0.7
           },
           "1000": {
-            "rate": 13.1,
+            "rate": 12.3,
             "provider": "APG&E",
             "plan": "Energy Ego 3",
             "efl": "https://artemis-api.apge.com/api/v1/document?documentId=73&offerCode=ISGTX_LPL_NA_NA_RES_FPR_SD0_T3_NEW",
-            "median": 13.25,
-            "prior_at": "2026-12-18T11:43:59-06:00",
-            "change": -0.1
+            "median": 12.5,
+            "prior_at": "2026-12-25T12:44:21-06:00",
+            "change": -0.8
           },
           "2000": {
-            "rate": 12.9,
+            "rate": 12.2,
             "provider": "APG&E",
             "plan": "Energy Ego 3",
             "efl": "https://artemis-api.apge.com/api/v1/document?documentId=73&offerCode=ISGTX_LPL_NA_NA_RES_FPR_SD0_T3_NEW",
-            "median": 13.1,
-            "prior_at": "2026-12-18T11:43:59-06:00",
-            "change": -0.2
+            "median": 12.4,
+            "prior_at": "2026-12-25T12:44:21-06:00",
+            "change": -0.7
           }
         },
         "6": {
           "500": {
-            "rate": 12.9,
-            "provider": "APG&E",
-            "plan": "Energy Ego 6",
-            "efl": "https://artemis-api.apge.com/api/v1/document?documentId=73&offerCode=ISGTX_LPL_NA_NA_RES_FPR_SD0_T6_NEW",
-            "median": 14.0,
-            "prior_at": "2026-12-18T11:43:59-06:00",
-            "change": 0.0
-          },
-          "1000": {
-            "rate": 12.6,
-            "provider": "APG&E",
-            "plan": "Energy Ego 6",
-            "efl": "https://artemis-api.apge.com/api/v1/document?documentId=73&offerCode=ISGTX_LPL_NA_NA_RES_FPR_SD0_T6_NEW",
-            "median": 13.7,
-            "prior_at": "2026-12-18T11:43:59-06:00",
-            "change": 0.0
-          },
-          "2000": {
             "rate": 12.5,
             "provider": "APG&E",
             "plan": "Energy Ego 6",
             "efl": "https://artemis-api.apge.com/api/v1/document?documentId=73&offerCode=ISGTX_LPL_NA_NA_RES_FPR_SD0_T6_NEW",
-            "median": 13.6,
-            "prior_at": "2026-12-18T11:43:59-06:00",
-            "change": 0.0
+            "median": 12.65,
+            "prior_at": "2026-12-25T12:44:21-06:00",
+            "change": -0.4
+          },
+          "1000": {
+            "rate": 12.2,
+            "provider": "APG&E",
+            "plan": "Energy Ego 6",
+            "efl": "https://artemis-api.apge.com/api/v1/document?documentId=73&offerCode=ISGTX_LPL_NA_NA_RES_FPR_SD0_T6_NEW",
+            "median": 12.4,
+            "prior_at": "2026-12-25T12:44:21-06:00",
+            "change": -0.4
+          },
+          "2000": {
+            "rate": 12.1,
+            "provider": "APG&E",
+            "plan": "Energy Ego 6",
+            "efl": "https://artemis-api.apge.com/api/v1/document?documentId=73&offerCode=ISGTX_LPL_NA_NA_RES_FPR_SD0_T6_NEW",
+            "median": 12.3,
+            "prior_at": "2026-12-25T12:44:21-06:00",
+            "change": -0.4
           }
         },
         "9": {
           "500": {
-            "rate": 13.9,
-            "provider": "APG&E",
-            "plan": "Energy Ego 9",
-            "efl": "https://artemis-api.apge.com/api/v1/document?documentId=73&offerCode=ISGTX_LPL_NA_NA_RES_FPR_SD0_T9_NEW",
-            "median": 14.3,
-            "prior_at": "2026-12-18T11:43:59-06:00",
-            "change": -0.1
-          },
-          "1000": {
             "rate": 13.7,
             "provider": "APG&E",
             "plan": "Energy Ego 9",
             "efl": "https://artemis-api.apge.com/api/v1/document?documentId=73&offerCode=ISGTX_LPL_NA_NA_RES_FPR_SD0_T9_NEW",
-            "median": 14.1,
-            "prior_at": "2026-12-18T11:43:59-06:00",
-            "change": 0.0
+            "median": 13.85,
+            "prior_at": "2026-12-25T12:44:21-06:00",
+            "change": -0.2
           },
-          "2000": {
-            "rate": 13.5,
+          "1000": {
+            "rate": 13.4,
             "provider": "APG&E",
             "plan": "Energy Ego 9",
             "efl": "https://artemis-api.apge.com/api/v1/document?documentId=73&offerCode=ISGTX_LPL_NA_NA_RES_FPR_SD0_T9_NEW",
-            "median": 13.9,
-            "prior_at": "2026-12-18T11:43:59-06:00",
-            "change": -0.1
+            "median": 13.6,
+            "prior_at": "2026-12-25T12:44:21-06:00",
+            "change": -0.3
+          },
+          "2000": {
+            "rate": 13.3,
+            "provider": "APG&E",
+            "plan": "Energy Ego 9",
+            "efl": "https://artemis-api.apge.com/api/v1/document?documentId=73&offerCode=ISGTX_LPL_NA_NA_RES_FPR_SD0_T9_NEW",
+            "median": 13.5,
+            "prior_at": "2026-12-25T12:44:21-06:00",
+            "change": -0.2
           }
         },
         "10": {
           "500": {
-            "rate": 13.9,
+            "rate": 13.6,
             "provider": "APG&E",
             "plan": "Energy Ego 10",
             "efl": "https://artemis-api.apge.com/api/v1/document?documentId=73&offerCode=ISGTX_LPL_NA_NA_RES_FPR_SD0_T10_NEW",
-            "median": 14.1,
-            "prior_at": "2026-12-18T11:43:59-06:00",
-            "change": -0.1
+            "median": 13.8,
+            "prior_at": "2026-12-25T12:44:21-06:00",
+            "change": -0.3
           },
           "1000": {
-            "rate": 13.7,
+            "rate": 13.4,
             "provider": "APG&E",
             "plan": "Energy Ego 10",
             "efl": "https://artemis-api.apge.com/api/v1/document?documentId=73&offerCode=ISGTX_LPL_NA_NA_RES_FPR_SD0_T10_NEW",
-            "median": 13.85,
-            "prior_at": "2026-12-18T11:43:59-06:00",
-            "change": 0.0
+            "median": 13.6,
+            "prior_at": "2026-12-25T12:44:21-06:00",
+            "change": -0.3
           },
           "2000": {
-            "rate": 13.5,
+            "rate": 13.3,
             "provider": "APG&E",
             "plan": "Energy Ego 10",
             "efl": "https://artemis-api.apge.com/api/v1/document?documentId=73&offerCode=ISGTX_LPL_NA_NA_RES_FPR_SD0_T10_NEW",
-            "median": 13.7,
-            "prior_at": "2026-12-18T11:43:59-06:00",
-            "change": -0.1
+            "median": 13.45,
+            "prior_at": "2026-12-25T12:44:21-06:00",
+            "change": -0.2
           }
         },
         "12": {
           "500": {
-            "rate": 13.9,
-            "provider": "APG&E",
-            "plan": "Energy Ego 12",
-            "efl": "https://artemis-api.apge.com/api/v1/document?documentId=73&offerCode=ISGTX_LPL_NA_NA_RES_FPR_SD0_T12_NEW",
-            "median": 15.3,
-            "prior_at": "2026-12-18T11:43:59-06:00",
-            "change": 0.0
-          },
-          "1000": {
             "rate": 13.6,
             "provider": "APG&E",
             "plan": "Energy Ego 12",
             "efl": "https://artemis-api.apge.com/api/v1/document?documentId=73&offerCode=ISGTX_LPL_NA_NA_RES_FPR_SD0_T12_NEW",
-            "median": 15.0,
-            "prior_at": "2026-12-18T11:43:59-06:00",
-            "change": -0.1
+            "median": 13.8,
+            "prior_at": "2026-12-25T12:44:21-06:00",
+            "change": -0.3
           },
-          "2000": {
-            "rate": 13.5,
+          "1000": {
+            "rate": 13.4,
             "provider": "APG&E",
             "plan": "Energy Ego 12",
             "efl": "https://artemis-api.apge.com/api/v1/document?documentId=73&offerCode=ISGTX_LPL_NA_NA_RES_FPR_SD0_T12_NEW",
-            "median": 14.9,
-            "prior_at": "2026-12-18T11:43:59-06:00",
-            "change": -0.1
+            "median": 13.6,
+            "prior_at": "2026-12-25T12:44:21-06:00",
+            "change": -0.2
+          },
+          "2000": {
+            "rate": 13.3,
+            "provider": "APG&E",
+            "plan": "Energy Ego 12",
+            "efl": "https://artemis-api.apge.com/api/v1/document?documentId=73&offerCode=ISGTX_LPL_NA_NA_RES_FPR_SD0_T12_NEW",
+            "median": 13.45,
+            "prior_at": "2026-12-25T12:44:21-06:00",
+            "change": -0.2
           }
         },
         "15": {
           "500": {
-            "rate": 14.2,
+            "rate": 13.9,
             "provider": "APG&E",
             "plan": "Energy Ego 15",
             "efl": "https://artemis-api.apge.com/api/v1/document?documentId=73&offerCode=ISGTX_LPL_NA_NA_RES_FPR_SD0_T15_NEW",
-            "median": 14.6,
-            "prior_at": "2026-12-18T11:43:59-06:00",
-            "change": -0.1
+            "median": 14.1,
+            "prior_at": "2026-12-25T12:44:21-06:00",
+            "change": -0.3
           },
           "1000": {
-            "rate": 14.0,
+            "rate": 13.7,
             "provider": "APG&E",
             "plan": "Energy Ego 15",
             "efl": "https://artemis-api.apge.com/api/v1/document?documentId=73&offerCode=ISGTX_LPL_NA_NA_RES_FPR_SD0_T15_NEW",
-            "median": 14.3,
-            "prior_at": "2026-12-18T11:43:59-06:00",
-            "change": 0.0
+            "median": 13.9,
+            "prior_at": "2026-12-25T12:44:21-06:00",
+            "change": -0.3
           },
           "2000": {
-            "rate": 13.8,
+            "rate": 13.6,
             "provider": "APG&E",
             "plan": "Energy Ego 15",
             "efl": "https://artemis-api.apge.com/api/v1/document?documentId=73&offerCode=ISGTX_LPL_NA_NA_RES_FPR_SD0_T15_NEW",
-            "median": 14.2,
-            "prior_at": "2026-12-18T11:43:59-06:00",
-            "change": -0.1
+            "median": 13.8,
+            "prior_at": "2026-12-25T12:44:21-06:00",
+            "change": -0.2
           }
         },
         "24": {
           "500": {
-            "rate": 14.7,
+            "rate": 14.5,
             "provider": "APG&E",
             "plan": "Energy Ego 24",
             "efl": "https://artemis-api.apge.com/api/v1/document?documentId=73&offerCode=ISGTX_LPL_NA_NA_RES_FPR_SD0_T24_NEW",
-            "median": 16.1,
-            "prior_at": "2026-12-18T11:43:59-06:00",
-            "change": -0.1
+            "median": 14.7,
+            "prior_at": "2026-12-25T12:44:21-06:00",
+            "change": -0.2
           },
           "1000": {
-            "rate": 14.4,
-            "provider": "APG&E",
-            "plan": "Energy Ego 24",
-            "efl": "https://artemis-api.apge.com/api/v1/document?documentId=73&offerCode=ISGTX_LPL_NA_NA_RES_FPR_SD0_T24_NEW",
-            "median": 15.8,
-            "prior_at": "2026-12-18T11:43:59-06:00",
-            "change": -0.1
-          },
-          "2000": {
             "rate": 14.3,
             "provider": "APG&E",
             "plan": "Energy Ego 24",
             "efl": "https://artemis-api.apge.com/api/v1/document?documentId=73&offerCode=ISGTX_LPL_NA_NA_RES_FPR_SD0_T24_NEW",
-            "median": 15.7,
-            "prior_at": "2026-12-18T11:43:59-06:00",
+            "median": 14.5,
+            "prior_at": "2026-12-25T12:44:21-06:00",
             "change": -0.1
+          },
+          "2000": {
+            "rate": 14.1,
+            "provider": "APG&E",
+            "plan": "Energy Ego 24",
+            "efl": "https://artemis-api.apge.com/api/v1/document?documentId=73&offerCode=ISGTX_LPL_NA_NA_RES_FPR_SD0_T24_NEW",
+            "median": 14.3,
+            "prior_at": "2026-12-25T12:44:21-06:00",
+            "change": -0.2
           }
         },
         "36": {
           "500": {
-            "rate": 15.3,
+            "rate": 15.2,
             "provider": "APG&E",
             "plan": "Energy Ego 36",
             "efl": "https://artemis-api.apge.com/api/v1/document?documentId=73&offerCode=ISGTX_LPL_NA_NA_RES_FPR_SD0_T36_NEW",
-            "median": 16.7,
-            "prior_at": "2026-12-18T11:43:59-06:00",
+            "median": 15.4,
+            "prior_at": "2026-12-25T12:44:21-06:00",
             "change": -0.1
           },
           "1000": {
-            "rate": 15.1,
-            "provider": "APG&E",
-            "plan": "Energy Ego 36",
-            "efl": "https://artemis-api.apge.com/api/v1/document?documentId=73&offerCode=ISGTX_LPL_NA_NA_RES_FPR_SD0_T36_NEW",
-            "median": 16.2,
-            "prior_at": "2026-12-18T11:43:59-06:00",
-            "change": -0.1
-          },
-          "2000": {
             "rate": 15.0,
             "provider": "APG&E",
             "plan": "Energy Ego 36",
             "efl": "https://artemis-api.apge.com/api/v1/document?documentId=73&offerCode=ISGTX_LPL_NA_NA_RES_FPR_SD0_T36_NEW",
-            "median": 15.95,
-            "prior_at": "2026-12-18T11:43:59-06:00",
-            "change": 0.0
+            "median": 15.15,
+            "prior_at": "2026-12-25T12:44:21-06:00",
+            "change": -0.1
+          },
+          "2000": {
+            "rate": 14.8,
+            "provider": "APG&E",
+            "plan": "Energy Ego 36",
+            "efl": "https://artemis-api.apge.com/api/v1/document?documentId=73&offerCode=ISGTX_LPL_NA_NA_RES_FPR_SD0_T36_NEW",
+            "median": 15.0,
+            "prior_at": "2026-12-25T12:44:21-06:00",
+            "change": -0.2
           }
         }
       }
     },
     "79424": {
       "status": "ok",
-      "plan_count": 34,
+      "plan_count": 16,
       "terms": {
         "3": {
           "500": {
-            "rate": 13.3,
+            "rate": 12.6,
             "provider": "APG&E",
             "plan": "Energy Ego 3",
             "efl": "https://artemis-api.apge.com/api/v1/document?documentId=73&offerCode=ISGTX_LPL_NA_NA_RES_FPR_SD0_T3_NEW",
-            "median": 13.5,
-            "prior_at": "2026-12-18T11:43:59-06:00",
-            "change": -0.2
+            "median": 12.8,
+            "prior_at": "2026-12-25T12:44:21-06:00",
+            "change": -0.7
           },
           "1000": {
-            "rate": 13.1,
+            "rate": 12.3,
             "provider": "APG&E",
             "plan": "Energy Ego 3",
             "efl": "https://artemis-api.apge.com/api/v1/document?documentId=73&offerCode=ISGTX_LPL_NA_NA_RES_FPR_SD0_T3_NEW",
-            "median": 13.25,
-            "prior_at": "2026-12-18T11:43:59-06:00",
-            "change": -0.1
+            "median": 12.5,
+            "prior_at": "2026-12-25T12:44:21-06:00",
+            "change": -0.8
           },
           "2000": {
-            "rate": 12.9,
+            "rate": 12.2,
             "provider": "APG&E",
             "plan": "Energy Ego 3",
             "efl": "https://artemis-api.apge.com/api/v1/document?documentId=73&offerCode=ISGTX_LPL_NA_NA_RES_FPR_SD0_T3_NEW",
-            "median": 13.1,
-            "prior_at": "2026-12-18T11:43:59-06:00",
-            "change": -0.2
+            "median": 12.4,
+            "prior_at": "2026-12-25T12:44:21-06:00",
+            "change": -0.7
           }
         },
         "6": {
           "500": {
-            "rate": 12.9,
-            "provider": "APG&E",
-            "plan": "Energy Ego 6",
-            "efl": "https://artemis-api.apge.com/api/v1/document?documentId=73&offerCode=ISGTX_LPL_NA_NA_RES_FPR_SD0_T6_NEW",
-            "median": 14.0,
-            "prior_at": "2026-12-18T11:43:59-06:00",
-            "change": 0.0
-          },
-          "1000": {
-            "rate": 12.6,
-            "provider": "APG&E",
-            "plan": "Energy Ego 6",
-            "efl": "https://artemis-api.apge.com/api/v1/document?documentId=73&offerCode=ISGTX_LPL_NA_NA_RES_FPR_SD0_T6_NEW",
-            "median": 13.7,
-            "prior_at": "2026-12-18T11:43:59-06:00",
-            "change": 0.0
-          },
-          "2000": {
             "rate": 12.5,
             "provider": "APG&E",
             "plan": "Energy Ego 6",
             "efl": "https://artemis-api.apge.com/api/v1/document?documentId=73&offerCode=ISGTX_LPL_NA_NA_RES_FPR_SD0_T6_NEW",
-            "median": 13.6,
-            "prior_at": "2026-12-18T11:43:59-06:00",
-            "change": 0.0
+            "median": 12.65,
+            "prior_at": "2026-12-25T12:44:21-06:00",
+            "change": -0.4
+          },
+          "1000": {
+            "rate": 12.2,
+            "provider": "APG&E",
+            "plan": "Energy Ego 6",
+            "efl": "https://artemis-api.apge.com/api/v1/document?documentId=73&offerCode=ISGTX_LPL_NA_NA_RES_FPR_SD0_T6_NEW",
+            "median": 12.4,
+            "prior_at": "2026-12-25T12:44:21-06:00",
+            "change": -0.4
+          },
+          "2000": {
+            "rate": 12.1,
+            "provider": "APG&E",
+            "plan": "Energy Ego 6",
+            "efl": "https://artemis-api.apge.com/api/v1/document?documentId=73&offerCode=ISGTX_LPL_NA_NA_RES_FPR_SD0_T6_NEW",
+            "median": 12.3,
+            "prior_at": "2026-12-25T12:44:21-06:00",
+            "change": -0.4
           }
         },
         "9": {
           "500": {
-            "rate": 13.9,
-            "provider": "APG&E",
-            "plan": "Energy Ego 9",
-            "efl": "https://artemis-api.apge.com/api/v1/document?documentId=73&offerCode=ISGTX_LPL_NA_NA_RES_FPR_SD0_T9_NEW",
-            "median": 14.3,
-            "prior_at": "2026-12-18T11:43:59-06:00",
-            "change": -0.1
-          },
-          "1000": {
             "rate": 13.7,
             "provider": "APG&E",
             "plan": "Energy Ego 9",
             "efl": "https://artemis-api.apge.com/api/v1/document?documentId=73&offerCode=ISGTX_LPL_NA_NA_RES_FPR_SD0_T9_NEW",
-            "median": 14.1,
-            "prior_at": "2026-12-18T11:43:59-06:00",
-            "change": 0.0
+            "median": 13.85,
+            "prior_at": "2026-12-25T12:44:21-06:00",
+            "change": -0.2
           },
-          "2000": {
-            "rate": 13.5,
+          "1000": {
+            "rate": 13.4,
             "provider": "APG&E",
             "plan": "Energy Ego 9",
             "efl": "https://artemis-api.apge.com/api/v1/document?documentId=73&offerCode=ISGTX_LPL_NA_NA_RES_FPR_SD0_T9_NEW",
-            "median": 13.9,
-            "prior_at": "2026-12-18T11:43:59-06:00",
-            "change": -0.1
+            "median": 13.6,
+            "prior_at": "2026-12-25T12:44:21-06:00",
+            "change": -0.3
+          },
+          "2000": {
+            "rate": 13.3,
+            "provider": "APG&E",
+            "plan": "Energy Ego 9",
+            "efl": "https://artemis-api.apge.com/api/v1/document?documentId=73&offerCode=ISGTX_LPL_NA_NA_RES_FPR_SD0_T9_NEW",
+            "median": 13.5,
+            "prior_at": "2026-12-25T12:44:21-06:00",
+            "change": -0.2
           }
         },
         "10": {
           "500": {
-            "rate": 13.9,
+            "rate": 13.6,
             "provider": "APG&E",
             "plan": "Energy Ego 10",
             "efl": "https://artemis-api.apge.com/api/v1/document?documentId=73&offerCode=ISGTX_LPL_NA_NA_RES_FPR_SD0_T10_NEW",
-            "median": 14.1,
-            "prior_at": "2026-12-18T11:43:59-06:00",
-            "change": -0.1
+            "median": 13.8,
+            "prior_at": "2026-12-25T12:44:21-06:00",
+            "change": -0.3
           },
           "1000": {
-            "rate": 13.7,
+            "rate": 13.4,
             "provider": "APG&E",
             "plan": "Energy Ego 10",
             "efl": "https://artemis-api.apge.com/api/v1/document?documentId=73&offerCode=ISGTX_LPL_NA_NA_RES_FPR_SD0_T10_NEW",
-            "median": 13.85,
-            "prior_at": "2026-12-18T11:43:59-06:00",
-            "change": 0.0
+            "median": 13.6,
+            "prior_at": "2026-12-25T12:44:21-06:00",
+            "change": -0.3
           },
           "2000": {
-            "rate": 13.5,
+            "rate": 13.3,
             "provider": "APG&E",
             "plan": "Energy Ego 10",
             "efl": "https://artemis-api.apge.com/api/v1/document?documentId=73&offerCode=ISGTX_LPL_NA_NA_RES_FPR_SD0_T10_NEW",
-            "median": 13.7,
-            "prior_at": "2026-12-18T11:43:59-06:00",
-            "change": -0.1
+            "median": 13.45,
+            "prior_at": "2026-12-25T12:44:21-06:00",
+            "change": -0.2
           }
         },
         "12": {
           "500": {
-            "rate": 13.9,
-            "provider": "APG&E",
-            "plan": "Energy Ego 12",
-            "efl": "https://artemis-api.apge.com/api/v1/document?documentId=73&offerCode=ISGTX_LPL_NA_NA_RES_FPR_SD0_T12_NEW",
-            "median": 15.3,
-            "prior_at": "2026-12-18T11:43:59-06:00",
-            "change": 0.0
-          },
-          "1000": {
             "rate": 13.6,
             "provider": "APG&E",
             "plan": "Energy Ego 12",
             "efl": "https://artemis-api.apge.com/api/v1/document?documentId=73&offerCode=ISGTX_LPL_NA_NA_RES_FPR_SD0_T12_NEW",
-            "median": 15.0,
-            "prior_at": "2026-12-18T11:43:59-06:00",
-            "change": -0.1
+            "median": 13.8,
+            "prior_at": "2026-12-25T12:44:21-06:00",
+            "change": -0.3
           },
-          "2000": {
-            "rate": 13.5,
+          "1000": {
+            "rate": 13.4,
             "provider": "APG&E",
             "plan": "Energy Ego 12",
             "efl": "https://artemis-api.apge.com/api/v1/document?documentId=73&offerCode=ISGTX_LPL_NA_NA_RES_FPR_SD0_T12_NEW",
-            "median": 14.9,
-            "prior_at": "2026-12-18T11:43:59-06:00",
-            "change": -0.1
+            "median": 13.6,
+            "prior_at": "2026-12-25T12:44:21-06:00",
+            "change": -0.2
+          },
+          "2000": {
+            "rate": 13.3,
+            "provider": "APG&E",
+            "plan": "Energy Ego 12",
+            "efl": "https://artemis-api.apge.com/api/v1/document?documentId=73&offerCode=ISGTX_LPL_NA_NA_RES_FPR_SD0_T12_NEW",
+            "median": 13.45,
+            "prior_at": "2026-12-25T12:44:21-06:00",
+            "change": -0.2
           }
         },
         "15": {
           "500": {
-            "rate": 14.2,
+            "rate": 13.9,
             "provider": "APG&E",
             "plan": "Energy Ego 15",
             "efl": "https://artemis-api.apge.com/api/v1/document?documentId=73&offerCode=ISGTX_LPL_NA_NA_RES_FPR_SD0_T15_NEW",
-            "median": 14.6,
-            "prior_at": "2026-12-18T11:43:59-06:00",
-            "change": -0.1
+            "median": 14.1,
+            "prior_at": "2026-12-25T12:44:21-06:00",
+            "change": -0.3
           },
           "1000": {
-            "rate": 14.0,
+            "rate": 13.7,
             "provider": "APG&E",
             "plan": "Energy Ego 15",
             "efl": "https://artemis-api.apge.com/api/v1/document?documentId=73&offerCode=ISGTX_LPL_NA_NA_RES_FPR_SD0_T15_NEW",
-            "median": 14.3,
-            "prior_at": "2026-12-18T11:43:59-06:00",
-            "change": 0.0
+            "median": 13.9,
+            "prior_at": "2026-12-25T12:44:21-06:00",
+            "change": -0.3
           },
           "2000": {
-            "rate": 13.8,
+            "rate": 13.6,
             "provider": "APG&E",
             "plan": "Energy Ego 15",
             "efl": "https://artemis-api.apge.com/api/v1/document?documentId=73&offerCode=ISGTX_LPL_NA_NA_RES_FPR_SD0_T15_NEW",
-            "median": 14.2,
-            "prior_at": "2026-12-18T11:43:59-06:00",
-            "change": -0.1
+            "median": 13.8,
+            "prior_at": "2026-12-25T12:44:21-06:00",
+            "change": -0.2
           }
         },
         "24": {
           "500": {
-            "rate": 14.7,
+            "rate": 14.5,
             "provider": "APG&E",
             "plan": "Energy Ego 24",
             "efl": "https://artemis-api.apge.com/api/v1/document?documentId=73&offerCode=ISGTX_LPL_NA_NA_RES_FPR_SD0_T24_NEW",
-            "median": 16.1,
-            "prior_at": "2026-12-18T11:43:59-06:00",
-            "change": -0.1
+            "median": 14.7,
+            "prior_at": "2026-12-25T12:44:21-06:00",
+            "change": -0.2
           },
           "1000": {
-            "rate": 14.4,
-            "provider": "APG&E",
-            "plan": "Energy Ego 24",
-            "efl": "https://artemis-api.apge.com/api/v1/document?documentId=73&offerCode=ISGTX_LPL_NA_NA_RES_FPR_SD0_T24_NEW",
-            "median": 15.8,
-            "prior_at": "2026-12-18T11:43:59-06:00",
-            "change": -0.1
-          },
-          "2000": {
             "rate": 14.3,
             "provider": "APG&E",
             "plan": "Energy Ego 24",
             "efl": "https://artemis-api.apge.com/api/v1/document?documentId=73&offerCode=ISGTX_LPL_NA_NA_RES_FPR_SD0_T24_NEW",
-            "median": 15.7,
-            "prior_at": "2026-12-18T11:43:59-06:00",
+            "median": 14.5,
+            "prior_at": "2026-12-25T12:44:21-06:00",
             "change": -0.1
+          },
+          "2000": {
+            "rate": 14.1,
+            "provider": "APG&E",
+            "plan": "Energy Ego 24",
+            "efl": "https://artemis-api.apge.com/api/v1/document?documentId=73&offerCode=ISGTX_LPL_NA_NA_RES_FPR_SD0_T24_NEW",
+            "median": 14.3,
+            "prior_at": "2026-12-25T12:44:21-06:00",
+            "change": -0.2
           }
         },
         "36": {
           "500": {
-            "rate": 15.3,
+            "rate": 15.2,
             "provider": "APG&E",
             "plan": "Energy Ego 36",
             "efl": "https://artemis-api.apge.com/api/v1/document?documentId=73&offerCode=ISGTX_LPL_NA_NA_RES_FPR_SD0_T36_NEW",
-            "median": 16.7,
-            "prior_at": "2026-12-18T11:43:59-06:00",
+            "median": 15.4,
+            "prior_at": "2026-12-25T12:44:21-06:00",
             "change": -0.1
           },
           "1000": {
-            "rate": 15.1,
-            "provider": "APG&E",
-            "plan": "Energy Ego 36",
-            "efl": "https://artemis-api.apge.com/api/v1/document?documentId=73&offerCode=ISGTX_LPL_NA_NA_RES_FPR_SD0_T36_NEW",
-            "median": 16.2,
-            "prior_at": "2026-12-18T11:43:59-06:00",
-            "change": -0.1
-          },
-          "2000": {
             "rate": 15.0,
             "provider": "APG&E",
             "plan": "Energy Ego 36",
             "efl": "https://artemis-api.apge.com/api/v1/document?documentId=73&offerCode=ISGTX_LPL_NA_NA_RES_FPR_SD0_T36_NEW",
-            "median": 15.95,
-            "prior_at": "2026-12-18T11:43:59-06:00",
-            "change": 0.0
+            "median": 15.15,
+            "prior_at": "2026-12-25T12:44:21-06:00",
+            "change": -0.1
+          },
+          "2000": {
+            "rate": 14.8,
+            "provider": "APG&E",
+            "plan": "Energy Ego 36",
+            "efl": "https://artemis-api.apge.com/api/v1/document?documentId=73&offerCode=ISGTX_LPL_NA_NA_RES_FPR_SD0_T36_NEW",
+            "median": 15.0,
+            "prior_at": "2026-12-25T12:44:21-06:00",
+            "change": -0.2
           }
         }
       }
